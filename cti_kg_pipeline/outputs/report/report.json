@@ -1,0 +1,216 @@
+{
+  "selected_model": "securebert",
+  "graph_quality": {
+    "entities": 1093,
+    "edges": 1119,
+    "claimed_triples": 1884,
+    "duplicate_rate": 0.33067940552016983,
+    "rejection_rate": 0.07537154989384288,
+    "edges_with_valid_source": 1.0,
+    "edges_flagged_for_review": 0.6514745308310992
+  },
+  "errors_on_test": {
+    "bert-base": {
+      "entities": {
+        "Time": {
+          "correct": 18,
+          "wrong type": 0,
+          "wrong boundary": 0,
+          "missed": 6
+        },
+        "Malware": {
+          "correct": 33,
+          "wrong type": 0,
+          "wrong boundary": 16,
+          "missed": 5
+        },
+        "Attacker": {
+          "correct": 31,
+          "wrong type": 2,
+          "wrong boundary": 11,
+          "missed": 10
+        },
+        "Malware Characteristic": {
+          "correct": 10,
+          "wrong type": 2,
+          "wrong boundary": 15,
+          "missed": 4
+        },
+        "Organization": {
+          "correct": 39,
+          "wrong type": 0,
+          "wrong boundary": 21,
+          "missed": 7
+        },
+        "Event": {
+          "correct": 1,
+          "wrong type": 0,
+          "wrong boundary": 6,
+          "missed": 4
+        },
+        "Information": {
+          "correct": 4,
+          "wrong type": 0,
+          "wrong boundary": 3,
+          "missed": 2
+        },
+        "Tool": {
+          "correct": 5,
+          "wrong type": 2,
+          "wrong boundary": 5,
+          "missed": 3
+        },
+        "Infrastructure": {
+          "correct": 6,
+          "wrong type": 1,
+          "wrong boundary": 10,
+          "missed": 8
+        },
+        "Credential": {
+          "correct": 6,
+          "wrong type": 1,
+          "wrong boundary": 1,
+          "missed": 0
+        },
+        "Indicator": {
+          "correct": 3,
+          "wrong type": 0,
+          "wrong boundary": 7,
+          "missed": 3
+        },
+        "Vulnerability": {
+          "correct": 15,
+          "wrong type": 0,
+          "wrong boundary": 8,
+          "missed": 3
+        },
+        "Location": {
+          "correct": 3,
+          "wrong type": 1,
+          "wrong boundary": 2,
+          "missed": 1
+        }
+      },
+      "triples": {
+        "predicted": {
+          "a name is not an exact annotated name": 71,
+          "correct": 16,
+          "right names, but no relation is annotated": 3,
+          "right names, wrong relation": 2
+        },
+        "annotated": {
+          "a name was missed or not exact": 116,
+          "both names found, no relation predicted": 66,
+          "found": 16,
+          "wrong relation": 2
+        },
+        "confused": {
+          "EXPLOITS predicted as REPORTS": 1,
+          "PATCHES predicted as REPORTS": 1
+        }
+      }
+    },
+    "securebert": {
+      "entities": {
+        "Time": {
+          "correct": 18,
+          "wrong type": 1,
+          "wrong boundary": 3,
+          "missed": 2
+        },
+        "Malware": {
+          "correct": 37,
+          "wrong type": 2,
+          "wrong boundary": 10,
+          "missed": 5
+        },
+        "Attacker": {
+          "correct": 33,
+          "wrong type": 4,
+          "wrong boundary": 9,
+          "missed": 8
+        },
+        "Malware Characteristic": {
+          "correct": 5,
+          "wrong type": 3,
+          "wrong boundary": 16,
+          "missed": 7
+        },
+        "Organization": {
+          "correct": 39,
+          "wrong type": 0,
+          "wrong boundary": 23,
+          "missed": 5
+        },
+        "Event": {
+          "correct": 0,
+          "wrong type": 0,
+          "wrong boundary": 6,
+          "missed": 5
+        },
+        "Information": {
+          "correct": 4,
+          "wrong type": 0,
+          "wrong boundary": 4,
+          "missed": 1
+        },
+        "Tool": {
+          "correct": 3,
+          "wrong type": 3,
+          "wrong boundary": 5,
+          "missed": 4
+        },
+        "Infrastructure": {
+          "correct": 7,
+          "wrong type": 0,
+          "wrong boundary": 14,
+          "missed": 4
+        },
+        "Credential": {
+          "correct": 3,
+          "wrong type": 0,
+          "wrong boundary": 4,
+          "missed": 1
+        },
+        "Indicator": {
+          "correct": 4,
+          "wrong type": 1,
+          "wrong boundary": 6,
+          "missed": 2
+        },
+        "Vulnerability": {
+          "correct": 14,
+          "wrong type": 0,
+          "wrong boundary": 8,
+          "missed": 4
+        },
+        "Location": {
+          "correct": 4,
+          "wrong type": 2,
+          "wrong boundary": 1,
+          "missed": 0
+        }
+      },
+      "triples": {
+        "predicted": {
+          "a name is not an exact annotated name": 118,
+          "correct": 20,
+          "right names, but no relation is annotated": 13,
+          "right names, annotated relation is outside our labels": 1,
+          "right names, wrong direction": 1
+        },
+        "annotated": {
+          "a name was missed or not exact": 122,
+          "both names found, no relation predicted": 57,
+          "found": 20,
+          "wrong direction": 1
+        },
+        "confused": {}
+      }
+    }
+  },
+  "merges_to_review": {
+    "same name also has another type (not merged)": 30,
+    "merged after dropping a describing word": 13
+  }
+}

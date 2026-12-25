@@ -1,0 +1,56 @@
+# All settings that affect the data split and labels. Frozen after milestone 1.
+seed: 42
+dataset:
+  repo: https://github.com/peng-gao-lab/CTINexus
+  commit: 0c688536d85eae72f6055723492b573b0a1ff865
+  raw_dir: data/raw/annotation
+  licence: MIT
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  shingle_words: 5          # near-duplicate check compares 5-word sequences
+  near_duplicate_jaccard: 0.5   # same report published twice: use one copy
+  related_overlap: 0.10         # shared text that forces two reports into the same split
+labels:
+  min_train_triples: 15     # a relation class needs this many alignable training triples
+  min_train_reports: 10     # ... spread over this many training reports
+  min_train_entities: 15    # an entity type needs this many aligned training entities
+output_dir: outputs
+preprocessing:
+  max_tokens: 512            # every report fits, so each model reads the whole report
+models:                      # exact versions, so results can be repeated
+  bert-base:
+    name: google-bert/bert-base-cased
+    revision: cd5ef92a9fb2f889e972770a36d4ed042daf221e
+  securebert:
+    name: ehsanaghaei/SecureBERT
+    revision: 3a47918dd874e5c769efd152b51c5756a953fb67
+storage_dir: D:/cti_kg_storage   # model weights and checkpoints (large). CTI_STORAGE overrides it, e.g. in Colab
+training:                    # identical for both models
+  encoder_learning_rates: [2.0e-5, 5.0e-5]   # the tuning budget: each model tries both
+  head_learning_rate: 1.0e-3
+  weight_decay: 0.01
+  warmup_fraction: 0.1
+  dropout: 0.1
+  max_epochs: 20
+  patience: 5                # stop after this many epochs without a better validation score
+  batch_size: 4              # reports per weight update
+  micro_batch_size: 1        # reports held in memory at once; raise to 4 on a GPU (same maths, faster)
+  negatives_per_positive: 5  # sampled "no relation" pairs, training only
+  thresholds: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]   # minimum relation confidence, chosen on validation
+graph:
+  review_confidence: 0.9     # accepted triples below this are kept but flagged for a human
+link_prediction:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # each seed has its own split, negatives and starting weights
+  train: 0.70
+  validation: 0.15             # the rest is the test part
+  name_features: 64
+  hidden: 64
+  embedding: 32
+  dropout: 0.5
+  learning_rate: 0.01
+  weight_decay: 0.0005
+  max_epochs: 300
+  patience: 50
+  hypotheses: 20               # top new links listed for a person to check

@@ -1,0 +1,245 @@
+{
+  "reports_in_release": 149,
+  "invalid_reports": [],
+  "unused_duplicates": [
+    "pensive-ursa-uses-upgraded-kazuar-backdoor_1"
+  ],
+  "highest_similarity_between_groups": 0.099,
+  "related_pairs": [
+    {
+      "a": "apts-swarm-zimbra-zero-day-to-steal-government-info-worldwide",
+      "b": "zimbra-0-day-used-to-target-international-government-organizations",
+      "same_article_name": false,
+      "overlap": 0.115
+    },
+    {
+      "a": "equation-cyberespionage-group",
+      "b": "equation-cyberespionage-group_1",
+      "same_article_name": true,
+      "overlap": 0.0
+    },
+    {
+      "a": "flax-typhoon-using-legitimate-software-to-quietly-access-taiwanese-organizations",
+      "b": "flax-typhoon-using-legitimate-software-to-quietly-access-taiwanese-organizations_1",
+      "same_article_name": true,
+      "overlap": 0.0
+    },
+    {
+      "a": "north-korea-debuts-spectralblur-malware-amid-macos-onslaught",
+      "b": "spectralblur-new-macos-backdoor-threat",
+      "same_article_name": false,
+      "overlap": 0.239
+    },
+    {
+      "a": "pensive-ursa-uses-upgraded-kazuar-backdoor",
+      "b": "pensive-ursa-uses-upgraded-kazuar-backdoor_1",
+      "same_article_name": true,
+      "overlap": 1.0
+    }
+  ],
+  "moved_to_avoid_leakage": [
+    {
+      "report_id": "apts-swarm-zimbra-zero-day-to-steal-government-info-worldwide",
+      "from": "validation",
+      "to": "test"
+    },
+    {
+      "report_id": "flax-typhoon-using-legitimate-software-to-quietly-access-taiwanese-organizations",
+      "from": "test",
+      "to": "train"
+    },
+    {
+      "report_id": "spectralblur-new-macos-backdoor-threat",
+      "from": "test",
+      "to": "train"
+    }
+  ],
+  "reports_used": {
+    "train": 106,
+    "validation": 21,
+    "test": 21
+  },
+  "names_and_aliases": 2114,
+  "alignment_methods": {
+    "exact": 1929,
+    "failed": 148,
+    "without_article": 7,
+    "ignore_case": 30
+  },
+  "ambiguous_names": 297,
+  "occurrences_removed_by_overlap": 145,
+  "entities": 2014,
+  "entities_aligned": 1872,
+  "entities_usable": 1835,
+  "triples": 1812,
+  "triple_status": {
+    "entity type too rare or unusable": 44,
+    "usable": 1424,
+    "relation outside label set": 139,
+    "not found in text": 205
+  },
+  "usable_share_by_split": {
+    "train": 0.805,
+    "validation": 0.749,
+    "test": 0.732
+  },
+  "entity_counts": {
+    "Account": {
+      "train": 14,
+      "validation": 3,
+      "test": 1
+    },
+    "Attacker": {
+      "train": 160,
+      "validation": 41,
+      "test": 33
+    },
+    "Credential": {
+      "train": 25,
+      "validation": 4,
+      "test": 8
+    },
+    "Event": {
+      "train": 31,
+      "validation": 9,
+      "test": 11
+    },
+    "Exploit Target": {
+      "train": 10,
+      "validation": 2,
+      "test": 4
+    },
+    "Indicator": {
+      "train": 68,
+      "validation": 7,
+      "test": 12
+    },
+    "Information": {
+      "train": 38,
+      "validation": 6,
+      "test": 9
+    },
+    "Infrastructure": {
+      "train": 141,
+      "validation": 37,
+      "test": 20
+    },
+    "Location": {
+      "train": 27,
+      "validation": 0,
+      "test": 7
+    },
+    "Malware": {
+      "train": 164,
+      "validation": 36,
+      "test": 34
+    },
+    "Malware Characteristic": {
+      "train": 198,
+      "validation": 27,
+      "test": 30
+    },
+    "Organization": {
+      "train": 198,
+      "validation": 31,
+      "test": 60
+    },
+    "Time": {
+      "train": 69,
+      "validation": 18,
+      "test": 23
+    },
+    "Tool": {
+      "train": 82,
+      "validation": 5,
+      "test": 14
+    },
+    "Vulnerability": {
+      "train": 98,
+      "validation": 30,
+      "test": 24
+    }
+  },
+  "relation_counts": {
+    "AFFECTS": {
+      "train": 32,
+      "validation": 21,
+      "test": 6
+    },
+    "ALIAS_OF": {
+      "train": 69,
+      "validation": 11,
+      "test": 16
+    },
+    "ASSOCIATED_WITH": {
+      "train": 57,
+      "validation": 5,
+      "test": 10
+    },
+    "DELIVERS": {
+      "train": 98,
+      "validation": 19,
+      "test": 15
+    },
+    "ENABLES": {
+      "train": 83,
+      "validation": 15,
+      "test": 15
+    },
+    "EXPLOITS": {
+      "train": 59,
+      "validation": 15,
+      "test": 12
+    },
+    "HAS_PART": {
+      "train": 52,
+      "validation": 12,
+      "test": 8
+    },
+    "IS_A": {
+      "train": 58,
+      "validation": 13,
+      "test": 14
+    },
+    "LOCATED_IN": {
+      "train": 15,
+      "validation": 1,
+      "test": 6
+    },
+    "OCCURRED_AT": {
+      "train": 43,
+      "validation": 12,
+      "test": 6
+    },
+    "PATCHES": {
+      "train": 28,
+      "validation": 9,
+      "test": 7
+    },
+    "REPORTS": {
+      "train": 74,
+      "validation": 9,
+      "test": 13
+    },
+    "STEALS": {
+      "train": 40,
+      "validation": 3,
+      "test": 14
+    },
+    "TARGETS": {
+      "train": 152,
+      "validation": 23,
+      "test": 38
+    },
+    "USES": {
+      "train": 165,
+      "validation": 29,
+      "test": 22
+    }
+  },
+  "dropped_relation_classes": {},
+  "dropped_entity_types": {
+    "Exploit Target": 10,
+    "Account": 14
+  }
+}

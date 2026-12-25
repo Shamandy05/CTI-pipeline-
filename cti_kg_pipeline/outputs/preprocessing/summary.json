@@ -1,0 +1,50 @@
+{
+  "splits": {
+    "train": {
+      "reports": 106,
+      "mentions": 1641,
+      "gold_triples": 1014,
+      "unusable_triples": 259,
+      "positive_pairs": 1005,
+      "no_relation_pairs": 22540,
+      "best_possible_recall": 0.991
+    },
+    "validation": {
+      "reports": 21,
+      "mentions": 308,
+      "gold_triples": 193,
+      "unusable_triples": 70,
+      "positive_pairs": 191,
+      "no_relation_pairs": 4435,
+      "best_possible_recall": 0.99
+    },
+    "test": {
+      "reports": 21,
+      "mentions": 344,
+      "gold_triples": 200,
+      "unusable_triples": 76,
+      "positive_pairs": 200,
+      "no_relation_pairs": 5220,
+      "best_possible_recall": 1.0
+    }
+  },
+  "tokenizers": {
+    "bert-base": {
+      "longest_report_tokens": 512,
+      "mentions": 2293,
+      "recovered_exactly": 2293
+    },
+    "securebert": {
+      "longest_report_tokens": 456,
+      "mentions": 2293,
+      "recovered_exactly": 2293
+    }
+  },
+  "unusable": {
+    "relation outside label set": 139,
+    "not found in text": 205,
+    "both names are the same entity": 6,
+    "entity type too rare or unusable": 44,
+    "repeats another triple after mapping": 11
+  }
+}

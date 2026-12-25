@@ -1,0 +1,38 @@
+{
+  "bert-base": {
+    "entity": {
+      "precision": 0.3020833333333333,
+      "recall": 0.5058139534883721,
+      "f1": 0.3782608695652174,
+      "correct": 174,
+      "predicted": 576,
+      "gold": 344
+    },
+    "triple": {
+      "precision": 0.17391304347826086,
+      "recall": 0.08,
+      "f1": 0.1095890410958904,
+      "correct": 16,
+      "predicted": 92,
+      "gold": 200
+    }
+  },
+  "securebert": {
+    "entity": {
+      "precision": 0.32947976878612717,
+      "recall": 0.49709302325581395,
+      "f1": 0.39629200463499425,
+      "correct": 171,
+      "predicted": 519,
+      "gold": 344
+    },
+    "triple": {
+      "precision": 0.13071895424836602,
+      "recall": 0.1,
+      "f1": 0.113314447592068,
+      "correct": 20,
+      "predicted": 153,
+      "gold": 200
+    }
+  }
+}

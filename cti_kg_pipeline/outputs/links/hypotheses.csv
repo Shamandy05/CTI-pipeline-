@@ -1,0 +1,21 @@
+﻿status,entity_a,type_a,entity_b,type_b,gcn_score,id_a,id_b
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,Quantum Locker,Malware,0.7147,Malware:jupyter,Malware:quantum locker
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,SpectralBlur,Malware,0.7064,Malware:jupyter,Malware:spectralblur
+UNVERIFIED HYPOTHESIS,CACTUS,Malware,Jupyter,Malware,0.7027,Malware:cactus,Malware:jupyter
+UNVERIFIED HYPOTHESIS,ChromeLoader,Malware,Jupyter,Malware,0.7015,Malware:chromeloader,Malware:jupyter
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,PurpleFox,Malware,0.7014,Malware:jupyter,Malware:purplefox
+UNVERIFIED HYPOTHESIS,BlackCat ransomware,Malware,Jupyter,Malware,0.6957,Malware:blackcat,Malware:jupyter
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,Win/TrojanDownloader.Rugmi,Malware,0.6947,Malware:jupyter,Malware:win trojandownloader.rugmi
+UNVERIFIED HYPOTHESIS,FiveHands Ransomware,Malware,Jupyter,Malware,0.6929,Malware:fivehands,Malware:jupyter
+UNVERIFIED HYPOTHESIS,CACTUS,Malware,Toolbox,Tool,0.6904,Malware:cactus,Tool:toolbox
+UNVERIFIED HYPOTHESIS,CACTUS,Malware,Dyre,Malware,0.6893,Malware:cactus,Malware:dyre
+UNVERIFIED HYPOTHESIS,Dyre,Malware,Jupyter,Malware,0.689,Malware:dyre,Malware:jupyter
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,SugarGh0st RAT,Malware,0.6874,Malware:jupyter,Malware:sugargh0st
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,Xamalicious,Malware,0.6868,Malware:jupyter,Malware:xamalicious
+UNVERIFIED HYPOTHESIS,ChromeLoader,Malware,Quantum Locker,Malware,0.6853,Malware:chromeloader,Malware:quantum locker
+UNVERIFIED HYPOTHESIS,Quantum Locker,Malware,Trojan.Grokey,Malware,0.684,Malware:quantum locker,Malware:trojan.grokey
+UNVERIFIED HYPOTHESIS,Grok,Malware,Quantum Locker,Malware,0.684,Malware:grok,Malware:quantum locker
+UNVERIFIED HYPOTHESIS,Jupyter,Malware,LONEPAGE,Malware,0.683,Malware:jupyter,Malware:lonepage
+UNVERIFIED HYPOTHESIS,Quantum Locker,Malware,SpectralBlur,Malware,0.683,Malware:quantum locker,Malware:spectralblur
+UNVERIFIED HYPOTHESIS,JinxLoader,Malware,Jupyter,Malware,0.6826,Malware:jinxloader,Malware:jupyter
+UNVERIFIED HYPOTHESIS,BlackCat ransomware,Malware,Quantum Locker,Malware,0.6822,Malware:blackcat,Malware:quantum locker

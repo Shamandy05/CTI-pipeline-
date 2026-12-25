@@ -1,0 +1,3475 @@
+{
+  "entity_types": [
+    "Attacker",
+    "Credential",
+    "Event",
+    "Indicator",
+    "Information",
+    "Infrastructure",
+    "Location",
+    "Malware",
+    "Malware Characteristic",
+    "Organization",
+    "Time",
+    "Tool",
+    "Vulnerability"
+  ],
+  "relation_types": [
+    "AFFECTS",
+    "ALIAS_OF",
+    "ASSOCIATED_WITH",
+    "DELIVERS",
+    "ENABLES",
+    "EXPLOITS",
+    "HAS_PART",
+    "IS_A",
+    "LOCATED_IN",
+    "OCCURRED_AT",
+    "PATCHES",
+    "REPORTS",
+    "STEALS",
+    "TARGETS",
+    "USES"
+  ],
+  "raw_entity_types": {
+    "Account": "Account",
+    "Attacker": "Attacker",
+    "Credential": "Credential",
+    "Event": "Event",
+    "Exploit Target": "Exploit Target",
+    "Indicator": "Indicator",
+    "Indicator:Domain": "Indicator",
+    "Indicator:Email": "Indicator",
+    "Indicator:File": "Indicator",
+    "Indicator:SSL Certificate": "Indicator",
+    "Indicator:URL": "Indicator",
+    "Information": "Information",
+    "Infrastructure": "Infrastructure",
+    "Location": "Location",
+    "Malware": "Malware",
+    "Malware Characteristic:Behavior": "Malware Characteristic",
+    "Malware Characteristic:Capability": "Malware Characteristic",
+    "Malware Characteristic:Feature": "Malware Characteristic",
+    "Malware Characteristic:Payload": "Malware Characteristic",
+    "Malware Characteristic:Variants": "Malware Characteristic",
+    "Organization": "Organization",
+    "This entity cannot be classified into any of the existing types": null,
+    "Time": "Time",
+    "Tool": "Tool",
+    "Vulnerability": "Vulnerability"
+  },
+  "relation_phrases": {
+    "abuse": [
+      "EXPLOITS",
+      false
+    ],
+    "abused": [
+      "EXPLOITS",
+      false
+    ],
+    "abuses": [
+      "EXPLOITS",
+      false
+    ],
+    "accesses": [
+      "STEALS",
+      false
+    ],
+    "accused": [
+      null,
+      false
+    ],
+    "achieves initial access by exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "achieves initial access through": [
+      "USES",
+      false
+    ],
+    "acknowledges": [
+      null,
+      false
+    ],
+    "acquired": [
+      "STEALS",
+      false
+    ],
+    "activate exploitation of": [
+      "EXPLOITS",
+      false
+    ],
+    "active since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "active since at least": [
+      "OCCURRED_AT",
+      false
+    ],
+    "actively posting data about": [
+      null,
+      false
+    ],
+    "acts as": [
+      "IS_A",
+      false
+    ],
+    "added": [
+      null,
+      false
+    ],
+    "addressed": [
+      "PATCHES",
+      false
+    ],
+    "addresses": [
+      "PATCHES",
+      false
+    ],
+    "adds victims to": [
+      "TARGETS",
+      false
+    ],
+    "adopts": [
+      null,
+      false
+    ],
+    "advises patching by": [
+      "PATCHES",
+      false
+    ],
+    "affected": [
+      "AFFECTS",
+      false
+    ],
+    "affected by": [
+      "AFFECTS",
+      true
+    ],
+    "affected events at": [
+      "AFFECTS",
+      false
+    ],
+    "affects": [
+      "AFFECTS",
+      false
+    ],
+    "affiliated to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "aim to recruit": [
+      null,
+      false
+    ],
+    "aimed to steal": [
+      "STEALS",
+      false
+    ],
+    "aiming to compromise": [
+      "TARGETS",
+      false
+    ],
+    "allowed": [
+      "ENABLES",
+      false
+    ],
+    "allowed attackers to": [
+      "ENABLES",
+      false
+    ],
+    "allows": [
+      "ENABLES",
+      false
+    ],
+    "allows attacker to": [
+      "ENABLES",
+      false
+    ],
+    "allows attacker to execute": [
+      "ENABLES",
+      false
+    ],
+    "allows attackers to": [
+      "ENABLES",
+      false
+    ],
+    "allows attackers to propagate": [
+      "ENABLES",
+      false
+    ],
+    "allows attackers to run": [
+      "ENABLES",
+      false
+    ],
+    "allows creation of": [
+      "ENABLES",
+      false
+    ],
+    "allows injection of": [
+      "ENABLES",
+      false
+    ],
+    "allows operators to": [
+      "ENABLES",
+      false
+    ],
+    "allows writing": [
+      "ENABLES",
+      false
+    ],
+    "also known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "also used in": [
+      "USES",
+      false
+    ],
+    "alters": [
+      null,
+      false
+    ],
+    "analyzed": [
+      "REPORTS",
+      false
+    ],
+    "announced fixes for": [
+      "PATCHES",
+      false
+    ],
+    "announced patches on": [
+      "PATCHES",
+      false
+    ],
+    "announced updates": [
+      "REPORTS",
+      false
+    ],
+    "appear as": [
+      null,
+      false
+    ],
+    "appears associated with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "appends": [
+      null,
+      false
+    ],
+    "are abusing": [
+      "EXPLOITS",
+      false
+    ],
+    "are at risk of": [
+      "IS_A",
+      false
+    ],
+    "are available for": [
+      "IS_A",
+      false
+    ],
+    "are commonly used in": [
+      "USES",
+      false
+    ],
+    "are compromised via": [
+      "USES",
+      false
+    ],
+    "are documenting": [
+      "REPORTS",
+      false
+    ],
+    "are executing": [
+      "DELIVERS",
+      false
+    ],
+    "are exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "are exposed to": [
+      "AFFECTS",
+      false
+    ],
+    "are from": [
+      "LOCATED_IN",
+      false
+    ],
+    "are infected with": [
+      "TARGETS",
+      false
+    ],
+    "are injected into": [
+      "DELIVERS",
+      false
+    ],
+    "are located": [
+      "LOCATED_IN",
+      false
+    ],
+    "are located in": [
+      "LOCATED_IN",
+      false
+    ],
+    "are primarily located in": [
+      "LOCATED_IN",
+      false
+    ],
+    "are selling": [
+      "IS_A",
+      false
+    ],
+    "are targeted by": [
+      "TARGETS",
+      true
+    ],
+    "are targeting": [
+      "TARGETS",
+      false
+    ],
+    "are tracked as": [
+      "ALIAS_OF",
+      false
+    ],
+    "are used for": [
+      "ENABLES",
+      false
+    ],
+    "are using": [
+      "USES",
+      false
+    ],
+    "are usually disguised as": [
+      "IS_A",
+      false
+    ],
+    "are vulnerable to": [
+      "AFFECTS",
+      false
+    ],
+    "are weaponizing": [
+      "EXPLOITS",
+      false
+    ],
+    "assigned": [
+      null,
+      false
+    ],
+    "associated with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attacked": [
+      "TARGETS",
+      false
+    ],
+    "attacks": [
+      "TARGETS",
+      false
+    ],
+    "attempt to exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "attempted to attack": [
+      "TARGETS",
+      false
+    ],
+    "attempted to deploy": [
+      "DELIVERS",
+      false
+    ],
+    "attempted to move laterally to": [
+      null,
+      false
+    ],
+    "attempted to retrieve": [
+      "STEALS",
+      false
+    ],
+    "attempted to steal": [
+      "STEALS",
+      false
+    ],
+    "attempted to target": [
+      "TARGETS",
+      false
+    ],
+    "attempts to delete": [
+      null,
+      false
+    ],
+    "attempts to spread": [
+      "DELIVERS",
+      false
+    ],
+    "attempts to stop": [
+      null,
+      false
+    ],
+    "attributed": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attributed activity to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attributed adversary in": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attributed the activity to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attributed the distribution of": [
+      "DELIVERS",
+      false
+    ],
+    "attributed to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "attributed with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "authenticates to": [
+      null,
+      false
+    ],
+    "automates": [
+      null,
+      false
+    ],
+    "aware of": [
+      null,
+      false
+    ],
+    "based on": [
+      null,
+      false
+    ],
+    "became aware of": [
+      null,
+      false
+    ],
+    "became discreet in": [
+      null,
+      false
+    ],
+    "become infected via": [
+      "USES",
+      false
+    ],
+    "began distributing payloads in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "began in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "began ramping up malicious activities in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "began targeting": [
+      "OCCURRED_AT",
+      false
+    ],
+    "began using": [
+      "USES",
+      false
+    ],
+    "belonged to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "blackmails": [
+      null,
+      false
+    ],
+    "breached": [
+      "TARGETS",
+      false
+    ],
+    "breached it systems in": [
+      "TARGETS",
+      false
+    ],
+    "bypasses": [
+      "ENABLES",
+      false
+    ],
+    "calls itself": [
+      "ALIAS_OF",
+      false
+    ],
+    "came to light in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "came to public attention in": [
+      null,
+      false
+    ],
+    "can access": [
+      "STEALS",
+      false
+    ],
+    "can act as": [
+      "IS_A",
+      false
+    ],
+    "can arrive via": [
+      "USES",
+      false
+    ],
+    "can arrive via exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "can be exploited through": [
+      "USES",
+      false
+    ],
+    "can be triggered using": [
+      "USES",
+      false
+    ],
+    "can be used as": [
+      "ENABLES",
+      false
+    ],
+    "can be used in": [
+      "ENABLES",
+      false
+    ],
+    "can capture": [
+      "STEALS",
+      false
+    ],
+    "can create": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "can execute": [
+      "DELIVERS",
+      false
+    ],
+    "can exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "can generate": [
+      "ENABLES",
+      false
+    ],
+    "can identify": [
+      "REPORTS",
+      false
+    ],
+    "can inject": [
+      "DELIVERS",
+      false
+    ],
+    "can install": [
+      "DELIVERS",
+      false
+    ],
+    "can lead to": [
+      "ENABLES",
+      false
+    ],
+    "can leak": [
+      "STEALS",
+      false
+    ],
+    "can perform": [
+      "ENABLES",
+      false
+    ],
+    "can run": [
+      "ENABLES",
+      false
+    ],
+    "can silently compromise": [
+      "TARGETS",
+      false
+    ],
+    "can stage": [
+      "ENABLES",
+      false
+    ],
+    "can steal": [
+      "STEALS",
+      false
+    ],
+    "can take over": [
+      "ENABLES",
+      false
+    ],
+    "can use": [
+      "ENABLES",
+      false
+    ],
+    "can view, change or delete": [
+      "ENABLES",
+      false
+    ],
+    "captured every": [
+      "STEALS",
+      false
+    ],
+    "carried out": [
+      "ENABLES",
+      false
+    ],
+    "carry extension": [
+      null,
+      false
+    ],
+    "caused": [
+      "ENABLES",
+      false
+    ],
+    "caused by": [
+      "ENABLES",
+      true
+    ],
+    "changed": [
+      null,
+      false
+    ],
+    "circumvented": [
+      null,
+      false
+    ],
+    "claim victims include": [
+      "TARGETS",
+      false
+    ],
+    "clarified the updates of": [
+      null,
+      false
+    ],
+    "clarified updates in": [
+      null,
+      false
+    ],
+    "classified": [
+      "IS_A",
+      false
+    ],
+    "collaborate on exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "collected ransom payments totaling at least": [
+      "STEALS",
+      false
+    ],
+    "collects": [
+      "STEALS",
+      false
+    ],
+    "combine": [
+      "USES",
+      false
+    ],
+    "committed": [
+      null,
+      false
+    ],
+    "compromise": [
+      "TARGETS",
+      false
+    ],
+    "compromised": [
+      "TARGETS",
+      false
+    ],
+    "compromises networks through": [
+      "USES",
+      false
+    ],
+    "conduct": [
+      "ENABLES",
+      false
+    ],
+    "conducted": [
+      "ENABLES",
+      false
+    ],
+    "conducted attacks on": [
+      "TARGETS",
+      false
+    ],
+    "conducted destructive cyber operations supporting": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "conducts": [
+      "ENABLES",
+      false
+    ],
+    "conducts attacks for": [
+      "TARGETS",
+      false
+    ],
+    "conducts attacks via": [
+      "USES",
+      false
+    ],
+    "connects to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "consists of": [
+      "HAS_PART",
+      false
+    ],
+    "contacts": [
+      null,
+      false
+    ],
+    "contain": [
+      "HAS_PART",
+      false
+    ],
+    "contained exploit for": [
+      "EXPLOITS",
+      false
+    ],
+    "contains": [
+      "HAS_PART",
+      false
+    ],
+    "continued as recently as": [
+      null,
+      false
+    ],
+    "cooperates with": [
+      null,
+      false
+    ],
+    "copies": [
+      null,
+      false
+    ],
+    "costs subscription": [
+      null,
+      false
+    ],
+    "could access": [
+      "STEALS",
+      false
+    ],
+    "could allow": [
+      "ENABLES",
+      false
+    ],
+    "could be abused to establish": [
+      "EXPLOITS",
+      false
+    ],
+    "could be exploited by": [
+      "EXPLOITS",
+      true
+    ],
+    "could be exploited to bypass": [
+      "EXPLOITS",
+      false
+    ],
+    "could be exploited to result in": [
+      "EXPLOITS",
+      false
+    ],
+    "could be linked to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "could be triggered using": [
+      "USES",
+      false
+    ],
+    "could bypass": [
+      "ENABLES",
+      false
+    ],
+    "could create": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "could execute": [
+      "DELIVERS",
+      false
+    ],
+    "could exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "could gain control over": [
+      "ENABLES",
+      false
+    ],
+    "could leverage": [
+      "ENABLES",
+      false
+    ],
+    "could plant": [
+      "DELIVERS",
+      false
+    ],
+    "could propagate": [
+      "DELIVERS",
+      false
+    ],
+    "could siphon": [
+      "ENABLES",
+      false
+    ],
+    "created and deployed": [
+      "DELIVERS",
+      false
+    ],
+    "created and used": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "created using": [
+      "USES",
+      false
+    ],
+    "creates": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "creates potential for": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "credited with discovering": [
+      "REPORTS",
+      false
+    ],
+    "credits": [
+      null,
+      false
+    ],
+    "culminate in deployment of": [
+      "DELIVERS",
+      false
+    ],
+    "debuted as": [
+      null,
+      false
+    ],
+    "deletes": [
+      null,
+      false
+    ],
+    "deliver": [
+      "DELIVERS",
+      false
+    ],
+    "delivered": [
+      "DELIVERS",
+      false
+    ],
+    "delivers": [
+      "DELIVERS",
+      false
+    ],
+    "demanded ransom totals at least": [
+      null,
+      false
+    ],
+    "demonstrated vulnerabilities on": [
+      "AFFECTS",
+      false
+    ],
+    "deployed": [
+      "DELIVERS",
+      false
+    ],
+    "deployed in": [
+      "DELIVERS",
+      false
+    ],
+    "deployed malware on": [
+      "DELIVERS",
+      false
+    ],
+    "deployed on": [
+      "DELIVERS",
+      false
+    ],
+    "deploys": [
+      "DELIVERS",
+      false
+    ],
+    "deploys remote access methods": [
+      "DELIVERS",
+      false
+    ],
+    "deposits": [
+      null,
+      false
+    ],
+    "described as": [
+      "IS_A",
+      false
+    ],
+    "designed to attack": [
+      "TARGETS",
+      false
+    ],
+    "designed to harvest": [
+      "STEALS",
+      false
+    ],
+    "detailed": [
+      null,
+      false
+    ],
+    "detected": [
+      "REPORTS",
+      false
+    ],
+    "detected attack on": [
+      "TARGETS",
+      false
+    ],
+    "detected malicious activity by": [
+      "REPORTS",
+      false
+    ],
+    "detects and auto-remediates": [
+      "PATCHES",
+      false
+    ],
+    "developed": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "developed using": [
+      "USES",
+      false
+    ],
+    "developing and using": [
+      "USES",
+      false
+    ],
+    "develops": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "disabled": [
+      null,
+      false
+    ],
+    "disables security software using": [
+      "USES",
+      false
+    ],
+    "disclosed": [
+      "REPORTS",
+      false
+    ],
+    "disclosed campaign of": [
+      "REPORTS",
+      false
+    ],
+    "disclosed cve-2023-36884 on": [
+      "REPORTS",
+      false
+    ],
+    "disclosed cve-2023-40477 to vendor on": [
+      "REPORTS",
+      false
+    ],
+    "disclosed on": [
+      "OCCURRED_AT",
+      false
+    ],
+    "discovered": [
+      "REPORTS",
+      false
+    ],
+    "discovered and reported": [
+      "REPORTS",
+      false
+    ],
+    "discovered by": [
+      "REPORTS",
+      true
+    ],
+    "discovered exploitation of": [
+      "EXPLOITS",
+      false
+    ],
+    "discovered in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "discovered ransomware in": [
+      "REPORTS",
+      false
+    ],
+    "disguises as": [
+      null,
+      false
+    ],
+    "distribute": [
+      "DELIVERS",
+      false
+    ],
+    "distributed": [
+      "DELIVERS",
+      false
+    ],
+    "distributed clop ransomware in": [
+      "DELIVERS",
+      false
+    ],
+    "distributed payloads through": [
+      "USES",
+      false
+    ],
+    "distributed since": [
+      "DELIVERS",
+      false
+    ],
+    "distributed through": [
+      "USES",
+      false
+    ],
+    "distributed using": [
+      "USES",
+      false
+    ],
+    "distributed via": [
+      "USES",
+      false
+    ],
+    "distributes payloads through": [
+      "USES",
+      false
+    ],
+    "documented uac-0099 in": [
+      "REPORTS",
+      false
+    ],
+    "does not affect": [
+      null,
+      false
+    ],
+    "download": [
+      "DELIVERS",
+      false
+    ],
+    "downloads": [
+      "DELIVERS",
+      false
+    ],
+    "downloads and loads": [
+      "DELIVERS",
+      false
+    ],
+    "downloads and opens": [
+      "DELIVERS",
+      false
+    ],
+    "downloads, decrypts, and loads": [
+      "DELIVERS",
+      false
+    ],
+    "drop": [
+      "DELIVERS",
+      false
+    ],
+    "dropped": [
+      "DELIVERS",
+      false
+    ],
+    "drops": [
+      "DELIVERS",
+      false
+    ],
+    "dubbed": [
+      "ALIAS_OF",
+      false
+    ],
+    "dubbed as": [
+      "ALIAS_OF",
+      false
+    ],
+    "dumps": [
+      null,
+      false
+    ],
+    "dumps data into": [
+      null,
+      false
+    ],
+    "earned": [
+      null,
+      false
+    ],
+    "elevates privileges by exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "elicit": [
+      null,
+      false
+    ],
+    "eliminates": [
+      null,
+      false
+    ],
+    "embedded in": [
+      null,
+      false
+    ],
+    "embedded with": [
+      null,
+      false
+    ],
+    "embedded within file": [
+      null,
+      false
+    ],
+    "emerged in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "employed": [
+      "USES",
+      false
+    ],
+    "employs": [
+      "USES",
+      false
+    ],
+    "enables": [
+      "ENABLES",
+      false
+    ],
+    "enables malware customization for": [
+      "ENABLES",
+      false
+    ],
+    "encrypts": [
+      "TARGETS",
+      false
+    ],
+    "encrypts files in": [
+      "TARGETS",
+      false
+    ],
+    "encrypts files with": [
+      "TARGETS",
+      false
+    ],
+    "enhances stealth by proxying through": [
+      "USES",
+      false
+    ],
+    "entice recipients to download": [
+      "DELIVERS",
+      false
+    ],
+    "erases": [
+      null,
+      false
+    ],
+    "established": [
+      null,
+      false
+    ],
+    "establishes persistent access over": [
+      "STEALS",
+      false
+    ],
+    "executes": [
+      "DELIVERS",
+      false
+    ],
+    "exfiltrated files from": [
+      "STEALS",
+      false
+    ],
+    "exfiltrates data through": [
+      "USES",
+      false
+    ],
+    "exfiltrates data via": [
+      "USES",
+      false
+    ],
+    "exists in": [
+      "AFFECTS",
+      false
+    ],
+    "exists when called from": [
+      "ALIAS_OF",
+      false
+    ],
+    "expanded focus to include": [
+      "TARGETS",
+      false
+    ],
+    "expanded in": [
+      null,
+      false
+    ],
+    "expanded targets across": [
+      "TARGETS",
+      false
+    ],
+    "expanded to": [
+      null,
+      false
+    ],
+    "expect ransom payment in": [
+      null,
+      false
+    ],
+    "experienced": [
+      null,
+      false
+    ],
+    "exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "exploitable on": [
+      "EXPLOITS",
+      false
+    ],
+    "exploited": [
+      "EXPLOITS",
+      false
+    ],
+    "exploited by": [
+      "EXPLOITS",
+      true
+    ],
+    "exploited since": [
+      "EXPLOITS",
+      false
+    ],
+    "exploited to deploy": [
+      "EXPLOITS",
+      false
+    ],
+    "exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "exploiting flaws for": [
+      "EXPLOITS",
+      false
+    ],
+    "exploits": [
+      "EXPLOITS",
+      false
+    ],
+    "exposed": [
+      "AFFECTS",
+      false
+    ],
+    "exposed in": [
+      "AFFECTS",
+      false
+    ],
+    "exposes unpatched netscaler instances to": [
+      "AFFECTS",
+      false
+    ],
+    "extorts victims through": [
+      "USES",
+      false
+    ],
+    "extracts": [
+      "STEALS",
+      false
+    ],
+    "extracts credentials from": [
+      "STEALS",
+      false
+    ],
+    "facilitates access for": [
+      "STEALS",
+      false
+    ],
+    "failed deployment due to": [
+      "DELIVERS",
+      false
+    ],
+    "failed to protect against": [
+      "PATCHES",
+      false
+    ],
+    "favors": [
+      null,
+      false
+    ],
+    "featured": [
+      "HAS_PART",
+      false
+    ],
+    "features": [
+      "HAS_PART",
+      false
+    ],
+    "first appeared in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "first documented by": [
+      "OCCURRED_AT",
+      true
+    ],
+    "first observed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "first reported": [
+      "OCCURRED_AT",
+      false
+    ],
+    "first spotted in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "fixed": [
+      "PATCHES",
+      false
+    ],
+    "fixes": [
+      "PATCHES",
+      false
+    ],
+    "focuses on": [
+      "TARGETS",
+      false
+    ],
+    "foreshadowed future destructive activity": [
+      null,
+      false
+    ],
+    "formerly known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "found in": [
+      "AFFECTS",
+      false
+    ],
+    "frequently changes": [
+      null,
+      false
+    ],
+    "from": [
+      null,
+      false
+    ],
+    "functions as": [
+      "IS_A",
+      false
+    ],
+    "gained access and elevated permissions on": [
+      "STEALS",
+      false
+    ],
+    "gains access through": [
+      "USES",
+      false
+    ],
+    "gains privileges to terminate": [
+      "ENABLES",
+      false
+    ],
+    "generates": [
+      null,
+      false
+    ],
+    "give attackers a way to execute": [
+      "ENABLES",
+      false
+    ],
+    "grants": [
+      "ENABLES",
+      false
+    ],
+    "grants permission to perform": [
+      "ENABLES",
+      false
+    ],
+    "had been exploited since": [
+      "EXPLOITS",
+      false
+    ],
+    "had prior knowledge of": [
+      "HAS_PART",
+      false
+    ],
+    "had rebrands": [
+      "HAS_PART",
+      false
+    ],
+    "had themes": [
+      "HAS_PART",
+      false
+    ],
+    "hands off compromised networks to": [
+      "TARGETS",
+      false
+    ],
+    "harvested files from": [
+      "STEALS",
+      false
+    ],
+    "harvests": [
+      "STEALS",
+      false
+    ],
+    "harvests information from": [
+      "STEALS",
+      false
+    ],
+    "has": [
+      "HAS_PART",
+      false
+    ],
+    "has a track record in exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "has been active since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "has been carrying out": [
+      "HAS_PART",
+      false
+    ],
+    "has been discovered in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "has been exploited since": [
+      "EXPLOITS",
+      false
+    ],
+    "has been in operation since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "has been subject of": [
+      "HAS_PART",
+      false
+    ],
+    "has been targeting": [
+      "TARGETS",
+      false
+    ],
+    "has capability": [
+      "HAS_PART",
+      false
+    ],
+    "has capability to erase": [
+      "HAS_PART",
+      false
+    ],
+    "has component": [
+      "HAS_PART",
+      false
+    ],
+    "has continued targeting": [
+      "TARGETS",
+      false
+    ],
+    "has customers in": [
+      "HAS_PART",
+      false
+    ],
+    "has cvss score": [
+      "HAS_PART",
+      false
+    ],
+    "has directly notified": [
+      "REPORTS",
+      false
+    ],
+    "has feature for": [
+      "HAS_PART",
+      false
+    ],
+    "has intention of": [
+      "HAS_PART",
+      false
+    ],
+    "has not observed": [
+      null,
+      false
+    ],
+    "has overlap with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "has potential for": [
+      "HAS_PART",
+      false
+    ],
+    "has pursued": [
+      "HAS_PART",
+      false
+    ],
+    "has ramped up campaigns to exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "has ramped up efforts to target": [
+      "TARGETS",
+      false
+    ],
+    "has recently relied on": [
+      "USES",
+      false
+    ],
+    "has released security updates to fix": [
+      "PATCHES",
+      false
+    ],
+    "has started using": [
+      "USES",
+      false
+    ],
+    "has targeted": [
+      "TARGETS",
+      false
+    ],
+    "has threat-intelligence arm": [
+      "HAS_PART",
+      false
+    ],
+    "has victims observed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "has vulnerability": [
+      "AFFECTS",
+      false
+    ],
+    "have been active for": [
+      "HAS_PART",
+      false
+    ],
+    "have been active since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "have been compromised since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "have been exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "have breached": [
+      "TARGETS",
+      false
+    ],
+    "have used": [
+      "USES",
+      false
+    ],
+    "have vulnerabilities": [
+      "AFFECTS",
+      false
+    ],
+    "helps create": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "helps find": [
+      null,
+      false
+    ],
+    "hides actor files on": [
+      null,
+      false
+    ],
+    "highlight": [
+      null,
+      false
+    ],
+    "hijacked": [
+      null,
+      false
+    ],
+    "hired people specialized in": [
+      null,
+      false
+    ],
+    "historically focused targeting on": [
+      "TARGETS",
+      false
+    ],
+    "hosts": [
+      null,
+      false
+    ],
+    "identified": [
+      "REPORTS",
+      false
+    ],
+    "identified as": [
+      "ALIAS_OF",
+      false
+    ],
+    "impact": [
+      "AFFECTS",
+      false
+    ],
+    "impacted": [
+      "AFFECTS",
+      false
+    ],
+    "impacts": [
+      "AFFECTS",
+      false
+    ],
+    "impersonate": [
+      "TARGETS",
+      false
+    ],
+    "impersonated": [
+      "TARGETS",
+      false
+    ],
+    "impersonates": [
+      "TARGETS",
+      false
+    ],
+    "improved": [
+      null,
+      false
+    ],
+    "include": [
+      "HAS_PART",
+      false
+    ],
+    "include attachments themed as": [
+      "HAS_PART",
+      false
+    ],
+    "include specifically": [
+      "HAS_PART",
+      false
+    ],
+    "include those manufactured by": [
+      "HAS_PART",
+      true
+    ],
+    "included fixes for": [
+      "PATCHES",
+      false
+    ],
+    "included sectors": [
+      "HAS_PART",
+      false
+    ],
+    "included spam messages tailored to": [
+      "HAS_PART",
+      false
+    ],
+    "includes": [
+      "HAS_PART",
+      false
+    ],
+    "includes logins for": [
+      "HAS_PART",
+      false
+    ],
+    "infected systems in": [
+      "TARGETS",
+      false
+    ],
+    "infected systems since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "infecting victim machine with": [
+      "TARGETS",
+      false
+    ],
+    "infects": [
+      "TARGETS",
+      false
+    ],
+    "infects systems when victims launch": [
+      "DELIVERS",
+      false
+    ],
+    "infiltrated networks by": [
+      "TARGETS",
+      false
+    ],
+    "initially exploited": [
+      "EXPLOITS",
+      false
+    ],
+    "initially extorted victims by": [
+      "TARGETS",
+      false
+    ],
+    "initiates communication with": [
+      null,
+      false
+    ],
+    "initiates download of": [
+      "DELIVERS",
+      false
+    ],
+    "inject": [
+      "DELIVERS",
+      false
+    ],
+    "injects": [
+      "DELIVERS",
+      false
+    ],
+    "install": [
+      "DELIVERS",
+      false
+    ],
+    "installed": [
+      "DELIVERS",
+      false
+    ],
+    "installs": [
+      "DELIVERS",
+      false
+    ],
+    "integrated": [
+      null,
+      false
+    ],
+    "intended to achieve": [
+      null,
+      false
+    ],
+    "interacts with victims via": [
+      "USES",
+      false
+    ],
+    "intersects with": [
+      null,
+      false
+    ],
+    "introduced": [
+      null,
+      false
+    ],
+    "investigates methods of": [
+      "REPORTS",
+      false
+    ],
+    "involved": [
+      null,
+      false
+    ],
+    "involves": [
+      null,
+      false
+    ],
+    "is": [
+      "IS_A",
+      false
+    ],
+    "is a": [
+      "IS_A",
+      false
+    ],
+    "is a backdoor for": [
+      "IS_A",
+      false
+    ],
+    "is a component of": [
+      "IS_A",
+      false
+    ],
+    "is a patch bypass for": [
+      "PATCHES",
+      false
+    ],
+    "is a remote code execution vulnerability in": [
+      "AFFECTS",
+      false
+    ],
+    "is a splinter group from": [
+      "IS_A",
+      false
+    ],
+    "is a sql injection vulnerability in": [
+      "AFFECTS",
+      false
+    ],
+    "is a threat analyst at": [
+      "REPORTS",
+      false
+    ],
+    "is a type of": [
+      "IS_A",
+      false
+    ],
+    "is a variant of": [
+      "IS_A",
+      false
+    ],
+    "is a vulnerability in": [
+      "AFFECTS",
+      false
+    ],
+    "is abused as": [
+      "EXPLOITS",
+      false
+    ],
+    "is active alongside other ransomware variants like": [
+      "IS_A",
+      false
+    ],
+    "is actively being exploited by": [
+      "EXPLOITS",
+      true
+    ],
+    "is advertised in": [
+      "IS_A",
+      false
+    ],
+    "is affiliated with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is also known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is also referred to as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is also used to infect victims with": [
+      "TARGETS",
+      false
+    ],
+    "is an evolution of": [
+      "IS_A",
+      false
+    ],
+    "is an example of": [
+      "IS_A",
+      false
+    ],
+    "is assigned": [
+      "IS_A",
+      false
+    ],
+    "is associated with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is attacking": [
+      "TARGETS",
+      false
+    ],
+    "is attributed to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is available for": [
+      "IS_A",
+      false
+    ],
+    "is backed by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "is based in": [
+      "LOCATED_IN",
+      false
+    ],
+    "is based on": [
+      "IS_A",
+      false
+    ],
+    "is behind": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is building": [
+      "IS_A",
+      false
+    ],
+    "is capable of gathering": [
+      "STEALS",
+      false
+    ],
+    "is categorized as": [
+      "IS_A",
+      false
+    ],
+    "is classified as": [
+      "IS_A",
+      false
+    ],
+    "is configured to defraud": [
+      "IS_A",
+      false
+    ],
+    "is connected to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is considered as": [
+      "IS_A",
+      false
+    ],
+    "is delivered on": [
+      "DELIVERS",
+      false
+    ],
+    "is delivered via": [
+      "USES",
+      false
+    ],
+    "is described as": [
+      "IS_A",
+      false
+    ],
+    "is detected as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is detected by": [
+      "REPORTS",
+      true
+    ],
+    "is developer of": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is distributed by": [
+      "DELIVERS",
+      true
+    ],
+    "is distributed via": [
+      "USES",
+      false
+    ],
+    "is dropped via": [
+      "USES",
+      false
+    ],
+    "is dubbed": [
+      "ALIAS_OF",
+      false
+    ],
+    "is due to": [
+      "IS_A",
+      false
+    ],
+    "is exclusively used by": [
+      "USES",
+      true
+    ],
+    "is exploited by": [
+      "EXPLOITS",
+      true
+    ],
+    "is exploited to deliver": [
+      "EXPLOITS",
+      false
+    ],
+    "is exploited via": [
+      "USES",
+      false
+    ],
+    "is exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "is focused on": [
+      "TARGETS",
+      false
+    ],
+    "is from": [
+      "LOCATED_IN",
+      false
+    ],
+    "is hosted on": [
+      "IS_A",
+      false
+    ],
+    "is identified as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is injected as": [
+      "DELIVERS",
+      false
+    ],
+    "is known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is known for": [
+      "IS_A",
+      false
+    ],
+    "is known for targeting": [
+      "TARGETS",
+      false
+    ],
+    "is known to distribute": [
+      "DELIVERS",
+      false
+    ],
+    "is known to gain initial access using": [
+      "USES",
+      false
+    ],
+    "is labeled as": [
+      "IS_A",
+      false
+    ],
+    "is likely conducted by": [
+      "ENABLES",
+      true
+    ],
+    "is likely delivered via": [
+      "USES",
+      false
+    ],
+    "is linked to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is linked to defacements of": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is loaded in": [
+      "DELIVERS",
+      false
+    ],
+    "is located in": [
+      "LOCATED_IN",
+      false
+    ],
+    "is malware type": [
+      "IS_A",
+      false
+    ],
+    "is named": [
+      "ALIAS_OF",
+      false
+    ],
+    "is named as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is named by": [
+      "ALIAS_OF",
+      false
+    ],
+    "is now": [
+      "IS_A",
+      false
+    ],
+    "is operated by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "is owned by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "is part of": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is present in": [
+      "AFFECTS",
+      false
+    ],
+    "is primarily distributed via": [
+      "USES",
+      false
+    ],
+    "is rated": [
+      "IS_A",
+      false
+    ],
+    "is rated with": [
+      "IS_A",
+      false
+    ],
+    "is related to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is responsible for actively exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "is run by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "is separate from": [
+      null,
+      false
+    ],
+    "is sharing updated details about": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is subordinate to": [
+      "IS_A",
+      false
+    ],
+    "is successor of": [
+      "IS_A",
+      false
+    ],
+    "is supported by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "is targeting": [
+      "TARGETS",
+      false
+    ],
+    "is the result of incomplete patch for": [
+      "PATCHES",
+      false
+    ],
+    "is tied to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "is tracked as": [
+      "ALIAS_OF",
+      false
+    ],
+    "is tracked by": [
+      "REPORTS",
+      true
+    ],
+    "is urging": [
+      "REPORTS",
+      false
+    ],
+    "is used by": [
+      "USES",
+      true
+    ],
+    "is used for": [
+      "ENABLES",
+      false
+    ],
+    "is used in": [
+      "USES",
+      false
+    ],
+    "is used to deploy and install": [
+      "DELIVERS",
+      false
+    ],
+    "is used to distribute": [
+      "DELIVERS",
+      false
+    ],
+    "is used to install": [
+      "DELIVERS",
+      false
+    ],
+    "is used to reinfect": [
+      "ENABLES",
+      false
+    ],
+    "is variant of": [
+      "IS_A",
+      false
+    ],
+    "is version of": [
+      "IS_A",
+      false
+    ],
+    "is working with": [
+      "IS_A",
+      false
+    ],
+    "is written in": [
+      "USES",
+      false
+    ],
+    "issued": [
+      null,
+      false
+    ],
+    "kills": [
+      null,
+      false
+    ],
+    "known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "labeled": [
+      "IS_A",
+      false
+    ],
+    "launched": [
+      "DELIVERS",
+      false
+    ],
+    "launched campaigns in": [
+      "DELIVERS",
+      false
+    ],
+    "launched probes against": [
+      "DELIVERS",
+      false
+    ],
+    "leaked information on": [
+      "STEALS",
+      false
+    ],
+    "leaked source code of": [
+      "STEALS",
+      false
+    ],
+    "lets attackers launch": [
+      "ENABLES",
+      false
+    ],
+    "leverage": [
+      "USES",
+      false
+    ],
+    "leveraged": [
+      "USES",
+      false
+    ],
+    "leveraged infrastructure": [
+      "USES",
+      false
+    ],
+    "leverages": [
+      "USES",
+      false
+    ],
+    "linked": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "linked to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "linked to continued attacks aimed at": [
+      "TARGETS",
+      false
+    ],
+    "linked to deployment of": [
+      "DELIVERS",
+      false
+    ],
+    "linked to exploitation of": [
+      "EXPLOITS",
+      false
+    ],
+    "located in": [
+      "LOCATED_IN",
+      false
+    ],
+    "located within": [
+      "LOCATED_IN",
+      false
+    ],
+    "lure": [
+      "TARGETS",
+      false
+    ],
+    "made public details of": [
+      null,
+      false
+    ],
+    "mainly sent to": [
+      "DELIVERS",
+      false
+    ],
+    "maintains access to": [
+      "STEALS",
+      false
+    ],
+    "make it easier to achieve": [
+      null,
+      false
+    ],
+    "manifests as": [
+      null,
+      false
+    ],
+    "may be motivated by": [
+      "ENABLES",
+      true
+    ],
+    "may be the work of": [
+      "ENABLES",
+      false
+    ],
+    "may be vulnerable to": [
+      "AFFECTS",
+      false
+    ],
+    "may gain": [
+      "ENABLES",
+      false
+    ],
+    "may have exploited": [
+      "EXPLOITS",
+      false
+    ],
+    "may lead to": [
+      "ENABLES",
+      false
+    ],
+    "may possess": [
+      "ENABLES",
+      false
+    ],
+    "may trigger": [
+      "ENABLES",
+      false
+    ],
+    "may use to elevate privilege": [
+      "ENABLES",
+      false
+    ],
+    "modified": [
+      null,
+      false
+    ],
+    "modifies": [
+      null,
+      false
+    ],
+    "monitors": [
+      "REPORTS",
+      false
+    ],
+    "most expensive plan costs": [
+      null,
+      false
+    ],
+    "most expensive plan grants": [
+      "ENABLES",
+      false
+    ],
+    "must be logged in to": [
+      null,
+      false
+    ],
+    "named fargo in": [
+      "ALIAS_OF",
+      false
+    ],
+    "need access to": [
+      "STEALS",
+      false
+    ],
+    "notified": [
+      "REPORTS",
+      false
+    ],
+    "observed": [
+      "REPORTS",
+      false
+    ],
+    "observed activity from": [
+      "REPORTS",
+      false
+    ],
+    "observed activity in": [
+      "REPORTS",
+      false
+    ],
+    "observed campaign targeting": [
+      "TARGETS",
+      false
+    ],
+    "observed cl0p in": [
+      "REPORTS",
+      false
+    ],
+    "observed employing jormungandr in": [
+      "REPORTS",
+      false
+    ],
+    "observed resurgence in activity": [
+      "REPORTS",
+      false
+    ],
+    "observed since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "occurred between": [
+      "OCCURRED_AT",
+      false
+    ],
+    "occurred in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "occurred on": [
+      "OCCURRED_AT",
+      false
+    ],
+    "offers": [
+      "ENABLES",
+      false
+    ],
+    "officially branded themselves as": [
+      "ALIAS_OF",
+      false
+    ],
+    "only needs": [
+      null,
+      false
+    ],
+    "opens": [
+      null,
+      false
+    ],
+    "operate using": [
+      "USES",
+      false
+    ],
+    "operates under": [
+      null,
+      false
+    ],
+    "operating since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "overlaps with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "owned by": [
+      "ASSOCIATED_WITH",
+      true
+    ],
+    "patched": [
+      "PATCHES",
+      false
+    ],
+    "patched as": [
+      "PATCHES",
+      false
+    ],
+    "patched in": [
+      "PATCHES",
+      false
+    ],
+    "patched vulnerability in": [
+      "PATCHES",
+      false
+    ],
+    "performed": [
+      "ENABLES",
+      false
+    ],
+    "performs": [
+      "ENABLES",
+      false
+    ],
+    "performs email credential theft since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "performs extortion via": [
+      "USES",
+      false
+    ],
+    "point to": [
+      null,
+      false
+    ],
+    "pose as": [
+      "TARGETS",
+      false
+    ],
+    "poses risk to": [
+      null,
+      false
+    ],
+    "potentially connected to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "prevents user from interacting with": [
+      "PATCHES",
+      false
+    ],
+    "previously associated with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "previously deployed": [
+      "DELIVERS",
+      false
+    ],
+    "previously distributed": [
+      "DELIVERS",
+      false
+    ],
+    "previously tracked as": [
+      "ALIAS_OF",
+      false
+    ],
+    "previously used ttps from": [
+      "USES",
+      false
+    ],
+    "primarily targets": [
+      "TARGETS",
+      false
+    ],
+    "provided": [
+      "ENABLES",
+      false
+    ],
+    "provides": [
+      "ENABLES",
+      false
+    ],
+    "proxies traffic through": [
+      "USES",
+      false
+    ],
+    "publicly disclosed on": [
+      "OCCURRED_AT",
+      false
+    ],
+    "publicly reported": [
+      "REPORTS",
+      false
+    ],
+    "published": [
+      "REPORTS",
+      false
+    ],
+    "published discoveries about": [
+      "REPORTS",
+      false
+    ],
+    "published stolen data from": [
+      "STEALS",
+      false
+    ],
+    "publishes": [
+      "REPORTS",
+      false
+    ],
+    "put up for sale on": [
+      null,
+      false
+    ],
+    "reads from": [
+      null,
+      false
+    ],
+    "reads values left by": [
+      null,
+      false
+    ],
+    "rebranded as": [
+      "ALIAS_OF",
+      false
+    ],
+    "received": [
+      null,
+      false
+    ],
+    "received rating": [
+      null,
+      false
+    ],
+    "receives": [
+      null,
+      false
+    ],
+    "receives commands through": [
+      "USES",
+      false
+    ],
+    "recruits": [
+      null,
+      false
+    ],
+    "redirect victims to": [
+      "TARGETS",
+      false
+    ],
+    "redirected users to": [
+      null,
+      false
+    ],
+    "redirects": [
+      null,
+      false
+    ],
+    "redirects cryptocurrency to": [
+      null,
+      false
+    ],
+    "refines and deploys protections against": [
+      "PATCHES",
+      false
+    ],
+    "relates to": [
+      null,
+      false
+    ],
+    "released": [
+      "REPORTS",
+      false
+    ],
+    "released a video analyzing": [
+      "REPORTS",
+      false
+    ],
+    "released fix for": [
+      "PATCHES",
+      false
+    ],
+    "released joint statement regarding": [
+      "REPORTS",
+      false
+    ],
+    "released patch for": [
+      "PATCHES",
+      false
+    ],
+    "released patches at": [
+      "PATCHES",
+      false
+    ],
+    "released patches for": [
+      "PATCHES",
+      false
+    ],
+    "released patches on": [
+      "PATCHES",
+      false
+    ],
+    "released report on": [
+      "REPORTS",
+      false
+    ],
+    "released security updates on": [
+      "PATCHES",
+      false
+    ],
+    "released security updates to address": [
+      "PATCHES",
+      false
+    ],
+    "released the patch on": [
+      "PATCHES",
+      false
+    ],
+    "released workaround for": [
+      "PATCHES",
+      false
+    ],
+    "relies on": [
+      "USES",
+      false
+    ],
+    "relies on finding": [
+      "USES",
+      false
+    ],
+    "remain": [
+      null,
+      false
+    ],
+    "remains focused on": [
+      "TARGETS",
+      false
+    ],
+    "renames locked files to": [
+      null,
+      false
+    ],
+    "replaces": [
+      null,
+      false
+    ],
+    "reported": [
+      "REPORTS",
+      false
+    ],
+    "reported by": [
+      "REPORTS",
+      true
+    ],
+    "reported cve-2022-2856 on": [
+      "REPORTS",
+      false
+    ],
+    "reported in": [
+      "REPORTS",
+      false
+    ],
+    "reportedly targeted": [
+      "TARGETS",
+      false
+    ],
+    "requires a key for": [
+      null,
+      false
+    ],
+    "resided in": [
+      "LOCATED_IN",
+      false
+    ],
+    "resides in": [
+      "LOCATED_IN",
+      false
+    ],
+    "resides within": [
+      "LOCATED_IN",
+      false
+    ],
+    "resolved": [
+      "PATCHES",
+      false
+    ],
+    "result in": [
+      "ENABLES",
+      false
+    ],
+    "resulted in": [
+      "ENABLES",
+      false
+    ],
+    "results in the deployment of": [
+      "DELIVERS",
+      false
+    ],
+    "retrieves": [
+      "STEALS",
+      false
+    ],
+    "retrieves additional payloads such as": [
+      "STEALS",
+      false
+    ],
+    "revamped": [
+      null,
+      false
+    ],
+    "rolled out security updates for": [
+      "PATCHES",
+      false
+    ],
+    "rotated keys potentially exposed by": [
+      "AFFECTS",
+      true
+    ],
+    "runs": [
+      null,
+      false
+    ],
+    "runs on": [
+      "USES",
+      false
+    ],
+    "sanctioned": [
+      null,
+      false
+    ],
+    "scans for": [
+      null,
+      false
+    ],
+    "scored": [
+      null,
+      false
+    ],
+    "screens": [
+      null,
+      false
+    ],
+    "sends": [
+      "DELIVERS",
+      false
+    ],
+    "sends credentials to": [
+      "DELIVERS",
+      false
+    ],
+    "sent": [
+      "DELIVERS",
+      false
+    ],
+    "sent as": [
+      "DELIVERS",
+      false
+    ],
+    "sent phishing emails in": [
+      "DELIVERS",
+      false
+    ],
+    "sent poc exploit to": [
+      "EXPLOITS",
+      false
+    ],
+    "sent to": [
+      "DELIVERS",
+      false
+    ],
+    "serve as": [
+      "IS_A",
+      false
+    ],
+    "shared": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "shared findings with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "shares": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "shares similarities with": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "specializes in": [
+      null,
+      false
+    ],
+    "spiked detections in": [
+      "REPORTS",
+      false
+    ],
+    "sponsors": [
+      null,
+      false
+    ],
+    "spread under guise of": [
+      "DELIVERS",
+      false
+    ],
+    "staged an intrusion against": [
+      null,
+      false
+    ],
+    "staged an intrusion from": [
+      null,
+      false
+    ],
+    "staged an intrusion until": [
+      null,
+      false
+    ],
+    "start with": [
+      null,
+      false
+    ],
+    "started": [
+      "OCCURRED_AT",
+      false
+    ],
+    "started exploitation in": [
+      "EXPLOITS",
+      false
+    ],
+    "started in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "started seeing": [
+      "OCCURRED_AT",
+      false
+    ],
+    "starts": [
+      null,
+      false
+    ],
+    "starts with": [
+      null,
+      false
+    ],
+    "steal bandwidth for": [
+      "STEALS",
+      false
+    ],
+    "steals": [
+      "STEALS",
+      false
+    ],
+    "stems from": [
+      null,
+      false
+    ],
+    "stole": [
+      "STEALS",
+      false
+    ],
+    "stores values to": [
+      null,
+      false
+    ],
+    "strongly associated with attacks in": [
+      "TARGETS",
+      false
+    ],
+    "successfully attacked": [
+      "TARGETS",
+      false
+    ],
+    "supports": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "switched to": [
+      "USES",
+      false
+    ],
+    "switched to using": [
+      "USES",
+      false
+    ],
+    "taken over by": [
+      null,
+      false
+    ],
+    "taken over in": [
+      null,
+      false
+    ],
+    "takes": [
+      null,
+      false
+    ],
+    "takes advantage of": [
+      "EXPLOITS",
+      false
+    ],
+    "target": [
+      "TARGETS",
+      false
+    ],
+    "targeted": [
+      "TARGETS",
+      false
+    ],
+    "targeted by": [
+      "TARGETS",
+      true
+    ],
+    "targeted organizations in": [
+      "TARGETS",
+      false
+    ],
+    "targets": [
+      "TARGETS",
+      false
+    ],
+    "targets users from": [
+      "TARGETS",
+      false
+    ],
+    "targets with credential phishing": [
+      "TARGETS",
+      false
+    ],
+    "terminate": [
+      null,
+      false
+    ],
+    "terminates": [
+      null,
+      false
+    ],
+    "threaten to expose": [
+      "AFFECTS",
+      false
+    ],
+    "threaten to launch": [
+      "DELIVERS",
+      false
+    ],
+    "tied to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "took responsibility for": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "took responsibility for ransomware attack on": [
+      "TARGETS",
+      false
+    ],
+    "tracked": [
+      "REPORTS",
+      false
+    ],
+    "tracked as": [
+      "ALIAS_OF",
+      false
+    ],
+    "tracked by": [
+      "REPORTS",
+      true
+    ],
+    "tracked under identifier": [
+      "REPORTS",
+      false
+    ],
+    "tracks": [
+      "REPORTS",
+      false
+    ],
+    "tricks users into submitting": [
+      "TARGETS",
+      false
+    ],
+    "tries to deactivate": [
+      null,
+      false
+    ],
+    "uncovered": [
+      "REPORTS",
+      false
+    ],
+    "updated": [
+      null,
+      false
+    ],
+    "uploaded to": [
+      null,
+      false
+    ],
+    "urged customers to immediately patch": [
+      "PATCHES",
+      false
+    ],
+    "urging users to patch": [
+      "PATCHES",
+      false
+    ],
+    "use": [
+      "USES",
+      false
+    ],
+    "use lures relating to": [
+      "USES",
+      false
+    ],
+    "use stolen sendgrid credentials for": [
+      "USES",
+      false
+    ],
+    "use stolen twilio credentials for": [
+      "USES",
+      false
+    ],
+    "use tactics for": [
+      "USES",
+      false
+    ],
+    "used": [
+      "USES",
+      false
+    ],
+    "used algorithms": [
+      "USES",
+      false
+    ],
+    "used as": [
+      "USES",
+      false
+    ],
+    "used as attack vector by": [
+      "TARGETS",
+      false
+    ],
+    "used attachments containing": [
+      "USES",
+      false
+    ],
+    "used bait": [
+      "USES",
+      false
+    ],
+    "used by": [
+      "USES",
+      true
+    ],
+    "used by attackers for": [
+      "TARGETS",
+      false
+    ],
+    "used elevated permission to move laterally to": [
+      "USES",
+      false
+    ],
+    "used extensions": [
+      "USES",
+      false
+    ],
+    "used for": [
+      "ENABLES",
+      false
+    ],
+    "used for exploiting": [
+      "EXPLOITS",
+      false
+    ],
+    "used in": [
+      "USES",
+      false
+    ],
+    "used in attacks against": [
+      "TARGETS",
+      false
+    ],
+    "used lures focused on": [
+      "USES",
+      false
+    ],
+    "used malware for": [
+      "USES",
+      false
+    ],
+    "used to deliver": [
+      "DELIVERS",
+      false
+    ],
+    "used to deploy": [
+      "DELIVERS",
+      false
+    ],
+    "used to execute": [
+      "DELIVERS",
+      false
+    ],
+    "used to gain": [
+      "ENABLES",
+      false
+    ],
+    "used to monitor": [
+      "REPORTS",
+      false
+    ],
+    "used to push": [
+      "DELIVERS",
+      false
+    ],
+    "used to steal": [
+      "STEALS",
+      false
+    ],
+    "used to target": [
+      "TARGETS",
+      false
+    ],
+    "used tools in activity during": [
+      "USES",
+      false
+    ],
+    "uses": [
+      "USES",
+      false
+    ],
+    "uses campaign for": [
+      "USES",
+      false
+    ],
+    "uses encryption scheme": [
+      "USES",
+      false
+    ],
+    "uses infection chains via": [
+      "USES",
+      false
+    ],
+    "uses new tactic for": [
+      "USES",
+      false
+    ],
+    "uses tactics with": [
+      "USES",
+      false
+    ],
+    "uses tool for scouting": [
+      "USES",
+      false
+    ],
+    "uses vpn access to": [
+      "USES",
+      false
+    ],
+    "using": [
+      "USES",
+      false
+    ],
+    "utilized": [
+      "USES",
+      false
+    ],
+    "utilized other ransomware encryptors": [
+      "USES",
+      false
+    ],
+    "utilizes": [
+      "USES",
+      false
+    ],
+    "warned about": [
+      "REPORTS",
+      false
+    ],
+    "warned of ongoing exploitation on": [
+      "EXPLOITS",
+      false
+    ],
+    "was attacked in": [
+      "TARGETS",
+      false
+    ],
+    "was attributed to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "was classified as": [
+      "IS_A",
+      false
+    ],
+    "was debuted in": [
+      "IS_A",
+      false
+    ],
+    "was delivered using": [
+      "USES",
+      false
+    ],
+    "was deployed against": [
+      "DELIVERS",
+      false
+    ],
+    "was detected on": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was disclosed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was discovered by": [
+      "REPORTS",
+      true
+    ],
+    "was discovered in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was engaged in": [
+      "IS_A",
+      false
+    ],
+    "was exploited by": [
+      "EXPLOITS",
+      true
+    ],
+    "was exploited in": [
+      "EXPLOITS",
+      false
+    ],
+    "was first discovered in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was first documented in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was first observed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was first reported in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was formerly tracked as": [
+      "ALIAS_OF",
+      false
+    ],
+    "was initially attributed to": [
+      "ASSOCIATED_WITH",
+      false
+    ],
+    "was intended to exploit": [
+      "EXPLOITS",
+      false
+    ],
+    "was known as": [
+      "ALIAS_OF",
+      false
+    ],
+    "was observed": [
+      "REPORTS",
+      false
+    ],
+    "was observed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was observed on": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was observed since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was patched in": [
+      "PATCHES",
+      false
+    ],
+    "was patched on": [
+      "PATCHES",
+      false
+    ],
+    "was publicly disclosed in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was published in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was released by": [
+      "REPORTS",
+      true
+    ],
+    "was released in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "was released with": [
+      "REPORTS",
+      false
+    ],
+    "was rolled out on": [
+      "IS_A",
+      false
+    ],
+    "was signed using": [
+      "USES",
+      false
+    ],
+    "was uploaded to virustotal from": [
+      "IS_A",
+      false
+    ],
+    "was used between": [
+      "USES",
+      false
+    ],
+    "was used by": [
+      "USES",
+      true
+    ],
+    "was used since": [
+      "OCCURRED_AT",
+      false
+    ],
+    "website was redirecting visitors to": [
+      "IS_A",
+      false
+    ],
+    "were chained together as": [
+      "IS_A",
+      false
+    ],
+    "were compromised with": [
+      "TARGETS",
+      false
+    ],
+    "were distributed via": [
+      "USES",
+      false
+    ],
+    "were exploited in": [
+      "EXPLOITS",
+      false
+    ],
+    "were located in": [
+      "LOCATED_IN",
+      false
+    ],
+    "were observed beginning in": [
+      "OCCURRED_AT",
+      false
+    ],
+    "wipes": [
+      null,
+      false
+    ],
+    "worked on": [
+      null,
+      false
+    ],
+    "works on": [
+      null,
+      false
+    ],
+    "writes": [
+      null,
+      false
+    ],
+    "written into": [
+      null,
+      false
+    ]
+  }
+}

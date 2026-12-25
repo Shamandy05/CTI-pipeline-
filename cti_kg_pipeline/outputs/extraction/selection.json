@@ -1,0 +1,669 @@
+{
+  "selected_model": "securebert",
+  "rule": "highest validation triple F1, then entity F1",
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.5.0",
+    "numpy": "2.4.6",
+    "device": "Tesla T4"
+  },
+  "models": {
+    "bert-base": {
+      "encoder_learning_rate": 5e-05,
+      "epoch": 8,
+      "threshold": 0.9,
+      "entity": {
+        "precision": 0.3047619047619048,
+        "recall": 0.5194805194805194,
+        "f1": 0.38415366146458585,
+        "correct": 160,
+        "predicted": 525,
+        "gold": 308
+      },
+      "triple": {
+        "precision": 0.2235294117647059,
+        "recall": 0.09844559585492228,
+        "f1": 0.1366906474820144,
+        "correct": 19,
+        "predicted": 85,
+        "gold": 193
+      }
+    },
+    "securebert": {
+      "encoder_learning_rate": 2e-05,
+      "epoch": 8,
+      "threshold": 0.7,
+      "entity": {
+        "precision": 0.3588621444201313,
+        "recall": 0.5324675324675324,
+        "f1": 0.42875816993464055,
+        "correct": 164,
+        "predicted": 457,
+        "gold": 308
+      },
+      "triple": {
+        "precision": 0.18518518518518517,
+        "recall": 0.12953367875647667,
+        "f1": 0.1524390243902439,
+        "correct": 25,
+        "predicted": 135,
+        "gold": 193
+      }
+    }
+  },
+  "all_runs": [
+    {
+      "model": "bert-base",
+      "settings": {
+        "model": {
+          "name": "google-bert/bert-base-cased",
+          "revision": "cd5ef92a9fb2f889e972770a36d4ed042daf221e"
+        },
+        "encoder_learning_rate": 2e-05,
+        "seed": 42,
+        "max_tokens": 512,
+        "training": {
+          "head_learning_rate": 0.001,
+          "weight_decay": 0.01,
+          "warmup_fraction": 0.1,
+          "dropout": 0.1,
+          "max_epochs": 20,
+          "patience": 5,
+          "batch_size": 4,
+          "negatives_per_positive": 5,
+          "thresholds": [
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ]
+        }
+      },
+      "validation": {
+        "epoch": 5,
+        "threshold": 0.7,
+        "entity": {
+          "precision": 0.24453280318091453,
+          "recall": 0.39935064935064934,
+          "f1": 0.3033292231812577,
+          "correct": 123,
+          "predicted": 503,
+          "gold": 308
+        },
+        "triple": {
+          "precision": 0.11504424778761062,
+          "recall": 0.06735751295336788,
+          "f1": 0.08496732026143791,
+          "correct": 13,
+          "predicted": 113,
+          "gold": 193
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 4.192042724141535,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 5
+        },
+        {
+          "epoch": 2,
+          "loss": 2.0509932378552995,
+          "threshold": 0.3,
+          "entity_f1": 0.12480974124809739,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 3,
+          "loss": 1.4239103861574858,
+          "threshold": 0.5,
+          "entity_f1": 0.22399999999999998,
+          "triple_f1": 0.03116883116883117,
+          "seconds": 4
+        },
+        {
+          "epoch": 4,
+          "loss": 1.0608331279934577,
+          "threshold": 0.6,
+          "entity_f1": 0.27546296296296297,
+          "triple_f1": 0.07430340557275543,
+          "seconds": 4
+        },
+        {
+          "epoch": 5,
+          "loss": 0.8457099536679825,
+          "threshold": 0.7,
+          "entity_f1": 0.3033292231812577,
+          "triple_f1": 0.08496732026143791,
+          "seconds": 4
+        },
+        {
+          "epoch": 6,
+          "loss": 0.6770545626586338,
+          "threshold": 0.5,
+          "entity_f1": 0.3228247162673392,
+          "triple_f1": 0.08247422680412371,
+          "seconds": 4
+        },
+        {
+          "epoch": 7,
+          "loss": 0.5266827772248466,
+          "threshold": 0.6,
+          "entity_f1": 0.32378580323785805,
+          "triple_f1": 0.07449856733524356,
+          "seconds": 4
+        },
+        {
+          "epoch": 8,
+          "loss": 0.42728441278889495,
+          "threshold": 0.9,
+          "entity_f1": 0.33546734955185664,
+          "triple_f1": 0.07905138339920947,
+          "seconds": 4
+        },
+        {
+          "epoch": 9,
+          "loss": 0.34536736360136067,
+          "threshold": 0.7,
+          "entity_f1": 0.3258869908015769,
+          "triple_f1": 0.058823529411764705,
+          "seconds": 4
+        },
+        {
+          "epoch": 10,
+          "loss": 0.29346507506550484,
+          "threshold": 0.8,
+          "entity_f1": 0.3316582914572864,
+          "triple_f1": 0.05818181818181818,
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "model": "bert-base",
+      "settings": {
+        "model": {
+          "name": "google-bert/bert-base-cased",
+          "revision": "cd5ef92a9fb2f889e972770a36d4ed042daf221e"
+        },
+        "encoder_learning_rate": 5e-05,
+        "seed": 42,
+        "max_tokens": 512,
+        "training": {
+          "head_learning_rate": 0.001,
+          "weight_decay": 0.01,
+          "warmup_fraction": 0.1,
+          "dropout": 0.1,
+          "max_epochs": 20,
+          "patience": 5,
+          "batch_size": 4,
+          "negatives_per_positive": 5,
+          "thresholds": [
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ]
+        }
+      },
+      "validation": {
+        "epoch": 8,
+        "threshold": 0.9,
+        "entity": {
+          "precision": 0.3047619047619048,
+          "recall": 0.5194805194805194,
+          "f1": 0.38415366146458585,
+          "correct": 160,
+          "predicted": 525,
+          "gold": 308
+        },
+        "triple": {
+          "precision": 0.2235294117647059,
+          "recall": 0.09844559585492228,
+          "f1": 0.1366906474820144,
+          "correct": 19,
+          "predicted": 85,
+          "gold": 193
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 3.883022717709811,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 2,
+          "loss": 1.9000241284100514,
+          "threshold": 0.3,
+          "entity_f1": 0.1794871794871795,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 3,
+          "loss": 1.2790941809708218,
+          "threshold": 0.6,
+          "entity_f1": 0.24867162592986186,
+          "triple_f1": 0.062068965517241385,
+          "seconds": 4
+        },
+        {
+          "epoch": 4,
+          "loss": 0.9035771725312719,
+          "threshold": 0.6,
+          "entity_f1": 0.3012345679012346,
+          "triple_f1": 0.08450704225352113,
+          "seconds": 4
+        },
+        {
+          "epoch": 5,
+          "loss": 0.6366186434367918,
+          "threshold": 0.8,
+          "entity_f1": 0.31880448318804483,
+          "triple_f1": 0.08921933085501858,
+          "seconds": 4
+        },
+        {
+          "epoch": 6,
+          "loss": 0.4444061883215634,
+          "threshold": 0.8,
+          "entity_f1": 0.33775633293124246,
+          "triple_f1": 0.10980392156862745,
+          "seconds": 4
+        },
+        {
+          "epoch": 7,
+          "loss": 0.3281968578977405,
+          "threshold": 0.8,
+          "entity_f1": 0.38569604086845466,
+          "triple_f1": 0.1292517006802721,
+          "seconds": 4
+        },
+        {
+          "epoch": 8,
+          "loss": 0.24332926633223048,
+          "threshold": 0.9,
+          "entity_f1": 0.38415366146458585,
+          "triple_f1": 0.1366906474820144,
+          "seconds": 4
+        },
+        {
+          "epoch": 9,
+          "loss": 0.18442560556643414,
+          "threshold": 0.8,
+          "entity_f1": 0.36991368680641185,
+          "triple_f1": 0.1313868613138686,
+          "seconds": 4
+        },
+        {
+          "epoch": 10,
+          "loss": 0.1546406177979595,
+          "threshold": 0.8,
+          "entity_f1": 0.33251833740831294,
+          "triple_f1": 0.09966777408637874,
+          "seconds": 4
+        },
+        {
+          "epoch": 11,
+          "loss": 0.11978422105312347,
+          "threshold": 0.8,
+          "entity_f1": 0.3685503685503686,
+          "triple_f1": 0.11801242236024846,
+          "seconds": 4
+        },
+        {
+          "epoch": 12,
+          "loss": 0.10624035265085832,
+          "threshold": 0.7,
+          "entity_f1": 0.37073170731707317,
+          "triple_f1": 0.12418300653594772,
+          "seconds": 4
+        },
+        {
+          "epoch": 13,
+          "loss": 0.08722409381056731,
+          "threshold": 0.8,
+          "entity_f1": 0.34782608695652173,
+          "triple_f1": 0.1081081081081081,
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "model": "securebert",
+      "settings": {
+        "model": {
+          "name": "ehsanaghaei/SecureBERT",
+          "revision": "3a47918dd874e5c769efd152b51c5756a953fb67"
+        },
+        "encoder_learning_rate": 2e-05,
+        "seed": 42,
+        "max_tokens": 512,
+        "training": {
+          "head_learning_rate": 0.001,
+          "weight_decay": 0.01,
+          "warmup_fraction": 0.1,
+          "dropout": 0.1,
+          "max_epochs": 20,
+          "patience": 5,
+          "batch_size": 4,
+          "negatives_per_positive": 5,
+          "thresholds": [
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ]
+        }
+      },
+      "validation": {
+        "epoch": 8,
+        "threshold": 0.7,
+        "entity": {
+          "precision": 0.3588621444201313,
+          "recall": 0.5324675324675324,
+          "f1": 0.42875816993464055,
+          "correct": 164,
+          "predicted": 457,
+          "gold": 308
+        },
+        "triple": {
+          "precision": 0.18518518518518517,
+          "recall": 0.12953367875647667,
+          "f1": 0.1524390243902439,
+          "correct": 25,
+          "predicted": 135,
+          "gold": 193
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 5.167063155264224,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 2,
+          "loss": 2.7569018669848173,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 3,
+          "loss": 1.7925337103177916,
+          "threshold": 0.4,
+          "entity_f1": 0.2646502835538752,
+          "triple_f1": 0.02608695652173913,
+          "seconds": 4
+        },
+        {
+          "epoch": 4,
+          "loss": 1.2793924651055966,
+          "threshold": 0.5,
+          "entity_f1": 0.3755215577190542,
+          "triple_f1": 0.09667673716012086,
+          "seconds": 4
+        },
+        {
+          "epoch": 5,
+          "loss": 1.0377444163808283,
+          "threshold": 0.7,
+          "entity_f1": 0.35174418604651164,
+          "triple_f1": 0.08888888888888888,
+          "seconds": 4
+        },
+        {
+          "epoch": 6,
+          "loss": 0.8803117848792166,
+          "threshold": 0.6,
+          "entity_f1": 0.41408450704225347,
+          "triple_f1": 0.12962962962962962,
+          "seconds": 4
+        },
+        {
+          "epoch": 7,
+          "loss": 0.7499465841167378,
+          "threshold": 0.6,
+          "entity_f1": 0.4293478260869565,
+          "triple_f1": 0.13333333333333336,
+          "seconds": 4
+        },
+        {
+          "epoch": 8,
+          "loss": 0.6534997719638752,
+          "threshold": 0.7,
+          "entity_f1": 0.42875816993464055,
+          "triple_f1": 0.1524390243902439,
+          "seconds": 4
+        },
+        {
+          "epoch": 9,
+          "loss": 0.5615176451656053,
+          "threshold": 0.7,
+          "entity_f1": 0.40214477211796246,
+          "triple_f1": 0.11081794195250659,
+          "seconds": 4
+        },
+        {
+          "epoch": 10,
+          "loss": 0.49299926859027937,
+          "threshold": 0.7,
+          "entity_f1": 0.4285714285714286,
+          "triple_f1": 0.14168937329700274,
+          "seconds": 4
+        },
+        {
+          "epoch": 11,
+          "loss": 0.43026510499558357,
+          "threshold": 0.7,
+          "entity_f1": 0.42875816993464055,
+          "triple_f1": 0.1352112676056338,
+          "seconds": 4
+        },
+        {
+          "epoch": 12,
+          "loss": 0.3874276291649297,
+          "threshold": 0.6,
+          "entity_f1": 0.4344262295081967,
+          "triple_f1": 0.12138728323699421,
+          "seconds": 4
+        },
+        {
+          "epoch": 13,
+          "loss": 0.34685352782033524,
+          "threshold": 0.9,
+          "entity_f1": 0.43443708609271525,
+          "triple_f1": 0.14901960784313725,
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "model": "securebert",
+      "settings": {
+        "model": {
+          "name": "ehsanaghaei/SecureBERT",
+          "revision": "3a47918dd874e5c769efd152b51c5756a953fb67"
+        },
+        "encoder_learning_rate": 5e-05,
+        "seed": 42,
+        "max_tokens": 512,
+        "training": {
+          "head_learning_rate": 0.001,
+          "weight_decay": 0.01,
+          "warmup_fraction": 0.1,
+          "dropout": 0.1,
+          "max_epochs": 20,
+          "patience": 5,
+          "batch_size": 4,
+          "negatives_per_positive": 5,
+          "thresholds": [
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ]
+        }
+      },
+      "validation": {
+        "epoch": 9,
+        "threshold": 0.8,
+        "entity": {
+          "precision": 0.37799043062200954,
+          "recall": 0.512987012987013,
+          "f1": 0.43526170798898073,
+          "correct": 158,
+          "predicted": 418,
+          "gold": 308
+        },
+        "triple": {
+          "precision": 0.22988505747126436,
+          "recall": 0.10362694300518134,
+          "f1": 0.14285714285714285,
+          "correct": 20,
+          "predicted": 87,
+          "gold": 193
+        }
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 4.833670593657583,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 2,
+          "loss": 2.383186785679943,
+          "threshold": 0.3,
+          "entity_f1": 0.0,
+          "triple_f1": 0.0,
+          "seconds": 4
+        },
+        {
+          "epoch": 3,
+          "loss": 1.684442236738385,
+          "threshold": 0.3,
+          "entity_f1": 0.3352272727272727,
+          "triple_f1": 0.056224899598393566,
+          "seconds": 4
+        },
+        {
+          "epoch": 4,
+          "loss": 1.1865386400582656,
+          "threshold": 0.4,
+          "entity_f1": 0.40519480519480516,
+          "triple_f1": 0.11876484560570072,
+          "seconds": 4
+        },
+        {
+          "epoch": 5,
+          "loss": 0.9164290180746114,
+          "threshold": 0.7,
+          "entity_f1": 0.39789196310935443,
+          "triple_f1": 0.11242603550295859,
+          "seconds": 4
+        },
+        {
+          "epoch": 6,
+          "loss": 0.7361612477392521,
+          "threshold": 0.7,
+          "entity_f1": 0.43007518796992483,
+          "triple_f1": 0.10273972602739725,
+          "seconds": 4
+        },
+        {
+          "epoch": 7,
+          "loss": 0.554319753961743,
+          "threshold": 0.7,
+          "entity_f1": 0.42524005486968447,
+          "triple_f1": 0.13013698630136988,
+          "seconds": 4
+        },
+        {
+          "epoch": 8,
+          "loss": 0.4302747699449647,
+          "threshold": 0.5,
+          "entity_f1": 0.4207858048162231,
+          "triple_f1": 0.1201550387596899,
+          "seconds": 4
+        },
+        {
+          "epoch": 9,
+          "loss": 0.3425140195297745,
+          "threshold": 0.8,
+          "entity_f1": 0.43526170798898073,
+          "triple_f1": 0.14285714285714285,
+          "seconds": 4
+        },
+        {
+          "epoch": 10,
+          "loss": 0.27938110648461106,
+          "threshold": 0.8,
+          "entity_f1": 0.4181091877496671,
+          "triple_f1": 0.125,
+          "seconds": 4
+        },
+        {
+          "epoch": 11,
+          "loss": 0.23076388858399302,
+          "threshold": 0.8,
+          "entity_f1": 0.4054388133498146,
+          "triple_f1": 0.1095890410958904,
+          "seconds": 4
+        },
+        {
+          "epoch": 12,
+          "loss": 0.18940733513742122,
+          "threshold": 0.4,
+          "entity_f1": 0.45118733509234826,
+          "triple_f1": 0.12394366197183097,
+          "seconds": 4
+        },
+        {
+          "epoch": 13,
+          "loss": 0.15858608540498986,
+          "threshold": 0.7,
+          "entity_f1": 0.46008119079837617,
+          "triple_f1": 0.12698412698412698,
+          "seconds": 4
+        },
+        {
+          "epoch": 14,
+          "loss": 0.13125741622357998,
+          "threshold": 0.4,
+          "entity_f1": 0.42287234042553196,
+          "triple_f1": 0.1176470588235294,
+          "seconds": 4
+        }
+      ]
+    }
+  ]
+}

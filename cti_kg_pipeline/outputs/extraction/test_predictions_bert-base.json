@@ -1,0 +1,7493 @@
+[
+  {
+    "report_id": "an-in-depth-look-at-quantum-ransomware",
+    "mentions": [
+      {
+        "start": 14,
+        "end": 25,
+        "text": "August 2021",
+        "type": "Time"
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "text": "Quantum ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 63,
+        "end": 77,
+        "text": "Quantum Locker",
+        "type": "Malware"
+      },
+      {
+        "start": 89,
+        "end": 103,
+        "text": "Quantum Locker",
+        "type": "Malware"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "AstroLocker",
+        "type": "Malware"
+      },
+      {
+        "start": 141,
+        "end": 152,
+        "text": "MountLocker",
+        "type": "Malware"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "XingLocker",
+        "type": "Malware"
+      },
+      {
+        "start": 198,
+        "end": 199,
+        "text": "I",
+        "type": "Organization"
+      },
+      {
+        "start": 202,
+        "end": 203,
+        "text": "l",
+        "type": "Organization"
+      },
+      {
+        "start": 220,
+        "end": 227,
+        "text": "Quantum",
+        "type": "Attacker"
+      },
+      {
+        "start": 311,
+        "end": 325,
+        "text": "Conti Team Two",
+        "type": "Attacker"
+      },
+      {
+        "start": 329,
+        "end": 339,
+        "text": "April 2022",
+        "type": "Time"
+      },
+      {
+        "start": 437,
+        "end": 446,
+        "text": "BazarCall",
+        "type": "Malware"
+      },
+      {
+        "start": 455,
+        "end": 466,
+        "text": "Jormungandr",
+        "type": "Malware"
+      },
+      {
+        "start": 505,
+        "end": 510,
+        "text": "OSINT",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 512,
+        "end": 515,
+        "text": "spa",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 534,
+        "end": 556,
+        "text": "call center operations",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 558,
+        "end": 567,
+        "text": "BazarCall",
+        "type": "Malware"
+      },
+      {
+        "start": 602,
+        "end": 620,
+        "text": "call-back phishing",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 645,
+        "end": 655,
+        "text": "early 2021",
+        "type": "Time"
+      },
+      {
+        "start": 669,
+        "end": 675,
+        "text": "vector",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 684,
+        "end": 685,
+        "text": "R",
+        "type": "Malware"
+      },
+      {
+        "start": 685,
+        "end": 687,
+        "text": "yu",
+        "type": "Attacker"
+      },
+      {
+        "start": 687,
+        "end": 699,
+        "text": "k ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 721,
+        "end": 724,
+        "text": "Con",
+        "type": "Attacker"
+      },
+      {
+        "start": 729,
+        "end": 738,
+        "text": "BazarCall",
+        "type": "Malware"
+      },
+      {
+        "start": 1007,
+        "end": 1019,
+        "text": "threat actor",
+        "type": "Attacker"
+      },
+      {
+        "start": 1184,
+        "end": 1186,
+        "text": "in",
+        "type": "Attacker"
+      },
+      {
+        "start": 1602,
+        "end": 1620,
+        "text": "ransomware attacks",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 1669,
+        "end": 1682,
+        "text": "threat actors",
+        "type": "Attacker"
+      },
+      {
+        "start": 1813,
+        "end": 1820,
+        "text": "Quantum",
+        "type": "Attacker"
+      },
+      {
+        "start": 1823,
+        "end": 1825,
+        "text": "Ba",
+        "type": "Malware"
+      },
+      {
+        "start": 1970,
+        "end": 1972,
+        "text": "ch",
+        "type": "Malware"
+      },
+      {
+        "start": 1975,
+        "end": 1977,
+        "text": "Mo",
+        "type": "Malware"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 1,
+        "object": 0,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.9588
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.961034
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.776077
+      },
+      {
+        "subject": 1,
+        "object": 11,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.688107
+      },
+      {
+        "subject": 1,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.523794
+      },
+      {
+        "subject": 1,
+        "object": 20,
+        "relation": "IS_A",
+        "confidence": 0.490837
+      },
+      {
+        "subject": 2,
+        "object": 0,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.500193
+      },
+      {
+        "subject": 2,
+        "object": 1,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.879314
+      },
+      {
+        "subject": 3,
+        "object": 0,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.498406
+      },
+      {
+        "subject": 3,
+        "object": 1,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.409716
+      },
+      {
+        "subject": 3,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.433812
+      },
+      {
+        "subject": 7,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.831017
+      },
+      {
+        "subject": 7,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.770408
+      },
+      {
+        "subject": 7,
+        "object": 6,
+        "relation": "REPORTS",
+        "confidence": 0.968846
+      },
+      {
+        "subject": 7,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.965136
+      },
+      {
+        "subject": 7,
+        "object": 10,
+        "relation": "REPORTS",
+        "confidence": 0.501507
+      },
+      {
+        "subject": 7,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.632771
+      },
+      {
+        "subject": 7,
+        "object": 17,
+        "relation": "REPORTS",
+        "confidence": 0.600453
+      },
+      {
+        "subject": 7,
+        "object": 23,
+        "relation": "REPORTS",
+        "confidence": 0.573678
+      },
+      {
+        "subject": 8,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.824265
+      },
+      {
+        "subject": 8,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.76002
+      },
+      {
+        "subject": 8,
+        "object": 6,
+        "relation": "REPORTS",
+        "confidence": 0.951445
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.984986
+      },
+      {
+        "subject": 8,
+        "object": 10,
+        "relation": "REPORTS",
+        "confidence": 0.417661
+      },
+      {
+        "subject": 8,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.584753
+      },
+      {
+        "subject": 8,
+        "object": 17,
+        "relation": "REPORTS",
+        "confidence": 0.547819
+      },
+      {
+        "subject": 8,
+        "object": 23,
+        "relation": "REPORTS",
+        "confidence": 0.530934
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "IS_A",
+        "confidence": 0.342821
+      },
+      {
+        "subject": 17,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.621348
+      },
+      {
+        "subject": 17,
+        "object": 20,
+        "relation": "IS_A",
+        "confidence": 0.801658
+      },
+      {
+        "subject": 21,
+        "object": 20,
+        "relation": "USES",
+        "confidence": 0.617013
+      },
+      {
+        "subject": 22,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.709981
+      },
+      {
+        "subject": 22,
+        "object": 20,
+        "relation": "USES",
+        "confidence": 0.628753
+      },
+      {
+        "subject": 23,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.725584
+      },
+      {
+        "subject": 23,
+        "object": 20,
+        "relation": "IS_A",
+        "confidence": 0.395629
+      },
+      {
+        "subject": 25,
+        "object": 20,
+        "relation": "IS_A",
+        "confidence": 0.652205
+      }
+    ]
+  },
+  {
+    "report_id": "an-in-depth-look-at-rhysida-ransomware",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Rhysida",
+        "type": "Attacker"
+      },
+      {
+        "start": 8,
+        "end": 18,
+        "text": "ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "text": "May 2023",
+        "type": "Time"
+      },
+      {
+        "start": 145,
+        "end": 148,
+        "text": "the",
+        "type": "Organization"
+      },
+      {
+        "start": 149,
+        "end": 161,
+        "text": "Chilean Army",
+        "type": "Organization"
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "text": "documents",
+        "type": "Information"
+      },
+      {
+        "start": 271,
+        "end": 296,
+        "text": "Prospect Medical Holdings",
+        "type": "Organization"
+      },
+      {
+        "start": 311,
+        "end": 320,
+        "text": "hospitals",
+        "type": "Organization"
+      },
+      {
+        "start": 325,
+        "end": 352,
+        "text": "166 clinics across the U.S.",
+        "type": "Organization"
+      },
+      {
+        "start": 380,
+        "end": 430,
+        "text": "U.S. Department of Health and Human Services (HC3)",
+        "type": "Organization"
+      },
+      {
+        "start": 442,
+        "end": 449,
+        "text": "Rhysida",
+        "type": "Attacker"
+      },
+      {
+        "start": 481,
+        "end": 498,
+        "text": "healthcare sector",
+        "type": "Organization"
+      },
+      {
+        "start": 500,
+        "end": 507,
+        "text": "Rhysida",
+        "type": "Attacker"
+      },
+      {
+        "start": 560,
+        "end": 576,
+        "text": "phishing tactics",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 601,
+        "end": 614,
+        "text": "Cobalt Strike",
+        "type": "Tool"
+      },
+      {
+        "start": 619,
+        "end": 642,
+        "text": "lateral movement within",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 647,
+        "end": 653,
+        "text": "system",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 673,
+        "end": 679,
+        "text": "threat",
+        "type": "Attacker"
+      },
+      {
+        "start": 691,
+        "end": 697,
+        "text": "PsExec",
+        "type": "Tool"
+      },
+      {
+        "start": 713,
+        "end": 731,
+        "text": "PowerShell scripts",
+        "type": "Malware"
+      },
+      {
+        "start": 740,
+        "end": 747,
+        "text": "Rhysida",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 748,
+        "end": 754,
+        "text": "ransom",
+        "type": "Malware"
+      },
+      {
+        "start": 754,
+        "end": 766,
+        "text": "ware payload",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 772,
+        "end": 777,
+        "text": "Power",
+        "type": "Malware"
+      },
+      {
+        "start": 800,
+        "end": 801,
+        "text": "g",
+        "type": "Malware"
+      },
+      {
+        "start": 802,
+        "end": 805,
+        "text": "ps1",
+        "type": "Malware"
+      },
+      {
+        "start": 824,
+        "end": 834,
+        "text": "Trojan.PS1",
+        "type": "Malware"
+      },
+      {
+        "start": 834,
+        "end": 835,
+        "text": ".",
+        "type": "Indicator"
+      },
+      {
+        "start": 835,
+        "end": 842,
+        "text": "SILENTK",
+        "type": "Malware"
+      },
+      {
+        "start": 842,
+        "end": 844,
+        "text": "IL",
+        "type": "Indicator"
+      },
+      {
+        "start": 844,
+        "end": 845,
+        "text": "L",
+        "type": "Malware"
+      },
+      {
+        "start": 845,
+        "end": 847,
+        "text": ".A",
+        "type": "Indicator"
+      },
+      {
+        "start": 984,
+        "end": 1012,
+        "text": "remote desktop protocol (RDP",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 1012,
+        "end": 1013,
+        "text": ")",
+        "type": "Credential"
+      },
+      {
+        "start": 1014,
+        "end": 1028,
+        "text": "configurations",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 1048,
+        "end": 1078,
+        "text": "active directory (AD) password",
+        "type": "Credential"
+      },
+      {
+        "start": 1153,
+        "end": 1159,
+        "text": "threat",
+        "type": "Attacker"
+      },
+      {
+        "start": 1203,
+        "end": 1213,
+        "text": "PowerShell",
+        "type": "Malware"
+      },
+      {
+        "start": 1225,
+        "end": 1243,
+        "text": "Rhysida ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 1245,
+        "end": 1252,
+        "text": "Rhysida",
+        "type": "Attacker"
+      },
+      {
+        "start": 1260,
+        "end": 1276,
+        "text": "4096-bit RSA key",
+        "type": "Indicator"
+      },
+      {
+        "start": 1281,
+        "end": 1282,
+        "text": "A",
+        "type": "Indicator"
+      },
+      {
+        "start": 1282,
+        "end": 1288,
+        "text": "ES-CTR",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 1293,
+        "end": 1308,
+        "text": "file encryption",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 1362,
+        "end": 1380,
+        "text": ".rhysida extension",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 1404,
+        "end": 1415,
+        "text": "ransom note",
+        "type": "Indicator"
+      },
+      {
+        "start": 1422,
+        "end": 1431,
+        "text": "CriticalB",
+        "type": "Malware"
+      },
+      {
+        "start": 1431,
+        "end": 1448,
+        "text": "reachDetected.pdf",
+        "type": "Indicator"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.889529
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "TARGETS",
+        "confidence": 0.664606
+      },
+      {
+        "subject": 0,
+        "object": 4,
+        "relation": "TARGETS",
+        "confidence": 0.685411
+      },
+      {
+        "subject": 0,
+        "object": 5,
+        "relation": "REPORTS",
+        "confidence": 0.272737
+      },
+      {
+        "subject": 0,
+        "object": 6,
+        "relation": "TARGETS",
+        "confidence": 0.672129
+      },
+      {
+        "subject": 0,
+        "object": 7,
+        "relation": "TARGETS",
+        "confidence": 0.851116
+      },
+      {
+        "subject": 0,
+        "object": 8,
+        "relation": "TARGETS",
+        "confidence": 0.595798
+      },
+      {
+        "subject": 0,
+        "object": 11,
+        "relation": "TARGETS",
+        "confidence": 0.70225
+      },
+      {
+        "subject": 0,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.902909
+      },
+      {
+        "subject": 0,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.905496
+      },
+      {
+        "subject": 0,
+        "object": 15,
+        "relation": "USES",
+        "confidence": 0.574961
+      },
+      {
+        "subject": 0,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.906637
+      },
+      {
+        "subject": 0,
+        "object": 19,
+        "relation": "USES",
+        "confidence": 0.548186
+      },
+      {
+        "subject": 0,
+        "object": 41,
+        "relation": "USES",
+        "confidence": 0.689196
+      },
+      {
+        "subject": 0,
+        "object": 42,
+        "relation": "USES",
+        "confidence": 0.71219
+      },
+      {
+        "subject": 1,
+        "object": 0,
+        "relation": "ALIAS_OF",
+        "confidence": 0.538314
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.9625
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "TARGETS",
+        "confidence": 0.908356
+      },
+      {
+        "subject": 1,
+        "object": 4,
+        "relation": "TARGETS",
+        "confidence": 0.914521
+      },
+      {
+        "subject": 1,
+        "object": 5,
+        "relation": "TARGETS",
+        "confidence": 0.282183
+      },
+      {
+        "subject": 1,
+        "object": 6,
+        "relation": "TARGETS",
+        "confidence": 0.909478
+      },
+      {
+        "subject": 1,
+        "object": 7,
+        "relation": "TARGETS",
+        "confidence": 0.950793
+      },
+      {
+        "subject": 1,
+        "object": 8,
+        "relation": "TARGETS",
+        "confidence": 0.890146
+      },
+      {
+        "subject": 1,
+        "object": 11,
+        "relation": "TARGETS",
+        "confidence": 0.927542
+      },
+      {
+        "subject": 1,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.943598
+      },
+      {
+        "subject": 1,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.951028
+      },
+      {
+        "subject": 1,
+        "object": 15,
+        "relation": "USES",
+        "confidence": 0.75458
+      },
+      {
+        "subject": 1,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.958211
+      },
+      {
+        "subject": 1,
+        "object": 19,
+        "relation": "USES",
+        "confidence": 0.7341
+      },
+      {
+        "subject": 1,
+        "object": 25,
+        "relation": "USES",
+        "confidence": 0.327903
+      },
+      {
+        "subject": 1,
+        "object": 26,
+        "relation": "ALIAS_OF",
+        "confidence": 0.570384
+      },
+      {
+        "subject": 1,
+        "object": 27,
+        "relation": "ALIAS_OF",
+        "confidence": 0.425627
+      },
+      {
+        "subject": 1,
+        "object": 28,
+        "relation": "ALIAS_OF",
+        "confidence": 0.636009
+      },
+      {
+        "subject": 1,
+        "object": 29,
+        "relation": "ALIAS_OF",
+        "confidence": 0.529425
+      },
+      {
+        "subject": 1,
+        "object": 30,
+        "relation": "ALIAS_OF",
+        "confidence": 0.510382
+      },
+      {
+        "subject": 1,
+        "object": 40,
+        "relation": "USES",
+        "confidence": 0.679395
+      },
+      {
+        "subject": 1,
+        "object": 41,
+        "relation": "USES",
+        "confidence": 0.895141
+      },
+      {
+        "subject": 1,
+        "object": 42,
+        "relation": "USES",
+        "confidence": 0.905545
+      },
+      {
+        "subject": 4,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.559128
+      },
+      {
+        "subject": 6,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.681482
+      },
+      {
+        "subject": 9,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.684544
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "REPORTS",
+        "confidence": 0.910113
+      },
+      {
+        "subject": 10,
+        "object": 2,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.548312
+      },
+      {
+        "subject": 10,
+        "object": 11,
+        "relation": "TARGETS",
+        "confidence": 0.936621
+      },
+      {
+        "subject": 10,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.92754
+      },
+      {
+        "subject": 10,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.924504
+      },
+      {
+        "subject": 10,
+        "object": 15,
+        "relation": "USES",
+        "confidence": 0.469758
+      },
+      {
+        "subject": 10,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.891282
+      },
+      {
+        "subject": 10,
+        "object": 19,
+        "relation": "USES",
+        "confidence": 0.445875
+      },
+      {
+        "subject": 10,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.70165
+      },
+      {
+        "subject": 10,
+        "object": 22,
+        "relation": "DELIVERS",
+        "confidence": 0.595987
+      },
+      {
+        "subject": 10,
+        "object": 41,
+        "relation": "USES",
+        "confidence": 0.575844
+      },
+      {
+        "subject": 10,
+        "object": 42,
+        "relation": "USES",
+        "confidence": 0.592438
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.959998
+      },
+      {
+        "subject": 12,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.933722
+      },
+      {
+        "subject": 12,
+        "object": 15,
+        "relation": "USES",
+        "confidence": 0.475459
+      },
+      {
+        "subject": 12,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.860258
+      },
+      {
+        "subject": 12,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.362625
+      },
+      {
+        "subject": 12,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.778107
+      },
+      {
+        "subject": 12,
+        "object": 22,
+        "relation": "DELIVERS",
+        "confidence": 0.695411
+      },
+      {
+        "subject": 12,
+        "object": 42,
+        "relation": "USES",
+        "confidence": 0.508427
+      },
+      {
+        "subject": 17,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.885261
+      },
+      {
+        "subject": 18,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.968148
+      },
+      {
+        "subject": 19,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.81343
+      },
+      {
+        "subject": 19,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.694307
+      },
+      {
+        "subject": 20,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.56144
+      },
+      {
+        "subject": 21,
+        "object": 22,
+        "relation": "DELIVERS",
+        "confidence": 0.572449
+      },
+      {
+        "subject": 36,
+        "object": 37,
+        "relation": "DELIVERS",
+        "confidence": 0.527346
+      },
+      {
+        "subject": 38,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.558692
+      },
+      {
+        "subject": 38,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.556905
+      },
+      {
+        "subject": 38,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.612374
+      },
+      {
+        "subject": 38,
+        "object": 37,
+        "relation": "IS_A",
+        "confidence": 0.54207
+      },
+      {
+        "subject": 38,
+        "object": 40,
+        "relation": "USES",
+        "confidence": 0.537856
+      },
+      {
+        "subject": 39,
+        "object": 13,
+        "relation": "USES",
+        "confidence": 0.557183
+      },
+      {
+        "subject": 39,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.548852
+      },
+      {
+        "subject": 39,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.598117
+      },
+      {
+        "subject": 39,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.566372
+      },
+      {
+        "subject": 39,
+        "object": 22,
+        "relation": "DELIVERS",
+        "confidence": 0.491116
+      },
+      {
+        "subject": 39,
+        "object": 38,
+        "relation": "DELIVERS",
+        "confidence": 0.449079
+      },
+      {
+        "subject": 39,
+        "object": 40,
+        "relation": "USES",
+        "confidence": 0.98704
+      },
+      {
+        "subject": 39,
+        "object": 41,
+        "relation": "USES",
+        "confidence": 0.517643
+      },
+      {
+        "subject": 39,
+        "object": 42,
+        "relation": "USES",
+        "confidence": 0.542445
+      },
+      {
+        "subject": 39,
+        "object": 45,
+        "relation": "DELIVERS",
+        "confidence": 0.386995
+      },
+      {
+        "subject": 45,
+        "object": 44,
+        "relation": "DELIVERS",
+        "confidence": 0.677243
+      },
+      {
+        "subject": 45,
+        "object": 46,
+        "relation": "DELIVERS",
+        "confidence": 0.348141
+      }
+    ]
+  },
+  {
+    "report_id": "apache-erp-0day-underscores-dangers-of-incomplete-patches",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Unknown groups",
+        "type": "Attacker"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "text": "a",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 46,
+        "end": 68,
+        "text": "zero-day vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 83,
+        "end": 142,
+        "text": "Apache's OfBiz enterprise resource planning (ERP) framework",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 238,
+        "end": 239,
+        "text": "0",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 240,
+        "end": 257,
+        "text": "day vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 259,
+        "end": 273,
+        "text": "CVE-2023-51467",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 278,
+        "end": 284,
+        "text": "Apache",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 285,
+        "end": 287,
+        "text": "OF",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 287,
+        "end": 290,
+        "text": "Biz",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 305,
+        "end": 312,
+        "text": "Dec. 26",
+        "type": "Time"
+      },
+      {
+        "start": 321,
+        "end": 323,
+        "text": "an",
+        "type": "Attacker"
+      },
+      {
+        "start": 324,
+        "end": 332,
+        "text": "attacker",
+        "type": "Attacker"
+      },
+      {
+        "start": 343,
+        "end": 364,
+        "text": "sensitive information",
+        "type": "Information"
+      },
+      {
+        "start": 386,
+        "end": 390,
+        "text": "code",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 489,
+        "end": 493,
+        "text": "Wall",
+        "type": "Organization"
+      },
+      {
+        "start": 499,
+        "end": 525,
+        "text": "Apache Software Foundation",
+        "type": "Organization"
+      },
+      {
+        "start": 579,
+        "end": 593,
+        "text": "CVE-2023-49070",
+        "type": "Vulnerability"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.696758
+      },
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "EXPLOITS",
+        "confidence": 0.474602
+      },
+      {
+        "subject": 0,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.546579
+      },
+      {
+        "subject": 0,
+        "object": 17,
+        "relation": "REPORTS",
+        "confidence": 0.377793
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "AFFECTS",
+        "confidence": 0.642204
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "AFFECTS",
+        "confidence": 0.912835
+      },
+      {
+        "subject": 2,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.463722
+      },
+      {
+        "subject": 6,
+        "object": 3,
+        "relation": "AFFECTS",
+        "confidence": 0.530747
+      },
+      {
+        "subject": 6,
+        "object": 7,
+        "relation": "AFFECTS",
+        "confidence": 0.502268
+      },
+      {
+        "subject": 6,
+        "object": 9,
+        "relation": "AFFECTS",
+        "confidence": 0.626237
+      },
+      {
+        "subject": 6,
+        "object": 13,
+        "relation": "STEALS",
+        "confidence": 0.644027
+      },
+      {
+        "subject": 6,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.667239
+      },
+      {
+        "subject": 6,
+        "object": 17,
+        "relation": "EXPLOITS",
+        "confidence": 0.424105
+      },
+      {
+        "subject": 11,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.597492
+      },
+      {
+        "subject": 11,
+        "object": 13,
+        "relation": "ENABLES",
+        "confidence": 0.548149
+      },
+      {
+        "subject": 11,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.487125
+      },
+      {
+        "subject": 12,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.517044
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "ENABLES",
+        "confidence": 0.669529
+      },
+      {
+        "subject": 12,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.853944
+      },
+      {
+        "subject": 13,
+        "object": 12,
+        "relation": "ENABLES",
+        "confidence": 0.660417
+      },
+      {
+        "subject": 15,
+        "object": 6,
+        "relation": "REPORTS",
+        "confidence": 0.862482
+      },
+      {
+        "subject": 15,
+        "object": 17,
+        "relation": "REPORTS",
+        "confidence": 0.948042
+      },
+      {
+        "subject": 16,
+        "object": 6,
+        "relation": "REPORTS",
+        "confidence": 0.543361
+      },
+      {
+        "subject": 16,
+        "object": 17,
+        "relation": "REPORTS",
+        "confidence": 0.826178
+      },
+      {
+        "subject": 17,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.502217
+      }
+    ]
+  },
+  {
+    "report_id": "apts-swarm-zimbra-zero-day-to-steal-government-info-worldwide",
+    "mentions": [
+      {
+        "start": 28,
+        "end": 31,
+        "text": "att",
+        "type": "Event"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "text": "a",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 54,
+        "end": 92,
+        "text": "former zero-day security vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 100,
+        "end": 101,
+        "text": "Z",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 101,
+        "end": 110,
+        "text": "imbra Col",
+        "type": "Tool"
+      },
+      {
+        "start": 110,
+        "end": 112,
+        "text": "la",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "text": "ation",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "Suite",
+        "type": "Tool"
+      },
+      {
+        "start": 127,
+        "end": 128,
+        "text": "(",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 128,
+        "end": 131,
+        "text": "ZCS",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 142,
+        "end": 152,
+        "text": "email data",
+        "type": "Information"
+      },
+      {
+        "start": 154,
+        "end": 170,
+        "text": "user credentials",
+        "type": "Credential"
+      },
+      {
+        "start": 176,
+        "end": 197,
+        "text": "authentication tokens",
+        "type": "Credential"
+      },
+      {
+        "start": 203,
+        "end": 236,
+        "text": "government organizations globally",
+        "type": "Organization"
+      },
+      {
+        "start": 237,
+        "end": 238,
+        "text": "Z",
+        "type": "Malware"
+      },
+      {
+        "start": 238,
+        "end": 240,
+        "text": "CS",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 247,
+        "end": 259,
+        "text": "email server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 269,
+        "end": 272,
+        "text": "ing",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 283,
+        "end": 286,
+        "text": "and",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "text": "platform",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 324,
+        "end": 333,
+        "text": "companies",
+        "type": "Organization"
+      },
+      {
+        "start": 350,
+        "end": 358,
+        "text": "millions",
+        "type": "Organization"
+      },
+      {
+        "start": 362,
+        "end": 373,
+        "text": "individuals",
+        "type": "Organization"
+      },
+      {
+        "start": 393,
+        "end": 395,
+        "text": "im",
+        "type": "Attacker"
+      },
+      {
+        "start": 455,
+        "end": 505,
+        "text": "Japan Advanced Institute of Science and Technology",
+        "type": "Organization"
+      },
+      {
+        "start": 507,
+        "end": 537,
+        "text": "Germany's Max Planck Institute",
+        "type": "Organization"
+      },
+      {
+        "start": 543,
+        "end": 554,
+        "text": "Gunung Sewu",
+        "type": "Organization"
+      },
+      {
+        "start": 584,
+        "end": 598,
+        "text": "Southeast Asia",
+        "type": "Location"
+      },
+      {
+        "start": 609,
+        "end": 623,
+        "text": "CVE-2023-37580",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 651,
+        "end": 680,
+        "text": "scripting (XSS) vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 688,
+        "end": 707,
+        "text": "Zimbra email server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 728,
+        "end": 735,
+        "text": "July 25",
+        "type": "Time"
+      },
+      {
+        "start": 780,
+        "end": 786,
+        "text": "Hub re",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 798,
+        "end": 804,
+        "text": "July 5",
+        "type": "Time"
+      },
+      {
+        "start": 831,
+        "end": 837,
+        "text": "Google",
+        "type": "Organization"
+      },
+      {
+        "start": 931,
+        "end": 935,
+        "text": "June",
+        "type": "Time"
+      },
+      {
+        "start": 945,
+        "end": 947,
+        "text": "im",
+        "type": "Attacker"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "EXPLOITS",
+        "confidence": 0.701804
+      },
+      {
+        "subject": 0,
+        "object": 28,
+        "relation": "EXPLOITS",
+        "confidence": 0.569493
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "AFFECTS",
+        "confidence": 0.521764
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "STEALS",
+        "confidence": 0.589164
+      },
+      {
+        "subject": 14,
+        "object": 16,
+        "relation": "IS_A",
+        "confidence": 0.742024
+      },
+      {
+        "subject": 14,
+        "object": 28,
+        "relation": "REPORTS",
+        "confidence": 0.380589
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "IS_A",
+        "confidence": 0.912851
+      },
+      {
+        "subject": 15,
+        "object": 17,
+        "relation": "IS_A",
+        "confidence": 0.592437
+      },
+      {
+        "subject": 15,
+        "object": 18,
+        "relation": "IS_A",
+        "confidence": 0.610038
+      },
+      {
+        "subject": 15,
+        "object": 19,
+        "relation": "IS_A",
+        "confidence": 0.775786
+      },
+      {
+        "subject": 15,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.506727
+      },
+      {
+        "subject": 23,
+        "object": 28,
+        "relation": "REPORTS",
+        "confidence": 0.712863
+      },
+      {
+        "subject": 28,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.468488
+      },
+      {
+        "subject": 28,
+        "object": 10,
+        "relation": "STEALS",
+        "confidence": 0.497812
+      },
+      {
+        "subject": 28,
+        "object": 12,
+        "relation": "STEALS",
+        "confidence": 0.242031
+      },
+      {
+        "subject": 28,
+        "object": 16,
+        "relation": "AFFECTS",
+        "confidence": 0.308523
+      },
+      {
+        "subject": 28,
+        "object": 18,
+        "relation": "AFFECTS",
+        "confidence": 0.40368
+      },
+      {
+        "subject": 28,
+        "object": 19,
+        "relation": "IS_A",
+        "confidence": 0.511207
+      },
+      {
+        "subject": 28,
+        "object": 29,
+        "relation": "IS_A",
+        "confidence": 0.691793
+      },
+      {
+        "subject": 28,
+        "object": 32,
+        "relation": "AFFECTS",
+        "confidence": 0.620328
+      },
+      {
+        "subject": 29,
+        "object": 28,
+        "relation": "EXPLOITS",
+        "confidence": 0.574606
+      },
+      {
+        "subject": 29,
+        "object": 30,
+        "relation": "AFFECTS",
+        "confidence": 0.545162
+      },
+      {
+        "subject": 34,
+        "object": 28,
+        "relation": "REPORTS",
+        "confidence": 0.576356
+      },
+      {
+        "subject": 36,
+        "object": 28,
+        "relation": "REPORTS",
+        "confidence": 0.803076
+      }
+    ]
+  },
+  {
+    "report_id": "chromeloader-hijacker-threats",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "ChromeLoader",
+        "type": "Malware"
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "text": "hijacker",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 110,
+        "end": 132,
+        "text": "advertisement websites",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "PowerShell",
+        "type": "Tool"
+      },
+      {
+        "start": 374,
+        "end": 386,
+        "text": "ChromeLoader",
+        "type": "Malware"
+      },
+      {
+        "start": 542,
+        "end": 559,
+        "text": "Malwarebytes Labs",
+        "type": "Organization"
+      },
+      {
+        "start": 564,
+        "end": 574,
+        "text": "Red Canary",
+        "type": "Organization"
+      },
+      {
+        "start": 576,
+        "end": 588,
+        "text": "ChromeLoader",
+        "type": "Malware"
+      },
+      {
+        "start": 627,
+        "end": 635,
+        "text": "hijacker",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 667,
+        "end": 684,
+        "text": "browser extension",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 707,
+        "end": 720,
+        "text": "rome settings",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 780,
+        "end": 796,
+        "text": "Windows machines",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 827,
+        "end": 830,
+        "text": "the",
+        "type": "Malware"
+      },
+      {
+        "start": 831,
+        "end": 838,
+        "text": "malware",
+        "type": "Malware"
+      },
+      {
+        "start": 847,
+        "end": 856,
+        "text": "ISO files",
+        "type": "Indicator"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "IS_A",
+        "confidence": 0.849705
+      },
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "TARGETS",
+        "confidence": 0.750115
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "TARGETS",
+        "confidence": 0.741878
+      },
+      {
+        "subject": 4,
+        "object": 1,
+        "relation": "IS_A",
+        "confidence": 0.835109
+      },
+      {
+        "subject": 4,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.822664
+      },
+      {
+        "subject": 4,
+        "object": 9,
+        "relation": "IS_A",
+        "confidence": 0.715889
+      },
+      {
+        "subject": 5,
+        "object": 7,
+        "relation": "REPORTS",
+        "confidence": 0.893289
+      },
+      {
+        "subject": 7,
+        "object": 1,
+        "relation": "IS_A",
+        "confidence": 0.876918
+      },
+      {
+        "subject": 7,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.925259
+      },
+      {
+        "subject": 7,
+        "object": 9,
+        "relation": "IS_A",
+        "confidence": 0.827484
+      },
+      {
+        "subject": 7,
+        "object": 10,
+        "relation": "ENABLES",
+        "confidence": 0.438268
+      },
+      {
+        "subject": 7,
+        "object": 13,
+        "relation": "IS_A",
+        "confidence": 0.444402
+      },
+      {
+        "subject": 7,
+        "object": 14,
+        "relation": "USES",
+        "confidence": 0.754934
+      }
+    ]
+  },
+  {
+    "report_id": "cisa-urges-patch-11-bug",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "A Windows 11 vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "text": "Microsoft",
+        "type": "Organization"
+      },
+      {
+        "start": 126,
+        "end": 186,
+        "text": "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
+        "type": "Organization"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "August 2",
+        "type": "Time"
+      },
+      {
+        "start": 289,
+        "end": 305,
+        "text": "federal agencies",
+        "type": "Organization"
+      },
+      {
+        "start": 319,
+        "end": 333,
+        "text": "CVE-2022-22047",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 369,
+        "end": 376,
+        "text": "S score",
+        "type": "Information"
+      },
+      {
+        "start": 380,
+        "end": 384,
+        "text": "high",
+        "type": "Information"
+      },
+      {
+        "start": 386,
+        "end": 389,
+        "text": "7.8",
+        "type": "Information"
+      },
+      {
+        "start": 403,
+        "end": 417,
+        "text": "Windows Client",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 418,
+        "end": 444,
+        "text": "Server Runtime Subsystem (",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 444,
+        "end": 446,
+        "text": "CS",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 446,
+        "end": 450,
+        "text": "RSS)",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 459,
+        "end": 469,
+        "text": "Windows 11",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 519,
+        "end": 533,
+        "text": "Windows Server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 534,
+        "end": 538,
+        "text": "2022",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 573,
+        "end": 577,
+        "text": "2016",
+        "type": "Time"
+      },
+      {
+        "start": 582,
+        "end": 586,
+        "text": "2019",
+        "type": "Time"
+      },
+      {
+        "start": 603,
+        "end": 608,
+        "text": "CSRSS",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 632,
+        "end": 656,
+        "text": "privileges vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 669,
+        "end": 680,
+        "text": "adversaries",
+        "type": "Attacker"
+      },
+      {
+        "start": 745,
+        "end": 749,
+        "text": "code",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 810,
+        "end": 820,
+        "text": "Microsoft’",
+        "type": "Organization"
+      },
+      {
+        "start": 848,
+        "end": 858,
+        "text": "this month",
+        "type": "Time"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 2,
+        "object": 5,
+        "relation": "REPORTS",
+        "confidence": 0.777782
+      },
+      {
+        "subject": 5,
+        "object": 6,
+        "relation": "IS_A",
+        "confidence": 0.812889
+      },
+      {
+        "subject": 5,
+        "object": 7,
+        "relation": "IS_A",
+        "confidence": 0.722823
+      },
+      {
+        "subject": 5,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.633121
+      },
+      {
+        "subject": 20,
+        "object": 5,
+        "relation": "EXPLOITS",
+        "confidence": 0.73486
+      },
+      {
+        "subject": 20,
+        "object": 19,
+        "relation": "EXPLOITS",
+        "confidence": 0.472352
+      }
+    ]
+  },
+  {
+    "report_id": "cloaked-ursa-phishing",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Russia's",
+        "type": "Attacker"
+      },
+      {
+        "start": 9,
+        "end": 29,
+        "text": "Foreign Intelligence",
+        "type": "Organization"
+      },
+      {
+        "start": 30,
+        "end": 45,
+        "text": "Service hackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "text": "Cloaked Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 79,
+        "end": 84,
+        "text": "APT29",
+        "type": "Attacker"
+      },
+      {
+        "start": 86,
+        "end": 94,
+        "text": "UAC-0004",
+        "type": "Attacker"
+      },
+      {
+        "start": 96,
+        "end": 113,
+        "text": "Midnight Blizzard",
+        "type": "Attacker"
+      },
+      {
+        "start": 114,
+        "end": 122,
+        "text": "Nobelium",
+        "type": "Attacker"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "Cozy Bear",
+        "type": "Attacker"
+      },
+      {
+        "start": 164,
+        "end": 183,
+        "text": "diplomatic missions",
+        "type": "Organization"
+      },
+      {
+        "start": 272,
+        "end": 286,
+        "text": "phishing lures",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 351,
+        "end": 356,
+        "text": "Notes",
+        "type": "Information"
+      },
+      {
+        "start": 357,
+        "end": 363,
+        "text": "verbal",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 363,
+        "end": 364,
+        "text": "e",
+        "type": "Information"
+      },
+      {
+        "start": 387,
+        "end": 388,
+        "text": "-",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 413,
+        "end": 427,
+        "text": "communications",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 432,
+        "end": 434,
+        "text": "Em",
+        "type": "Organization"
+      },
+      {
+        "start": 434,
+        "end": 437,
+        "text": "bas",
+        "type": "Credential"
+      },
+      {
+        "start": 437,
+        "end": 441,
+        "text": "sies",
+        "type": "Organization"
+      },
+      {
+        "start": 441,
+        "end": 442,
+        "text": "'",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 443,
+        "end": 467,
+        "text": "operating status updates",
+        "type": "Information"
+      },
+      {
+        "start": 471,
+        "end": 479,
+        "text": "Schedule",
+        "type": "Organization"
+      },
+      {
+        "start": 485,
+        "end": 493,
+        "text": "diplomat",
+        "type": "Organization"
+      },
+      {
+        "start": 513,
+        "end": 520,
+        "text": "embassy",
+        "type": "Organization"
+      },
+      {
+        "start": 521,
+        "end": 527,
+        "text": "events",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 544,
+        "end": 549,
+        "text": "lures",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 572,
+        "end": 583,
+        "text": "individuals",
+        "type": "Organization"
+      },
+      {
+        "start": 608,
+        "end": 615,
+        "text": "embassy",
+        "type": "Information"
+      },
+      {
+        "start": 766,
+        "end": 785,
+        "text": "Unit 42 researchers",
+        "type": "Organization"
+      },
+      {
+        "start": 808,
+        "end": 809,
+        "text": "C",
+        "type": "Attacker"
+      },
+      {
+        "start": 809,
+        "end": 811,
+        "text": "lo",
+        "type": "Malware"
+      },
+      {
+        "start": 811,
+        "end": 820,
+        "text": "aked Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 821,
+        "end": 832,
+        "text": "using lures",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 849,
+        "end": 869,
+        "text": "diplomats themselves",
+        "type": "Organization"
+      },
+      {
+        "start": 929,
+        "end": 941,
+        "text": "Cloaked Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 952,
+        "end": 986,
+        "text": "diplomatic missions within Ukraine",
+        "type": "Organization"
+      },
+      {
+        "start": 1076,
+        "end": 1077,
+        "text": "C",
+        "type": "Attacker"
+      },
+      {
+        "start": 1077,
+        "end": 1079,
+        "text": "lo",
+        "type": "Malware"
+      },
+      {
+        "start": 1079,
+        "end": 1088,
+        "text": "aked Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 1119,
+        "end": 1154,
+        "text": "80 foreign missions located in Kyiv",
+        "type": "Organization"
+      },
+      {
+        "start": 1296,
+        "end": 1304,
+        "text": "advanced",
+        "type": "Attacker"
+      },
+      {
+        "start": 1316,
+        "end": 1322,
+        "text": "threat",
+        "type": "Attacker"
+      },
+      {
+        "start": 1326,
+        "end": 1327,
+        "text": "T",
+        "type": "Attacker"
+      },
+      {
+        "start": 1338,
+        "end": 1374,
+        "text": "United States and the United Kingdom",
+        "type": "Organization"
+      },
+      {
+        "start": 1403,
+        "end": 1434,
+        "text": "'s Foreign Intelligence Service",
+        "type": "Organization"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.413091
+      },
+      {
+        "subject": 3,
+        "object": 2,
+        "relation": "ALIAS_OF",
+        "confidence": 0.418647
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "ALIAS_OF",
+        "confidence": 0.989788
+      },
+      {
+        "subject": 3,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.974335
+      },
+      {
+        "subject": 3,
+        "object": 6,
+        "relation": "ALIAS_OF",
+        "confidence": 0.945976
+      },
+      {
+        "subject": 3,
+        "object": 7,
+        "relation": "ALIAS_OF",
+        "confidence": 0.891875
+      },
+      {
+        "subject": 3,
+        "object": 8,
+        "relation": "ALIAS_OF",
+        "confidence": 0.956903
+      },
+      {
+        "subject": 3,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.78707
+      },
+      {
+        "subject": 3,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.720179
+      },
+      {
+        "subject": 3,
+        "object": 24,
+        "relation": "ENABLES",
+        "confidence": 0.289617
+      },
+      {
+        "subject": 3,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.523881
+      },
+      {
+        "subject": 10,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.563655
+      },
+      {
+        "subject": 25,
+        "object": 26,
+        "relation": "TARGETS",
+        "confidence": 0.769192
+      },
+      {
+        "subject": 25,
+        "object": 27,
+        "relation": "STEALS",
+        "confidence": 0.580535
+      },
+      {
+        "subject": 28,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.546797
+      },
+      {
+        "subject": 28,
+        "object": 29,
+        "relation": "REPORTS",
+        "confidence": 0.896259
+      },
+      {
+        "subject": 28,
+        "object": 30,
+        "relation": "REPORTS",
+        "confidence": 0.89501
+      },
+      {
+        "subject": 29,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.65374
+      },
+      {
+        "subject": 29,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.608162
+      },
+      {
+        "subject": 29,
+        "object": 20,
+        "relation": "STEALS",
+        "confidence": 0.345944
+      },
+      {
+        "subject": 29,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.583057
+      },
+      {
+        "subject": 29,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.621209
+      },
+      {
+        "subject": 29,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.518467
+      },
+      {
+        "subject": 29,
+        "object": 27,
+        "relation": "STEALS",
+        "confidence": 0.323762
+      },
+      {
+        "subject": 29,
+        "object": 30,
+        "relation": "REPORTS",
+        "confidence": 0.238009
+      },
+      {
+        "subject": 30,
+        "object": 4,
+        "relation": "ALIAS_OF",
+        "confidence": 0.466688
+      },
+      {
+        "subject": 30,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.614266
+      },
+      {
+        "subject": 30,
+        "object": 6,
+        "relation": "ALIAS_OF",
+        "confidence": 0.498234
+      },
+      {
+        "subject": 30,
+        "object": 8,
+        "relation": "ALIAS_OF",
+        "confidence": 0.489596
+      },
+      {
+        "subject": 30,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.859809
+      },
+      {
+        "subject": 30,
+        "object": 13,
+        "relation": "HAS_PART",
+        "confidence": 0.423693
+      },
+      {
+        "subject": 30,
+        "object": 14,
+        "relation": "IS_A",
+        "confidence": 0.283618
+      },
+      {
+        "subject": 30,
+        "object": 17,
+        "relation": "STEALS",
+        "confidence": 0.246714
+      },
+      {
+        "subject": 30,
+        "object": 18,
+        "relation": "TARGETS",
+        "confidence": 0.497419
+      },
+      {
+        "subject": 30,
+        "object": 19,
+        "relation": "STEALS",
+        "confidence": 0.370578
+      },
+      {
+        "subject": 30,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.31467
+      },
+      {
+        "subject": 30,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.762518
+      },
+      {
+        "subject": 30,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.776143
+      },
+      {
+        "subject": 30,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.645749
+      },
+      {
+        "subject": 30,
+        "object": 26,
+        "relation": "TARGETS",
+        "confidence": 0.514085
+      },
+      {
+        "subject": 30,
+        "object": 27,
+        "relation": "TARGETS",
+        "confidence": 0.417155
+      },
+      {
+        "subject": 30,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.714263
+      },
+      {
+        "subject": 30,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.659339
+      },
+      {
+        "subject": 30,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.770241
+      },
+      {
+        "subject": 31,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.59237
+      },
+      {
+        "subject": 31,
+        "object": 6,
+        "relation": "ALIAS_OF",
+        "confidence": 0.485393
+      },
+      {
+        "subject": 31,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.748437
+      },
+      {
+        "subject": 31,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.584935
+      },
+      {
+        "subject": 31,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.625603
+      },
+      {
+        "subject": 31,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.631997
+      },
+      {
+        "subject": 31,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.484432
+      },
+      {
+        "subject": 31,
+        "object": 32,
+        "relation": "USES",
+        "confidence": 0.718826
+      },
+      {
+        "subject": 31,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.969635
+      },
+      {
+        "subject": 31,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.697675
+      },
+      {
+        "subject": 31,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.719468
+      },
+      {
+        "subject": 32,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.984526
+      },
+      {
+        "subject": 34,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.59964
+      },
+      {
+        "subject": 34,
+        "object": 6,
+        "relation": "ALIAS_OF",
+        "confidence": 0.476727
+      },
+      {
+        "subject": 34,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.777941
+      },
+      {
+        "subject": 34,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.573302
+      },
+      {
+        "subject": 34,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.647287
+      },
+      {
+        "subject": 34,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.652505
+      },
+      {
+        "subject": 34,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.576554
+      },
+      {
+        "subject": 34,
+        "object": 32,
+        "relation": "USES",
+        "confidence": 0.572595
+      },
+      {
+        "subject": 34,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.814146
+      },
+      {
+        "subject": 34,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.999376
+      },
+      {
+        "subject": 34,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.890809
+      },
+      {
+        "subject": 36,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.508338
+      },
+      {
+        "subject": 36,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.436589
+      },
+      {
+        "subject": 36,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.505406
+      },
+      {
+        "subject": 36,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.729475
+      },
+      {
+        "subject": 36,
+        "object": 37,
+        "relation": "REPORTS",
+        "confidence": 0.301718
+      },
+      {
+        "subject": 36,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.727907
+      },
+      {
+        "subject": 37,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.590346
+      },
+      {
+        "subject": 37,
+        "object": 6,
+        "relation": "ALIAS_OF",
+        "confidence": 0.457273
+      },
+      {
+        "subject": 37,
+        "object": 8,
+        "relation": "ALIAS_OF",
+        "confidence": 0.464496
+      },
+      {
+        "subject": 37,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.820435
+      },
+      {
+        "subject": 37,
+        "object": 14,
+        "relation": "IS_A",
+        "confidence": 0.311905
+      },
+      {
+        "subject": 37,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.346703
+      },
+      {
+        "subject": 37,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.657996
+      },
+      {
+        "subject": 37,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.668743
+      },
+      {
+        "subject": 37,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.591133
+      },
+      {
+        "subject": 37,
+        "object": 27,
+        "relation": "TARGETS",
+        "confidence": 0.377986
+      },
+      {
+        "subject": 37,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.810983
+      },
+      {
+        "subject": 37,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.880637
+      },
+      {
+        "subject": 37,
+        "object": 38,
+        "relation": "ALIAS_OF",
+        "confidence": 0.203646
+      },
+      {
+        "subject": 37,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.967522
+      },
+      {
+        "subject": 37,
+        "object": 41,
+        "relation": "IS_A",
+        "confidence": 0.534038
+      },
+      {
+        "subject": 37,
+        "object": 42,
+        "relation": "IS_A",
+        "confidence": 0.58835
+      },
+      {
+        "subject": 37,
+        "object": 43,
+        "relation": "TARGETS",
+        "confidence": 0.536915
+      },
+      {
+        "subject": 38,
+        "object": 5,
+        "relation": "ALIAS_OF",
+        "confidence": 0.542744
+      },
+      {
+        "subject": 38,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.666394
+      },
+      {
+        "subject": 38,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.484126
+      },
+      {
+        "subject": 38,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.459909
+      },
+      {
+        "subject": 38,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.460524
+      },
+      {
+        "subject": 38,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.396269
+      },
+      {
+        "subject": 38,
+        "object": 33,
+        "relation": "TARGETS",
+        "confidence": 0.608371
+      },
+      {
+        "subject": 38,
+        "object": 35,
+        "relation": "TARGETS",
+        "confidence": 0.694459
+      },
+      {
+        "subject": 38,
+        "object": 37,
+        "relation": "DELIVERS",
+        "confidence": 0.285567
+      },
+      {
+        "subject": 38,
+        "object": 39,
+        "relation": "TARGETS",
+        "confidence": 0.995605
+      },
+      {
+        "subject": 38,
+        "object": 43,
+        "relation": "TARGETS",
+        "confidence": 0.496143
+      }
+    ]
+  },
+  {
+    "report_id": "crambus-middle-east-government",
+    "mentions": [
+      {
+        "start": 4,
+        "end": 35,
+        "text": "Iranian Crambus espionage group",
+        "type": "Attacker"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "text": "OilRig",
+        "type": "Attacker"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "APT34",
+        "type": "Attacker"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "trusion",
+        "type": "Event"
+      },
+      {
+        "start": 101,
+        "end": 132,
+        "text": "a government in the Middle East",
+        "type": "Organization"
+      },
+      {
+        "start": 141,
+        "end": 153,
+        "text": "February and",
+        "type": "Time"
+      },
+      {
+        "start": 154,
+        "end": 168,
+        "text": "September 2023",
+        "type": "Time"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 213,
+        "end": 222,
+        "text": "files and",
+        "type": "Information"
+      },
+      {
+        "start": 223,
+        "end": 232,
+        "text": "passwords",
+        "type": "Credential"
+      },
+      {
+        "start": 263,
+        "end": 282,
+        "text": "PowerShell backdoor",
+        "type": "Malware"
+      },
+      {
+        "start": 291,
+        "end": 303,
+        "text": "PowerExchang",
+        "type": "Malware"
+      },
+      {
+        "start": 303,
+        "end": 304,
+        "text": "e",
+        "type": "Tool"
+      },
+      {
+        "start": 331,
+        "end": 339,
+        "text": "incoming",
+        "type": "Information"
+      },
+      {
+        "start": 340,
+        "end": 345,
+        "text": "mails",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 356,
+        "end": 374,
+        "text": "an Exchange Server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 549,
+        "end": 558,
+        "text": "computers",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 590,
+        "end": 599,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 609,
+        "end": 618,
+        "text": "backdoors",
+        "type": "Malware"
+      },
+      {
+        "start": 623,
+        "end": 626,
+        "text": "key",
+        "type": "Malware"
+      },
+      {
+        "start": 626,
+        "end": 629,
+        "text": "log",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 629,
+        "end": 633,
+        "text": "gers",
+        "type": "Malware"
+      },
+      {
+        "start": 688,
+        "end": 697,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 742,
+        "end": 769,
+        "text": "network administration tool",
+        "type": "Tool"
+      },
+      {
+        "start": 770,
+        "end": 775,
+        "text": "Plink",
+        "type": "Tool"
+      },
+      {
+        "start": 789,
+        "end": 810,
+        "text": "port-forwarding rules",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 859,
+        "end": 896,
+        "text": "via the Remote Desktop Protocol (RDP)",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 925,
+        "end": 934,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 944,
+        "end": 966,
+        "text": "Windows firewall rules",
+        "type": "Malware Characteristic"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "ALIAS_OF",
+        "confidence": 0.989638
+      },
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "ALIAS_OF",
+        "confidence": 0.977425
+      },
+      {
+        "subject": 0,
+        "object": 4,
+        "relation": "TARGETS",
+        "confidence": 0.725138
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "TARGETS",
+        "confidence": 0.985785
+      },
+      {
+        "subject": 3,
+        "object": 5,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.695075
+      },
+      {
+        "subject": 3,
+        "object": 6,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.556214
+      },
+      {
+        "subject": 7,
+        "object": 8,
+        "relation": "STEALS",
+        "confidence": 0.992532
+      },
+      {
+        "subject": 7,
+        "object": 9,
+        "relation": "STEALS",
+        "confidence": 0.928495
+      },
+      {
+        "subject": 7,
+        "object": 18,
+        "relation": "DELIVERS",
+        "confidence": 0.68137
+      },
+      {
+        "subject": 7,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.776276
+      },
+      {
+        "subject": 7,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.645841
+      },
+      {
+        "subject": 7,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.784173
+      },
+      {
+        "subject": 10,
+        "object": 11,
+        "relation": "ALIAS_OF",
+        "confidence": 0.918142
+      },
+      {
+        "subject": 17,
+        "object": 18,
+        "relation": "DELIVERS",
+        "confidence": 0.999107
+      },
+      {
+        "subject": 17,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.936648
+      },
+      {
+        "subject": 17,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.87664
+      },
+      {
+        "subject": 17,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.895083
+      },
+      {
+        "subject": 21,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.60776
+      },
+      {
+        "subject": 22,
+        "object": 18,
+        "relation": "DELIVERS",
+        "confidence": 0.774682
+      },
+      {
+        "subject": 22,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.861302
+      },
+      {
+        "subject": 22,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.814796
+      },
+      {
+        "subject": 22,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.911336
+      },
+      {
+        "subject": 22,
+        "object": 23,
+        "relation": "USES",
+        "confidence": 0.690046
+      },
+      {
+        "subject": 22,
+        "object": 24,
+        "relation": "USES",
+        "confidence": 0.669771
+      },
+      {
+        "subject": 27,
+        "object": 18,
+        "relation": "DELIVERS",
+        "confidence": 0.663194
+      },
+      {
+        "subject": 27,
+        "object": 19,
+        "relation": "DELIVERS",
+        "confidence": 0.771192
+      },
+      {
+        "subject": 27,
+        "object": 20,
+        "relation": "DELIVERS",
+        "confidence": 0.658283
+      },
+      {
+        "subject": 27,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.805054
+      }
+    ]
+  },
+  {
+    "report_id": "diamond-sleet-supply-chain-compromise-distributes-a-modified-cyberlink-installer",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Microsoft",
+        "type": "Organization"
+      },
+      {
+        "start": 17,
+        "end": 29,
+        "text": "Intelligence",
+        "type": "Organization"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "attack",
+        "type": "Event"
+      },
+      {
+        "start": 104,
+        "end": 117,
+        "text": "Diamond Sleet",
+        "type": "Attacker"
+      },
+      {
+        "start": 137,
+        "end": 146,
+        "text": "malicious",
+        "type": "Malware"
+      },
+      {
+        "start": 186,
+        "end": 201,
+        "text": "CyberLink Corp.",
+        "type": "Organization"
+      },
+      {
+        "start": 214,
+        "end": 221,
+        "text": "company",
+        "type": "Organization"
+      },
+      {
+        "start": 271,
+        "end": 276,
+        "text": "malic",
+        "type": "Malware"
+      },
+      {
+        "start": 276,
+        "end": 285,
+        "text": "ious file",
+        "type": "Indicator"
+      },
+      {
+        "start": 291,
+        "end": 301,
+        "text": "legitimate",
+        "type": "Indicator"
+      },
+      {
+        "start": 302,
+        "end": 333,
+        "text": "CyberLink application installer",
+        "type": "Tool"
+      },
+      {
+        "start": 368,
+        "end": 382,
+        "text": "malicious code",
+        "type": "Malware"
+      },
+      {
+        "start": 421,
+        "end": 441,
+        "text": "second-stage payload",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 478,
+        "end": 483,
+        "text": "valid",
+        "type": "Credential"
+      },
+      {
+        "start": 506,
+        "end": 511,
+        "text": "Cyber",
+        "type": "Organization"
+      },
+      {
+        "start": 511,
+        "end": 512,
+        "text": "L",
+        "type": "Attacker"
+      },
+      {
+        "start": 512,
+        "end": 521,
+        "text": "ink Corp.",
+        "type": "Organization"
+      },
+      {
+        "start": 536,
+        "end": 568,
+        "text": "legitimate update infrastructure",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 578,
+        "end": 587,
+        "text": "CyberLink",
+        "type": "Organization"
+      },
+      {
+        "start": 601,
+        "end": 607,
+        "text": "checks",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 785,
+        "end": 790,
+        "text": "Japan",
+        "type": "Location"
+      },
+      {
+        "start": 792,
+        "end": 807,
+        "text": "Taiwan, Canada,",
+        "type": "Location"
+      },
+      {
+        "start": 812,
+        "end": 829,
+        "text": "the United States",
+        "type": "Location"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "REPORTS",
+        "confidence": 0.888759
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.95809
+      },
+      {
+        "subject": 0,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.857249
+      },
+      {
+        "subject": 0,
+        "object": 7,
+        "relation": "REPORTS",
+        "confidence": 0.557225
+      },
+      {
+        "subject": 0,
+        "object": 8,
+        "relation": "REPORTS",
+        "confidence": 0.772577
+      },
+      {
+        "subject": 0,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.694233
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "REPORTS",
+        "confidence": 0.925865
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.906056
+      },
+      {
+        "subject": 1,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.815491
+      },
+      {
+        "subject": 1,
+        "object": 8,
+        "relation": "REPORTS",
+        "confidence": 0.725133
+      },
+      {
+        "subject": 1,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.613649
+      },
+      {
+        "subject": 3,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.502251
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.473317
+      },
+      {
+        "subject": 3,
+        "object": 12,
+        "relation": "DELIVERS",
+        "confidence": 0.373014
+      },
+      {
+        "subject": 4,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.74398
+      },
+      {
+        "subject": 4,
+        "object": 3,
+        "relation": "IS_A",
+        "confidence": 0.335759
+      },
+      {
+        "subject": 4,
+        "object": 6,
+        "relation": "IS_A",
+        "confidence": 0.533725
+      },
+      {
+        "subject": 4,
+        "object": 9,
+        "relation": "HAS_PART",
+        "confidence": 0.3242
+      },
+      {
+        "subject": 4,
+        "object": 12,
+        "relation": "HAS_PART",
+        "confidence": 0.437281
+      },
+      {
+        "subject": 4,
+        "object": 13,
+        "relation": "HAS_PART",
+        "confidence": 0.615189
+      },
+      {
+        "subject": 4,
+        "object": 19,
+        "relation": "HAS_PART",
+        "confidence": 0.739795
+      },
+      {
+        "subject": 4,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.419283
+      },
+      {
+        "subject": 5,
+        "object": 6,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.492088
+      },
+      {
+        "subject": 6,
+        "object": 5,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.526275
+      },
+      {
+        "subject": 7,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.514602
+      },
+      {
+        "subject": 7,
+        "object": 8,
+        "relation": "REPORTS",
+        "confidence": 0.361486
+      },
+      {
+        "subject": 7,
+        "object": 9,
+        "relation": "IS_A",
+        "confidence": 0.330885
+      },
+      {
+        "subject": 7,
+        "object": 12,
+        "relation": "DELIVERS",
+        "confidence": 0.267245
+      },
+      {
+        "subject": 7,
+        "object": 13,
+        "relation": "HAS_PART",
+        "confidence": 0.573212
+      },
+      {
+        "subject": 7,
+        "object": 19,
+        "relation": "HAS_PART",
+        "confidence": 0.557378
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "IS_A",
+        "confidence": 0.544821
+      },
+      {
+        "subject": 8,
+        "object": 10,
+        "relation": "IS_A",
+        "confidence": 0.503945
+      },
+      {
+        "subject": 8,
+        "object": 12,
+        "relation": "DELIVERS",
+        "confidence": 0.423281
+      },
+      {
+        "subject": 8,
+        "object": 13,
+        "relation": "HAS_PART",
+        "confidence": 0.786635
+      },
+      {
+        "subject": 8,
+        "object": 19,
+        "relation": "HAS_PART",
+        "confidence": 0.751264
+      },
+      {
+        "subject": 8,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.477567
+      },
+      {
+        "subject": 9,
+        "object": 8,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.452071
+      },
+      {
+        "subject": 11,
+        "object": 12,
+        "relation": "DELIVERS",
+        "confidence": 0.473958
+      }
+    ]
+  },
+  {
+    "report_id": "fortra-warns-of-new-critical-goanywhere-mft-auth-bypass-patch-now",
+    "mentions": [
+      {
+        "start": 9,
+        "end": 13,
+        "text": "2023",
+        "type": "Time"
+      },
+      {
+        "start": 36,
+        "end": 39,
+        "text": "the",
+        "type": "Attacker"
+      },
+      {
+        "start": 40,
+        "end": 60,
+        "text": "Clop ransomware gang",
+        "type": "Attacker"
+      },
+      {
+        "start": 74,
+        "end": 105,
+        "text": "130 companies and organizations",
+        "type": "Organization"
+      },
+      {
+        "start": 122,
+        "end": 160,
+        "text": "critical remote code execution flaw in",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 161,
+        "end": 163,
+        "text": "Go",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 163,
+        "end": 175,
+        "text": "Anywhere MFT",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 200,
+        "end": 213,
+        "text": "CVE-2023-0669",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 242,
+        "end": 264,
+        "text": "zero-day vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 271,
+        "end": 287,
+        "text": "January 18, 2023",
+        "type": "Time"
+      },
+      {
+        "start": 289,
+        "end": 295,
+        "text": "Fortra",
+        "type": "Organization"
+      },
+      {
+        "start": 327,
+        "end": 343,
+        "text": "February 3, 2023",
+        "type": "Time"
+      },
+      {
+        "start": 438,
+        "end": 442,
+        "text": "Clop",
+        "type": "Attacker"
+      },
+      {
+        "start": 454,
+        "end": 464,
+        "text": "widespread",
+        "type": "Event"
+      },
+      {
+        "start": 465,
+        "end": 469,
+        "text": "data",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 470,
+        "end": 475,
+        "text": "theft",
+        "type": "Event"
+      },
+      {
+        "start": 476,
+        "end": 483,
+        "text": "attacks",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 498,
+        "end": 521,
+        "text": "organizations worldwide",
+        "type": "Organization"
+      },
+      {
+        "start": 639,
+        "end": 652,
+        "text": "Crown Resorts",
+        "type": "Organization"
+      },
+      {
+        "start": 654,
+        "end": 657,
+        "text": "CHS",
+        "type": "Organization"
+      },
+      {
+        "start": 659,
+        "end": 669,
+        "text": "Hatch Bank",
+        "type": "Organization"
+      },
+      {
+        "start": 671,
+        "end": 677,
+        "text": "Rubrik",
+        "type": "Organization"
+      },
+      {
+        "start": 679,
+        "end": 682,
+        "text": "the",
+        "type": "Organization"
+      },
+      {
+        "start": 683,
+        "end": 698,
+        "text": "City of Toronto",
+        "type": "Organization"
+      },
+      {
+        "start": 700,
+        "end": 714,
+        "text": "Hitachi Energy",
+        "type": "Organization"
+      },
+      {
+        "start": 716,
+        "end": 732,
+        "text": "Procter & Gamble",
+        "type": "Organization"
+      },
+      {
+        "start": 738,
+        "end": 755,
+        "text": "Saks Fifth Avenue",
+        "type": "Organization"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 1,
+        "object": 7,
+        "relation": "EXPLOITS",
+        "confidence": 0.669048
+      },
+      {
+        "subject": 2,
+        "object": 0,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.487683
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "TARGETS",
+        "confidence": 0.990418
+      },
+      {
+        "subject": 2,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.910367
+      },
+      {
+        "subject": 2,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.917576
+      },
+      {
+        "subject": 2,
+        "object": 7,
+        "relation": "EXPLOITS",
+        "confidence": 0.792264
+      },
+      {
+        "subject": 2,
+        "object": 8,
+        "relation": "EXPLOITS",
+        "confidence": 0.794373
+      },
+      {
+        "subject": 7,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.558444
+      },
+      {
+        "subject": 8,
+        "object": 7,
+        "relation": "ALIAS_OF",
+        "confidence": 0.4298
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.51295
+      },
+      {
+        "subject": 10,
+        "object": 7,
+        "relation": "REPORTS",
+        "confidence": 0.925244
+      },
+      {
+        "subject": 10,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.618295
+      },
+      {
+        "subject": 12,
+        "object": 7,
+        "relation": "EXPLOITS",
+        "confidence": 0.498958
+      },
+      {
+        "subject": 12,
+        "object": 8,
+        "relation": "EXPLOITS",
+        "confidence": 0.463597
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "DELIVERS",
+        "confidence": 0.453411
+      },
+      {
+        "subject": 12,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.362683
+      },
+      {
+        "subject": 12,
+        "object": 15,
+        "relation": "ENABLES",
+        "confidence": 0.371441
+      },
+      {
+        "subject": 12,
+        "object": 16,
+        "relation": "ENABLES",
+        "confidence": 0.53634
+      },
+      {
+        "subject": 12,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.933392
+      },
+      {
+        "subject": 12,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.47085
+      },
+      {
+        "subject": 15,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.912437
+      },
+      {
+        "subject": 16,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.911387
+      }
+    ]
+  },
+  {
+    "report_id": "github-rotates-keys-to-mitigate-impact-of-credential-exposing-flaw",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 1,
+        "text": "G",
+        "type": "Organization"
+      },
+      {
+        "start": 1,
+        "end": 4,
+        "text": "itH",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "text": "vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "text": "December",
+        "type": "Time"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 111,
+        "end": 122,
+        "text": "credentials",
+        "type": "Credential"
+      },
+      {
+        "start": 130,
+        "end": 151,
+        "text": "production containers",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 156,
+        "end": 177,
+        "text": "environment variables",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 202,
+        "end": 215,
+        "text": "vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 228,
+        "end": 241,
+        "text": "CVE-2024-0200",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 253,
+        "end": 262,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 271,
+        "end": 292,
+        "text": "remote code execution",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 315,
+        "end": 316,
+        "text": "G",
+        "type": "Organization"
+      },
+      {
+        "start": 318,
+        "end": 319,
+        "text": "H",
+        "type": "Organization"
+      },
+      {
+        "start": 346,
+        "end": 405,
+        "text": "-severity Enterprise Server command injection vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 407,
+        "end": 420,
+        "text": "CVE-2024-0507",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 439,
+        "end": 448,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 455,
+        "end": 456,
+        "text": "a",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 457,
+        "end": 488,
+        "text": "Management Console user account",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 497,
+        "end": 503,
+        "text": "editor",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 504,
+        "end": 508,
+        "text": "role",
+        "type": "Malware Characteristic"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "PATCHES",
+        "confidence": 0.648446
+      },
+      {
+        "subject": 1,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.562733
+      },
+      {
+        "subject": 2,
+        "object": 5,
+        "relation": "ENABLES",
+        "confidence": 0.852162
+      },
+      {
+        "subject": 2,
+        "object": 6,
+        "relation": "ENABLES",
+        "confidence": 0.64325
+      },
+      {
+        "subject": 4,
+        "object": 5,
+        "relation": "ENABLES",
+        "confidence": 0.934523
+      },
+      {
+        "subject": 4,
+        "object": 6,
+        "relation": "ENABLES",
+        "confidence": 0.891033
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "ALIAS_OF",
+        "confidence": 0.750201
+      },
+      {
+        "subject": 9,
+        "object": 5,
+        "relation": "ENABLES",
+        "confidence": 0.595219
+      },
+      {
+        "subject": 9,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.715665
+      },
+      {
+        "subject": 9,
+        "object": 11,
+        "relation": "ENABLES",
+        "confidence": 0.941621
+      },
+      {
+        "subject": 9,
+        "object": 15,
+        "relation": "EXPLOITS",
+        "confidence": 0.553125
+      },
+      {
+        "subject": 10,
+        "object": 9,
+        "relation": "ENABLES",
+        "confidence": 0.519747
+      },
+      {
+        "subject": 10,
+        "object": 11,
+        "relation": "ENABLES",
+        "confidence": 0.960189
+      },
+      {
+        "subject": 15,
+        "object": 9,
+        "relation": "EXPLOITS",
+        "confidence": 0.448992
+      },
+      {
+        "subject": 15,
+        "object": 14,
+        "relation": "IS_A",
+        "confidence": 0.762105
+      },
+      {
+        "subject": 15,
+        "object": 17,
+        "relation": "ENABLES",
+        "confidence": 0.36432
+      },
+      {
+        "subject": 15,
+        "object": 18,
+        "relation": "AFFECTS",
+        "confidence": 0.473092
+      },
+      {
+        "subject": 16,
+        "object": 15,
+        "relation": "EXPLOITS",
+        "confidence": 0.490109
+      },
+      {
+        "subject": 16,
+        "object": 17,
+        "relation": "USES",
+        "confidence": 0.646451
+      },
+      {
+        "subject": 16,
+        "object": 18,
+        "relation": "USES",
+        "confidence": 0.586099
+      }
+    ]
+  },
+  {
+    "report_id": "global-teamcity-exploitation-opens-door-to-solarwinds-style-nightmare",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "APT29",
+        "type": "Attacker"
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "text": "ind",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 81,
+        "end": 82,
+        "text": "s",
+        "type": "Malware"
+      },
+      {
+        "start": 112,
+        "end": 148,
+        "text": "a critical security vulnerability in",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 149,
+        "end": 167,
+        "text": "JetBrains TeamCity",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 255,
+        "end": 259,
+        "text": "CISA",
+        "type": "Organization"
+      },
+      {
+        "start": 265,
+        "end": 268,
+        "text": "FBI",
+        "type": "Organization"
+      },
+      {
+        "start": 274,
+        "end": 277,
+        "text": "NSA",
+        "type": "Organization"
+      },
+      {
+        "start": 354,
+        "end": 359,
+        "text": "APT29",
+        "type": "Attacker"
+      },
+      {
+        "start": 365,
+        "end": 373,
+        "text": "CozyBear",
+        "type": "Attacker"
+      },
+      {
+        "start": 375,
+        "end": 378,
+        "text": "the",
+        "type": "Attacker"
+      },
+      {
+        "start": 379,
+        "end": 384,
+        "text": "Dukes",
+        "type": "Attacker"
+      },
+      {
+        "start": 386,
+        "end": 403,
+        "text": "Midnight Blizzard",
+        "type": "Attacker"
+      },
+      {
+        "start": 408,
+        "end": 416,
+        "text": "Nobelium",
+        "type": "Attacker"
+      },
+      {
+        "start": 431,
+        "end": 446,
+        "text": "servers hosting",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 447,
+        "end": 464,
+        "text": "TeamCity software",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 492,
+        "end": 507,
+        "text": "unauthenticated",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 508,
+        "end": 539,
+        "text": "remote code execution (RCE) bug",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 606,
+        "end": 620,
+        "text": "CVE-2023-42793",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 653,
+        "end": 662,
+        "text": "September",
+        "type": "Time"
+      },
+      {
+        "start": 669,
+        "end": 678,
+        "text": "JetBrains",
+        "type": "Organization"
+      },
+      {
+        "start": 700,
+        "end": 706,
+        "text": "Rapid7",
+        "type": "Organization"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "EXPLOITS",
+        "confidence": 0.58405
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.858344
+      },
+      {
+        "subject": 0,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.541367
+      },
+      {
+        "subject": 0,
+        "object": 17,
+        "relation": "EXPLOITS",
+        "confidence": 0.524351
+      },
+      {
+        "subject": 0,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.726176
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "AFFECTS",
+        "confidence": 0.665452
+      },
+      {
+        "subject": 5,
+        "object": 18,
+        "relation": "REPORTS",
+        "confidence": 0.664548
+      },
+      {
+        "subject": 8,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.523719
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "ALIAS_OF",
+        "confidence": 0.933591
+      },
+      {
+        "subject": 8,
+        "object": 10,
+        "relation": "ALIAS_OF",
+        "confidence": 0.630299
+      },
+      {
+        "subject": 8,
+        "object": 11,
+        "relation": "ALIAS_OF",
+        "confidence": 0.878632
+      },
+      {
+        "subject": 8,
+        "object": 12,
+        "relation": "ALIAS_OF",
+        "confidence": 0.911249
+      },
+      {
+        "subject": 8,
+        "object": 13,
+        "relation": "ALIAS_OF",
+        "confidence": 0.762287
+      },
+      {
+        "subject": 8,
+        "object": 16,
+        "relation": "EXPLOITS",
+        "confidence": 0.457543
+      },
+      {
+        "subject": 8,
+        "object": 17,
+        "relation": "EXPLOITS",
+        "confidence": 0.641733
+      },
+      {
+        "subject": 8,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.778131
+      },
+      {
+        "subject": 18,
+        "object": 19,
+        "relation": "IS_A",
+        "confidence": 0.53068
+      },
+      {
+        "subject": 19,
+        "object": 18,
+        "relation": "REPORTS",
+        "confidence": 0.632044
+      },
+      {
+        "subject": 20,
+        "object": 18,
+        "relation": "REPORTS",
+        "confidence": 0.945921
+      },
+      {
+        "subject": 21,
+        "object": 18,
+        "relation": "REPORTS",
+        "confidence": 0.825564
+      }
+    ]
+  },
+  {
+    "report_id": "google-patches-another-chrome-zero-day-as-browser-attacks-mount",
+    "mentions": [
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Google",
+        "type": "Organization"
+      },
+      {
+        "start": 49,
+        "end": 62,
+        "text": "CVE-2023-6345",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 78,
+        "end": 100,
+        "text": "integer overflow issue",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 104,
+        "end": 107,
+        "text": "Ski",
+        "type": "Tool"
+      },
+      {
+        "start": 107,
+        "end": 108,
+        "text": "a",
+        "type": "Malware"
+      },
+      {
+        "start": 179,
+        "end": 187,
+        "text": "Chrome v",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "lities",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 212,
+        "end": 218,
+        "text": "Google",
+        "type": "Organization"
+      },
+      {
+        "start": 306,
+        "end": 317,
+        "text": "CVE-2023-63",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 416,
+        "end": 422,
+        "text": "NIST's",
+        "type": "Organization"
+      },
+      {
+        "start": 510,
+        "end": 522,
+        "text": "Chrome prior",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 523,
+        "end": 529,
+        "text": "to 119",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 529,
+        "end": 532,
+        "text": ".0.",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 532,
+        "end": 537,
+        "text": "6045.",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 537,
+        "end": 540,
+        "text": "199",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 556,
+        "end": 571,
+        "text": "remote attacker",
+        "type": "Attacker"
+      },
+      {
+        "start": 638,
+        "end": 652,
+        "text": "sandbox escape",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 661,
+        "end": 673,
+        "text": "licious file",
+        "type": "Malware Characteristic"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.775049
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.868333
+      },
+      {
+        "subject": 1,
+        "object": 4,
+        "relation": "AFFECTS",
+        "confidence": 0.597608
+      },
+      {
+        "subject": 1,
+        "object": 10,
+        "relation": "AFFECTS",
+        "confidence": 0.56252
+      },
+      {
+        "subject": 2,
+        "object": 1,
+        "relation": "ALIAS_OF",
+        "confidence": 0.360652
+      },
+      {
+        "subject": 5,
+        "object": 1,
+        "relation": "ALIAS_OF",
+        "confidence": 0.350457
+      },
+      {
+        "subject": 9,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.628184
+      },
+      {
+        "subject": 15,
+        "object": 8,
+        "relation": "EXPLOITS",
+        "confidence": 0.534185
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "ENABLES",
+        "confidence": 0.970029
+      },
+      {
+        "subject": 15,
+        "object": 17,
+        "relation": "ENABLES",
+        "confidence": 0.760513
+      }
+    ]
+  },
+  {
+    "report_id": "government-backed-actors-exploiting-winrar-vulnerability",
+    "mentions": [
+      {
+        "start": 10,
+        "end": 13,
+        "text": "202",
+        "type": "Time"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "RARLab",
+        "type": "Attacker"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "text": "s",
+        "type": "Organization"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "WinRAR",
+        "type": "Malware"
+      },
+      {
+        "start": 151,
+        "end": 165,
+        "text": "CVE-2023-38831",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 172,
+        "end": 200,
+        "text": "logical vulnerability within",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "WinRA",
+        "type": "Malware"
+      },
+      {
+        "start": 216,
+        "end": 221,
+        "text": "extra",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 227,
+        "end": 236,
+        "text": "temporary",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "expansion",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 268,
+        "end": 284,
+        "text": "crafted archives",
+        "type": "Indicator"
+      },
+      {
+        "start": 333,
+        "end": 354,
+        "text": "Windows’ ShellExecute",
+        "type": "Tool"
+      },
+      {
+        "start": 448,
+        "end": 457,
+        "text": "attackers",
+        "type": "Attacker"
+      },
+      {
+        "start": 469,
+        "end": 483,
+        "text": "arbitrary code",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 522,
+        "end": 526,
+        "text": "file",
+        "type": "Indicator"
+      },
+      {
+        "start": 539,
+        "end": 556,
+        "text": "ordinary PNG file",
+        "type": "Indicator"
+      },
+      {
+        "start": 612,
+        "end": 620,
+        "text": "Group-IB",
+        "type": "Organization"
+      },
+      {
+        "start": 671,
+        "end": 672,
+        "text": "c",
+        "type": "Attacker"
+      },
+      {
+        "start": 676,
+        "end": 688,
+        "text": "crime actors",
+        "type": "Attacker"
+      },
+      {
+        "start": 716,
+        "end": 726,
+        "text": "April 2023",
+        "type": "Time"
+      },
+      {
+        "start": 751,
+        "end": 768,
+        "text": "financial traders",
+        "type": "Organization"
+      },
+      {
+        "start": 921,
+        "end": 932,
+        "text": "GitHub repo",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 932,
+        "end": 937,
+        "text": "sitor",
+        "type": "Credential"
+      },
+      {
+        "start": 937,
+        "end": 940,
+        "text": "ies",
+        "type": "Infrastructure"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.71088
+      },
+      {
+        "subject": 1,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.922663
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.917165
+      },
+      {
+        "subject": 2,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.968556
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.459291
+      },
+      {
+        "subject": 4,
+        "object": 5,
+        "relation": "IS_A",
+        "confidence": 0.959884
+      },
+      {
+        "subject": 4,
+        "object": 6,
+        "relation": "IS_A",
+        "confidence": 0.423015
+      },
+      {
+        "subject": 4,
+        "object": 7,
+        "relation": "IS_A",
+        "confidence": 0.279153
+      },
+      {
+        "subject": 4,
+        "object": 8,
+        "relation": "ENABLES",
+        "confidence": 0.396146
+      },
+      {
+        "subject": 4,
+        "object": 13,
+        "relation": "ENABLES",
+        "confidence": 0.535403
+      },
+      {
+        "subject": 4,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.486464
+      },
+      {
+        "subject": 5,
+        "object": 4,
+        "relation": "ALIAS_OF",
+        "confidence": 0.395214
+      },
+      {
+        "subject": 6,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.311974
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "DELIVERS",
+        "confidence": 0.994494
+      },
+      {
+        "subject": 12,
+        "object": 14,
+        "relation": "DELIVERS",
+        "confidence": 0.36298
+      },
+      {
+        "subject": 12,
+        "object": 15,
+        "relation": "DELIVERS",
+        "confidence": 0.414465
+      },
+      {
+        "subject": 16,
+        "object": 4,
+        "relation": "REPORTS",
+        "confidence": 0.746017
+      },
+      {
+        "subject": 17,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.558861
+      },
+      {
+        "subject": 18,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.667493
+      }
+    ]
+  },
+  {
+    "report_id": "internet-explorer-0-day-exploited-by-north-korean-actor-apt37",
+    "mentions": [
+      {
+        "start": 22,
+        "end": 34,
+        "text": "Google’s Thr",
+        "type": "Organization"
+      },
+      {
+        "start": 38,
+        "end": 55,
+        "text": "Analysis Group (T",
+        "type": "Organization"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "text": ")",
+        "type": "Organization"
+      },
+      {
+        "start": 79,
+        "end": 100,
+        "text": "0-day vulnerabilities",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 148,
+        "end": 149,
+        "text": "a",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 150,
+        "end": 169,
+        "text": "0-day vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "late",
+        "type": "Time"
+      },
+      {
+        "start": 197,
+        "end": 209,
+        "text": "October 2022",
+        "type": "Time"
+      },
+      {
+        "start": 223,
+        "end": 242,
+        "text": "malicious documents",
+        "type": "Indicator"
+      },
+      {
+        "start": 268,
+        "end": 270,
+        "text": "in",
+        "type": "Organization"
+      },
+      {
+        "start": 271,
+        "end": 276,
+        "text": "South",
+        "type": "Location"
+      },
+      {
+        "start": 277,
+        "end": 282,
+        "text": "Korea",
+        "type": "Organization"
+      },
+      {
+        "start": 325,
+        "end": 362,
+        "text": "North Korean government-backed actors",
+        "type": "Attacker"
+      },
+      {
+        "start": 372,
+        "end": 377,
+        "text": "APT37",
+        "type": "Attacker"
+      },
+      {
+        "start": 395,
+        "end": 404,
+        "text": "documents",
+        "type": "Indicator"
+      },
+      {
+        "start": 415,
+        "end": 458,
+        "text": "an Internet Explorer 0-day vulnerability in",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 463,
+        "end": 477,
+        "text": "JScript engine",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 477,
+        "end": 478,
+        "text": ",",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 479,
+        "end": 493,
+        "text": "CVE-2022-41128",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 623,
+        "end": 632,
+        "text": "Microsoft",
+        "type": "Organization"
+      },
+      {
+        "start": 723,
+        "end": 728,
+        "text": "APT37",
+        "type": "Attacker"
+      },
+      {
+        "start": 842,
+        "end": 860,
+        "text": "South Korean users",
+        "type": "Organization"
+      },
+      {
+        "start": 862,
+        "end": 884,
+        "text": "North Korean defectors",
+        "type": "Organization"
+      },
+      {
+        "start": 886,
+        "end": 899,
+        "text": "policy makers",
+        "type": "Organization"
+      },
+      {
+        "start": 901,
+        "end": 912,
+        "text": "journalists",
+        "type": "Organization"
+      },
+      {
+        "start": 917,
+        "end": 939,
+        "text": "human rights activists",
+        "type": "Organization"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.894375
+      },
+      {
+        "subject": 0,
+        "object": 13,
+        "relation": "REPORTS",
+        "confidence": 0.504418
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.931696
+      },
+      {
+        "subject": 1,
+        "object": 13,
+        "relation": "REPORTS",
+        "confidence": 0.534273
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.875553
+      },
+      {
+        "subject": 5,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.501899
+      },
+      {
+        "subject": 5,
+        "object": 4,
+        "relation": "IS_A",
+        "confidence": 0.473301
+      },
+      {
+        "subject": 5,
+        "object": 6,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.761293
+      },
+      {
+        "subject": 5,
+        "object": 7,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.827335
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "TARGETS",
+        "confidence": 0.617183
+      },
+      {
+        "subject": 12,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.782963
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.6761
+      },
+      {
+        "subject": 12,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.658553
+      },
+      {
+        "subject": 13,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.923652
+      },
+      {
+        "subject": 13,
+        "object": 5,
+        "relation": "EXPLOITS",
+        "confidence": 0.713535
+      },
+      {
+        "subject": 13,
+        "object": 12,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.382174
+      },
+      {
+        "subject": 13,
+        "object": 15,
+        "relation": "EXPLOITS",
+        "confidence": 0.736474
+      },
+      {
+        "subject": 13,
+        "object": 17,
+        "relation": "EXPLOITS",
+        "confidence": 0.688782
+      },
+      {
+        "subject": 13,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.895352
+      },
+      {
+        "subject": 14,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.548929
+      },
+      {
+        "subject": 14,
+        "object": 15,
+        "relation": "EXPLOITS",
+        "confidence": 0.96323
+      },
+      {
+        "subject": 14,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.681499
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "AFFECTS",
+        "confidence": 0.691421
+      },
+      {
+        "subject": 20,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.812303
+      },
+      {
+        "subject": 20,
+        "object": 15,
+        "relation": "EXPLOITS",
+        "confidence": 0.586278
+      },
+      {
+        "subject": 20,
+        "object": 18,
+        "relation": "EXPLOITS",
+        "confidence": 0.789207
+      },
+      {
+        "subject": 20,
+        "object": 21,
+        "relation": "TARGETS",
+        "confidence": 0.740599
+      },
+      {
+        "subject": 20,
+        "object": 22,
+        "relation": "TARGETS",
+        "confidence": 0.755413
+      },
+      {
+        "subject": 20,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.926666
+      },
+      {
+        "subject": 20,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.95254
+      },
+      {
+        "subject": 20,
+        "object": 25,
+        "relation": "TARGETS",
+        "confidence": 0.890938
+      }
+    ]
+  },
+  {
+    "report_id": "log4j-vulnerabilities-attacks",
+    "mentions": [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Log4j",
+        "type": "Malware"
+      },
+      {
+        "start": 72,
+        "end": 102,
+        "text": "three critical vulnerabilities",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 136,
+        "end": 157,
+        "text": "remote code execution",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 159,
+        "end": 177,
+        "text": "CVE-2021-44228 and",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 178,
+        "end": 192,
+        "text": "CVE-2021-45046",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 198,
+        "end": 215,
+        "text": "denial of service",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 217,
+        "end": 231,
+        "text": "CVE-2021-45105",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 246,
+        "end": 267,
+        "text": "remote code execution",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 283,
+        "end": 297,
+        "text": "CVE-2021-44228",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 315,
+        "end": 324,
+        "text": "Log4Shell",
+        "type": "Malware"
+      },
+      {
+        "start": 403,
+        "end": 413,
+        "text": "December 9",
+        "type": "Time"
+      },
+      {
+        "start": 490,
+        "end": 501,
+        "text": "coin miners",
+        "type": "Malware"
+      },
+      {
+        "start": 503,
+        "end": 517,
+        "text": "Dridex malware",
+        "type": "Malware"
+      },
+      {
+        "start": 528,
+        "end": 538,
+        "text": "ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 547,
+        "end": 552,
+        "text": "Conti",
+        "type": "Malware"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "EXPLOITS",
+        "confidence": 0.583912
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.792168
+      },
+      {
+        "subject": 0,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.666898
+      },
+      {
+        "subject": 0,
+        "object": 6,
+        "relation": "EXPLOITS",
+        "confidence": 0.651197
+      },
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "IS_A",
+        "confidence": 0.391669
+      },
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "EXPLOITS",
+        "confidence": 0.526606
+      },
+      {
+        "subject": 3,
+        "object": 4,
+        "relation": "EXPLOITS",
+        "confidence": 0.323907
+      },
+      {
+        "subject": 8,
+        "object": 9,
+        "relation": "ALIAS_OF",
+        "confidence": 0.786914
+      },
+      {
+        "subject": 9,
+        "object": 8,
+        "relation": "EXPLOITS",
+        "confidence": 0.560519
+      }
+    ]
+  },
+  {
+    "report_id": "pensive-ursa-uses-upgraded-kazuar-backdoor",
+    "mentions": [
+      {
+        "start": 32,
+        "end": 44,
+        "text": "Pensive Ursa",
+        "type": "Malware"
+      },
+      {
+        "start": 50,
+        "end": 55,
+        "text": "Turla",
+        "type": "Malware"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "text": "U",
+        "type": "Attacker"
+      },
+      {
+        "start": 58,
+        "end": 60,
+        "text": "ro",
+        "type": "Malware"
+      },
+      {
+        "start": 68,
+        "end": 87,
+        "text": "Unit 42 researchers",
+        "type": "Organization"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 147,
+        "end": 153,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 214,
+        "end": 220,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 245,
+        "end": 262,
+        "text": "thy .NET backdoor",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 268,
+        "end": 280,
+        "text": "Pensive Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 299,
+        "end": 319,
+        "text": "second stage payload",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 321,
+        "end": 333,
+        "text": "Pensive Ursa",
+        "type": "Attacker"
+      },
+      {
+        "start": 391,
+        "end": 395,
+        "text": "2004",
+        "type": "Time"
+      },
+      {
+        "start": 420,
+        "end": 458,
+        "text": "Russian Federal Security Service (FSB)",
+        "type": "Organization"
+      },
+      {
+        "start": 464,
+        "end": 478,
+        "text": "Ukrainian CERT",
+        "type": "Organization"
+      },
+      {
+        "start": 491,
+        "end": 500,
+        "text": "July 2023",
+        "type": "Time"
+      },
+      {
+        "start": 522,
+        "end": 528,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 547,
+        "end": 571,
+        "text": "Ukrainian defense sector",
+        "type": "Organization"
+      },
+      {
+        "start": 626,
+        "end": 642,
+        "text": "sensitive assets",
+        "type": "Information"
+      },
+      {
+        "start": 666,
+        "end": 681,
+        "text": "Signal messages",
+        "type": "Indicator"
+      },
+      {
+        "start": 683,
+        "end": 689,
+        "text": "source",
+        "type": "Indicator"
+      },
+      {
+        "start": 690,
+        "end": 697,
+        "text": "control",
+        "type": "Information"
+      },
+      {
+        "start": 702,
+        "end": 717,
+        "text": "cloud platforms",
+        "type": "Indicator"
+      },
+      {
+        "start": 718,
+        "end": 722,
+        "text": "data",
+        "type": "Information"
+      },
+      {
+        "start": 730,
+        "end": 737,
+        "text": "Unit 42",
+        "type": "Organization"
+      },
+      {
+        "start": 753,
+        "end": 759,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 763,
+        "end": 767,
+        "text": "2017",
+        "type": "Time"
+      },
+      {
+        "start": 839,
+        "end": 900,
+        "text": "organizations in the European government and military sectors",
+        "type": "Organization"
+      },
+      {
+        "start": 906,
+        "end": 914,
+        "text": "Sunburst",
+        "type": "Malware"
+      },
+      {
+        "start": 941,
+        "end": 947,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 1016,
+        "end": 1025,
+        "text": "late 2020",
+        "type": "Time"
+      },
+      {
+        "start": 1047,
+        "end": 1053,
+        "text": "Kazuar",
+        "type": "Malware"
+      },
+      {
+        "start": 1098,
+        "end": 1104,
+        "text": "Kazuar",
+        "type": "Malware"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "ALIAS_OF",
+        "confidence": 0.927885
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "ALIAS_OF",
+        "confidence": 0.632647
+      },
+      {
+        "subject": 4,
+        "object": 0,
+        "relation": "REPORTS",
+        "confidence": 0.671226
+      },
+      {
+        "subject": 4,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.748696
+      },
+      {
+        "subject": 4,
+        "object": 5,
+        "relation": "REPORTS",
+        "confidence": 0.552192
+      },
+      {
+        "subject": 7,
+        "object": 8,
+        "relation": "IS_A",
+        "confidence": 0.80673
+      },
+      {
+        "subject": 9,
+        "object": 8,
+        "relation": "USES",
+        "confidence": 0.779707
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "ENABLES",
+        "confidence": 0.726785
+      },
+      {
+        "subject": 9,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.580781
+      },
+      {
+        "subject": 9,
+        "object": 27,
+        "relation": "TARGETS",
+        "confidence": 0.821561
+      },
+      {
+        "subject": 11,
+        "object": 10,
+        "relation": "USES",
+        "confidence": 0.504606
+      },
+      {
+        "subject": 11,
+        "object": 12,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.584306
+      },
+      {
+        "subject": 11,
+        "object": 13,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.927513
+      },
+      {
+        "subject": 11,
+        "object": 16,
+        "relation": "REPORTS",
+        "confidence": 0.37173
+      },
+      {
+        "subject": 11,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.838593
+      },
+      {
+        "subject": 11,
+        "object": 26,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.454496
+      },
+      {
+        "subject": 11,
+        "object": 27,
+        "relation": "TARGETS",
+        "confidence": 0.904988
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.934483
+      },
+      {
+        "subject": 14,
+        "object": 15,
+        "relation": "REPORTS",
+        "confidence": 0.940932
+      },
+      {
+        "subject": 14,
+        "object": 16,
+        "relation": "REPORTS",
+        "confidence": 0.683782
+      },
+      {
+        "subject": 16,
+        "object": 10,
+        "relation": "IS_A",
+        "confidence": 0.5003
+      },
+      {
+        "subject": 16,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.997718
+      },
+      {
+        "subject": 16,
+        "object": 26,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.593351
+      },
+      {
+        "subject": 16,
+        "object": 27,
+        "relation": "TARGETS",
+        "confidence": 0.824021
+      },
+      {
+        "subject": 24,
+        "object": 16,
+        "relation": "REPORTS",
+        "confidence": 0.552143
+      },
+      {
+        "subject": 24,
+        "object": 18,
+        "relation": "REPORTS",
+        "confidence": 0.573821
+      },
+      {
+        "subject": 24,
+        "object": 25,
+        "relation": "REPORTS",
+        "confidence": 0.975464
+      },
+      {
+        "subject": 25,
+        "object": 26,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.699447
+      },
+      {
+        "subject": 28,
+        "object": 29,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.680048
+      }
+    ]
+  },
+  {
+    "report_id": "plugx-variants-in-usbs",
+    "mentions": [
+      {
+        "start": 14,
+        "end": 21,
+        "text": "Unit 42",
+        "type": "Organization"
+      },
+      {
+        "start": 62,
+        "end": 89,
+        "text": "Black Basta breach response",
+        "type": "Event"
+      },
+      {
+        "start": 113,
+        "end": 118,
+        "text": "tools",
+        "type": "Malware"
+      },
+      {
+        "start": 123,
+        "end": 130,
+        "text": "malware",
+        "type": "Malware"
+      },
+      {
+        "start": 175,
+        "end": 193,
+        "text": "GootLoader malware",
+        "type": "Malware"
+      },
+      {
+        "start": 195,
+        "end": 198,
+        "text": "Bru",
+        "type": "Malware"
+      },
+      {
+        "start": 198,
+        "end": 214,
+        "text": "te Ratel C4 red-",
+        "type": "Tool"
+      },
+      {
+        "start": 222,
+        "end": 226,
+        "text": "tool",
+        "type": "Tool"
+      },
+      {
+        "start": 240,
+        "end": 260,
+        "text": "PlugX malware sample",
+        "type": "Malware"
+      },
+      {
+        "start": 266,
+        "end": 279,
+        "text": "PlugX malware",
+        "type": "Malware"
+      },
+      {
+        "start": 324,
+        "end": 360,
+        "text": "attached removable USB media devices",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 369,
+        "end": 376,
+        "text": "floppy,",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 377,
+        "end": 398,
+        "text": "thumb or flash drives",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 407,
+        "end": 425,
+        "text": "additional systems",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 462,
+        "end": 475,
+        "text": "PlugX malware",
+        "type": "Malware"
+      },
+      {
+        "start": 487,
+        "end": 498,
+        "text": "actor files",
+        "type": "Indicator"
+      },
+      {
+        "start": 504,
+        "end": 507,
+        "text": "USB",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 508,
+        "end": 514,
+        "text": "device",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 654,
+        "end": 656,
+        "text": "ma",
+        "type": "Indicator"
+      },
+      {
+        "start": 699,
+        "end": 703,
+        "text": "like",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 711,
+        "end": 713,
+        "text": "OS",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 804,
+        "end": 809,
+        "text": "PlugX",
+        "type": "Malware"
+      },
+      {
+        "start": 813,
+        "end": 823,
+        "text": "VirusTotal",
+        "type": "Malware"
+      },
+      {
+        "start": 837,
+        "end": 848,
+        "text": "USB devices",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 864,
+        "end": 898,
+        "text": "Adobe PDF and Microsoft Word files",
+        "type": "Indicator"
+      },
+      {
+        "start": 1006,
+        "end": 1011,
+        "text": "PlugX",
+        "type": "Malware"
+      },
+      {
+        "start": 1211,
+        "end": 1223,
+        "text": "cyberattacks",
+        "type": "Event"
+      },
+      {
+        "start": 1239,
+        "end": 1287,
+        "text": "U.S. Government Office of Personnel Management (",
+        "type": "Organization"
+      },
+      {
+        "start": 1326,
+        "end": 1331,
+        "text": "lware",
+        "type": "Malware"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.833606
+      },
+      {
+        "subject": 0,
+        "object": 2,
+        "relation": "REPORTS",
+        "confidence": 0.639822
+      },
+      {
+        "subject": 0,
+        "object": 3,
+        "relation": "REPORTS",
+        "confidence": 0.877932
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "TARGETS",
+        "confidence": 0.479069
+      },
+      {
+        "subject": 9,
+        "object": 11,
+        "relation": "TARGETS",
+        "confidence": 0.32178
+      },
+      {
+        "subject": 9,
+        "object": 13,
+        "relation": "TARGETS",
+        "confidence": 0.396576
+      },
+      {
+        "subject": 14,
+        "object": 15,
+        "relation": "STEALS",
+        "confidence": 0.658797
+      },
+      {
+        "subject": 14,
+        "object": 16,
+        "relation": "STEALS",
+        "confidence": 0.591538
+      },
+      {
+        "subject": 14,
+        "object": 17,
+        "relation": "STEALS",
+        "confidence": 0.706901
+      },
+      {
+        "subject": 14,
+        "object": 28,
+        "relation": "IS_A",
+        "confidence": 0.735227
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "STEALS",
+        "confidence": 0.341144
+      },
+      {
+        "subject": 21,
+        "object": 22,
+        "relation": "USES",
+        "confidence": 0.446708
+      },
+      {
+        "subject": 21,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.771381
+      },
+      {
+        "subject": 21,
+        "object": 24,
+        "relation": "TARGETS",
+        "confidence": 0.274567
+      },
+      {
+        "subject": 21,
+        "object": 28,
+        "relation": "IS_A",
+        "confidence": 0.844881
+      },
+      {
+        "subject": 22,
+        "object": 23,
+        "relation": "TARGETS",
+        "confidence": 0.925548
+      },
+      {
+        "subject": 25,
+        "object": 17,
+        "relation": "STEALS",
+        "confidence": 0.438719
+      },
+      {
+        "subject": 25,
+        "object": 28,
+        "relation": "IS_A",
+        "confidence": 0.894553
+      }
+    ]
+  },
+  {
+    "report_id": "ransomware-spotlight-clop",
+    "mentions": [
+      {
+        "start": 18,
+        "end": 38,
+        "text": "security researchers",
+        "type": "Organization"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "Clop operators",
+        "type": "Attacker"
+      },
+      {
+        "start": 102,
+        "end": 112,
+        "text": "SolarWinds",
+        "type": "Tool"
+      },
+      {
+        "start": 113,
+        "end": 133,
+        "text": "Serv-U vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 144,
+        "end": 153,
+        "text": "corporate",
+        "type": "Organization"
+      },
+      {
+        "start": 179,
+        "end": 194,
+        "text": "Clop ransomware",
+        "type": "Malware"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "payload",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 213,
+        "end": 223,
+        "text": "Serv-U Man",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 228,
+        "end": 241,
+        "text": "File Transfer",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 242,
+        "end": 305,
+        "text": "and Serv-U Secure FTP remote code execution (RCE) vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 318,
+        "end": 332,
+        "text": "CVE-2021-35211",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 397,
+        "end": 398,
+        "text": "A",
+        "type": "Organization"
+      },
+      {
+        "start": 399,
+        "end": 443,
+        "text": "maritime services giant with headquarters in",
+        "type": "Organization"
+      },
+      {
+        "start": 444,
+        "end": 453,
+        "text": "Singapore",
+        "type": "Location"
+      },
+      {
+        "start": 472,
+        "end": 473,
+        "text": "C",
+        "type": "Attacker"
+      },
+      {
+        "start": 473,
+        "end": 476,
+        "text": "lop",
+        "type": "Malware"
+      },
+      {
+        "start": 517,
+        "end": 521,
+        "text": "Clop",
+        "type": "Attacker"
+      },
+      {
+        "start": 535,
+        "end": 545,
+        "text": "IT systems",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 555,
+        "end": 600,
+        "text": "classified proprietary commercial information",
+        "type": "Information"
+      },
+      {
+        "start": 605,
+        "end": 618,
+        "text": "employee data",
+        "type": "Information"
+      },
+      {
+        "start": 633,
+        "end": 653,
+        "text": "bank account details",
+        "type": "Information"
+      },
+      {
+        "start": 655,
+        "end": 674,
+        "text": "payroll information",
+        "type": "Information"
+      },
+      {
+        "start": 676,
+        "end": 685,
+        "text": "passports",
+        "type": "Information"
+      },
+      {
+        "start": 687,
+        "end": 702,
+        "text": "email addresses",
+        "type": "Information"
+      },
+      {
+        "start": 708,
+        "end": 731,
+        "text": "internal correspondence",
+        "type": "Information"
+      },
+      {
+        "start": 764,
+        "end": 782,
+        "text": "Microsoft Security",
+        "type": "Organization"
+      },
+      {
+        "start": 797,
+        "end": 805,
+        "text": "DEV-0950",
+        "type": "Attacker"
+      },
+      {
+        "start": 815,
+        "end": 825,
+        "text": "ware group",
+        "type": "Attacker"
+      },
+      {
+        "start": 885,
+        "end": 890,
+        "text": "FIN11",
+        "type": "Attacker"
+      },
+      {
+        "start": 896,
+        "end": 901,
+        "text": "TA505",
+        "type": "Attacker"
+      },
+      {
+        "start": 916,
+        "end": 920,
+        "text": "Clop",
+        "type": "Malware"
+      },
+      {
+        "start": 975,
+        "end": 990,
+        "text": "Raspberry Robin",
+        "type": "Malware"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 1,
+        "object": 2,
+        "relation": "EXPLOITS",
+        "confidence": 0.64387
+      },
+      {
+        "subject": 1,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.41151
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "ALIAS_OF",
+        "confidence": 0.719261
+      },
+      {
+        "subject": 10,
+        "object": 9,
+        "relation": "IS_A",
+        "confidence": 0.647227
+      },
+      {
+        "subject": 14,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.611497
+      },
+      {
+        "subject": 14,
+        "object": 15,
+        "relation": "DELIVERS",
+        "confidence": 0.398322
+      },
+      {
+        "subject": 14,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.517487
+      },
+      {
+        "subject": 15,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.768991
+      },
+      {
+        "subject": 15,
+        "object": 12,
+        "relation": "TARGETS",
+        "confidence": 0.559927
+      },
+      {
+        "subject": 15,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.582083
+      },
+      {
+        "subject": 15,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.722843
+      },
+      {
+        "subject": 15,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.880145
+      },
+      {
+        "subject": 15,
+        "object": 23,
+        "relation": "HAS_PART",
+        "confidence": 0.825675
+      },
+      {
+        "subject": 15,
+        "object": 24,
+        "relation": "HAS_PART",
+        "confidence": 0.830271
+      },
+      {
+        "subject": 16,
+        "object": 5,
+        "relation": "DELIVERS",
+        "confidence": 0.804745
+      },
+      {
+        "subject": 16,
+        "object": 6,
+        "relation": "DELIVERS",
+        "confidence": 0.482457
+      },
+      {
+        "subject": 16,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.639973
+      },
+      {
+        "subject": 16,
+        "object": 15,
+        "relation": "REPORTS",
+        "confidence": 0.834135
+      },
+      {
+        "subject": 16,
+        "object": 17,
+        "relation": "EXPLOITS",
+        "confidence": 0.718814
+      },
+      {
+        "subject": 16,
+        "object": 18,
+        "relation": "STEALS",
+        "confidence": 0.519666
+      },
+      {
+        "subject": 16,
+        "object": 19,
+        "relation": "STEALS",
+        "confidence": 0.476556
+      },
+      {
+        "subject": 16,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.428132
+      },
+      {
+        "subject": 16,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.609842
+      },
+      {
+        "subject": 16,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.861302
+      },
+      {
+        "subject": 16,
+        "object": 23,
+        "relation": "HAS_PART",
+        "confidence": 0.763624
+      },
+      {
+        "subject": 16,
+        "object": 24,
+        "relation": "HAS_PART",
+        "confidence": 0.757348
+      },
+      {
+        "subject": 16,
+        "object": 30,
+        "relation": "DELIVERS",
+        "confidence": 0.537523
+      },
+      {
+        "subject": 16,
+        "object": 31,
+        "relation": "DELIVERS",
+        "confidence": 0.427613
+      },
+      {
+        "subject": 18,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.76412
+      },
+      {
+        "subject": 18,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.77151
+      },
+      {
+        "subject": 18,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.850807
+      },
+      {
+        "subject": 18,
+        "object": 23,
+        "relation": "HAS_PART",
+        "confidence": 0.795577
+      },
+      {
+        "subject": 18,
+        "object": 24,
+        "relation": "HAS_PART",
+        "confidence": 0.748323
+      },
+      {
+        "subject": 19,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.962394
+      },
+      {
+        "subject": 19,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.855082
+      },
+      {
+        "subject": 19,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.879751
+      },
+      {
+        "subject": 19,
+        "object": 23,
+        "relation": "HAS_PART",
+        "confidence": 0.82875
+      },
+      {
+        "subject": 19,
+        "object": 24,
+        "relation": "HAS_PART",
+        "confidence": 0.772008
+      },
+      {
+        "subject": 25,
+        "object": 10,
+        "relation": "REPORTS",
+        "confidence": 0.624921
+      },
+      {
+        "subject": 25,
+        "object": 26,
+        "relation": "REPORTS",
+        "confidence": 0.992477
+      },
+      {
+        "subject": 26,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.43914
+      },
+      {
+        "subject": 26,
+        "object": 28,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.888285
+      },
+      {
+        "subject": 26,
+        "object": 29,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.810809
+      },
+      {
+        "subject": 26,
+        "object": 30,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.615603
+      },
+      {
+        "subject": 27,
+        "object": 10,
+        "relation": "EXPLOITS",
+        "confidence": 0.659464
+      },
+      {
+        "subject": 27,
+        "object": 28,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.899683
+      },
+      {
+        "subject": 27,
+        "object": 29,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.730268
+      },
+      {
+        "subject": 27,
+        "object": 30,
+        "relation": "ASSOCIATED_WITH",
+        "confidence": 0.514836
+      },
+      {
+        "subject": 30,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.523258
+      },
+      {
+        "subject": 30,
+        "object": 22,
+        "relation": "HAS_PART",
+        "confidence": 0.667647
+      },
+      {
+        "subject": 30,
+        "object": 23,
+        "relation": "HAS_PART",
+        "confidence": 0.558086
+      },
+      {
+        "subject": 30,
+        "object": 24,
+        "relation": "HAS_PART",
+        "confidence": 0.52729
+      },
+      {
+        "subject": 30,
+        "object": 29,
+        "relation": "IS_A",
+        "confidence": 0.553352
+      }
+    ]
+  },
+  {
+    "report_id": "uac-0099-using-winrar-exploit-to-target",
+    "mentions": [
+      {
+        "start": 26,
+        "end": 27,
+        "text": "U",
+        "type": "Attacker"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "AC-009",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "text": "continued attacks aimed",
+        "type": "Event"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "Ukraine",
+        "type": "Organization"
+      },
+      {
+        "start": 120,
+        "end": 133,
+        "text": "severity flaw",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 141,
+        "end": 144,
+        "text": "Win",
+        "type": "Tool"
+      },
+      {
+        "start": 144,
+        "end": 146,
+        "text": "RA",
+        "type": "Malware"
+      },
+      {
+        "start": 146,
+        "end": 156,
+        "text": "R software",
+        "type": "Tool"
+      },
+      {
+        "start": 192,
+        "end": 200,
+        "text": "LONEPAGE",
+        "type": "Malware"
+      },
+      {
+        "start": 227,
+        "end": 287,
+        "text": "Ukrainian employees working for companies outside of Ukraine",
+        "type": "Organization"
+      },
+      {
+        "start": 289,
+        "end": 290,
+        "text": "U",
+        "type": "Attacker"
+      },
+      {
+        "start": 290,
+        "end": 292,
+        "text": "AC",
+        "type": "Malware"
+      },
+      {
+        "start": 292,
+        "end": 293,
+        "text": "-",
+        "type": "Attacker"
+      },
+      {
+        "start": 293,
+        "end": 296,
+        "text": "009",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 326,
+        "end": 344,
+        "text": "Computer Emergency",
+        "type": "Organization"
+      },
+      {
+        "start": 354,
+        "end": 379,
+        "text": "Team of Ukraine (CERT-UA)",
+        "type": "Organization"
+      },
+      {
+        "start": 383,
+        "end": 392,
+        "text": "June 2023",
+        "type": "Time"
+      },
+      {
+        "start": 424,
+        "end": 462,
+        "text": "state organizations and media entities",
+        "type": "Organization"
+      },
+      {
+        "start": 514,
+        "end": 531,
+        "text": "phishing messages",
+        "type": "Indicator"
+      },
+      {
+        "start": 543,
+        "end": 546,
+        "text": "HTA",
+        "type": "Indicator"
+      },
+      {
+        "start": 548,
+        "end": 556,
+        "text": "RAR, and",
+        "type": "Indicator"
+      },
+      {
+        "start": 557,
+        "end": 577,
+        "text": "LNK file attachments",
+        "type": "Indicator"
+      },
+      {
+        "start": 608,
+        "end": 616,
+        "text": "LONEPAGE",
+        "type": "Malware"
+      },
+      {
+        "start": 620,
+        "end": 639,
+        "text": "Visual Basic Script",
+        "type": "Tool"
+      },
+      {
+        "start": 640,
+        "end": 642,
+        "text": "(V",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 648,
+        "end": 653,
+        "text": "lware",
+        "type": "Malware"
+      },
+      {
+        "start": 683,
+        "end": 716,
+        "text": "a command-and-control (C2) server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 769,
+        "end": 774,
+        "text": "steal",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 783,
+        "end": 790,
+        "text": "screens",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 794,
+        "end": 801,
+        "text": "malware",
+        "type": "Malware"
+      },
+      {
+        "start": 828,
+        "end": 841,
+        "text": "Deep Instinct",
+        "type": "Organization"
+      },
+      {
+        "start": 866,
+        "end": 867,
+        "text": "H",
+        "type": "Malware"
+      },
+      {
+        "start": 867,
+        "end": 881,
+        "text": "TA attachments",
+        "type": "Indicator"
+      },
+      {
+        "start": 963,
+        "end": 967,
+        "text": "self",
+        "type": "Indicator"
+      },
+      {
+        "start": 980,
+        "end": 993,
+        "text": "SFX) archives",
+        "type": "Indicator"
+      },
+      {
+        "start": 998,
+        "end": 1021,
+        "text": "booby-trapped ZIP files",
+        "type": "Indicator"
+      },
+      {
+        "start": 1049,
+        "end": 1085,
+        "text": "WinRAR vulnerability (CVE-2023-38831",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 1087,
+        "end": 1102,
+        "text": "CVSS score: 7.8",
+        "type": "Information"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 1,
+        "object": 3,
+        "relation": "TARGETS",
+        "confidence": 0.759258
+      },
+      {
+        "subject": 2,
+        "object": 1,
+        "relation": "IS_A",
+        "confidence": 0.239729
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "TARGETS",
+        "confidence": 0.982755
+      },
+      {
+        "subject": 10,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.292609
+      },
+      {
+        "subject": 10,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.558786
+      },
+      {
+        "subject": 11,
+        "object": 1,
+        "relation": "IS_A",
+        "confidence": 0.339653
+      },
+      {
+        "subject": 11,
+        "object": 12,
+        "relation": "IS_A",
+        "confidence": 0.486037
+      },
+      {
+        "subject": 11,
+        "object": 16,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.777059
+      },
+      {
+        "subject": 11,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.806979
+      },
+      {
+        "subject": 11,
+        "object": 25,
+        "relation": "IS_A",
+        "confidence": 0.559291
+      },
+      {
+        "subject": 11,
+        "object": 36,
+        "relation": "EXPLOITS",
+        "confidence": 0.509913
+      },
+      {
+        "subject": 12,
+        "object": 11,
+        "relation": "IS_A",
+        "confidence": 0.253121
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "EXPLOITS",
+        "confidence": 0.394097
+      },
+      {
+        "subject": 12,
+        "object": 16,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.837498
+      },
+      {
+        "subject": 12,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.850124
+      },
+      {
+        "subject": 12,
+        "object": 36,
+        "relation": "EXPLOITS",
+        "confidence": 0.561685
+      },
+      {
+        "subject": 13,
+        "object": 12,
+        "relation": "IS_A",
+        "confidence": 0.361156
+      },
+      {
+        "subject": 13,
+        "object": 16,
+        "relation": "OCCURRED_AT",
+        "confidence": 0.765034
+      },
+      {
+        "subject": 13,
+        "object": 17,
+        "relation": "TARGETS",
+        "confidence": 0.623721
+      },
+      {
+        "subject": 14,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.779625
+      },
+      {
+        "subject": 14,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.91935
+      },
+      {
+        "subject": 14,
+        "object": 12,
+        "relation": "REPORTS",
+        "confidence": 0.941155
+      },
+      {
+        "subject": 14,
+        "object": 13,
+        "relation": "REPORTS",
+        "confidence": 0.986428
+      },
+      {
+        "subject": 15,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.759226
+      },
+      {
+        "subject": 15,
+        "object": 12,
+        "relation": "REPORTS",
+        "confidence": 0.766926
+      },
+      {
+        "subject": 15,
+        "object": 13,
+        "relation": "REPORTS",
+        "confidence": 0.922141
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "REPORTS",
+        "confidence": 0.448246
+      },
+      {
+        "subject": 18,
+        "object": 19,
+        "relation": "HAS_PART",
+        "confidence": 0.991268
+      },
+      {
+        "subject": 18,
+        "object": 20,
+        "relation": "HAS_PART",
+        "confidence": 0.9575
+      },
+      {
+        "subject": 18,
+        "object": 21,
+        "relation": "HAS_PART",
+        "confidence": 0.929686
+      },
+      {
+        "subject": 18,
+        "object": 25,
+        "relation": "IS_A",
+        "confidence": 0.384811
+      },
+      {
+        "subject": 18,
+        "object": 27,
+        "relation": "HAS_PART",
+        "confidence": 0.662455
+      },
+      {
+        "subject": 18,
+        "object": 28,
+        "relation": "HAS_PART",
+        "confidence": 0.494592
+      },
+      {
+        "subject": 18,
+        "object": 29,
+        "relation": "DELIVERS",
+        "confidence": 0.523363
+      },
+      {
+        "subject": 18,
+        "object": 34,
+        "relation": "HAS_PART",
+        "confidence": 0.484812
+      },
+      {
+        "subject": 18,
+        "object": 37,
+        "relation": "HAS_PART",
+        "confidence": 0.608849
+      },
+      {
+        "subject": 22,
+        "object": 21,
+        "relation": "DELIVERS",
+        "confidence": 0.793713
+      },
+      {
+        "subject": 22,
+        "object": 23,
+        "relation": "IS_A",
+        "confidence": 0.810218
+      },
+      {
+        "subject": 22,
+        "object": 25,
+        "relation": "IS_A",
+        "confidence": 0.756456
+      },
+      {
+        "subject": 30,
+        "object": 1,
+        "relation": "REPORTS",
+        "confidence": 0.858695
+      },
+      {
+        "subject": 30,
+        "object": 11,
+        "relation": "REPORTS",
+        "confidence": 0.858973
+      },
+      {
+        "subject": 30,
+        "object": 12,
+        "relation": "REPORTS",
+        "confidence": 0.820171
+      },
+      {
+        "subject": 30,
+        "object": 13,
+        "relation": "REPORTS",
+        "confidence": 0.848425
+      },
+      {
+        "subject": 30,
+        "object": 29,
+        "relation": "REPORTS",
+        "confidence": 0.685692
+      },
+      {
+        "subject": 36,
+        "object": 37,
+        "relation": "IS_A",
+        "confidence": 0.819887
+      }
+    ]
+  },
+  {
+    "report_id": "zimbra-0-day-used-to-target-international-government-organizations",
+    "mentions": [
+      {
+        "start": 14,
+        "end": 21,
+        "text": "Google’",
+        "type": "Organization"
+      },
+      {
+        "start": 23,
+        "end": 47,
+        "text": "Threat Analysis Group (T",
+        "type": "Organization"
+      },
+      {
+        "start": 101,
+        "end": 121,
+        "text": "Zimbra Collaboration",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 126,
+        "end": 138,
+        "text": "email server",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 144,
+        "end": 157,
+        "text": "organizations",
+        "type": "Organization"
+      },
+      {
+        "start": 227,
+        "end": 241,
+        "text": "CVE-2023-37580",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 315,
+        "end": 325,
+        "text": "email data",
+        "type": "Information"
+      },
+      {
+        "start": 327,
+        "end": 343,
+        "text": "user credentials",
+        "type": "Credential"
+      },
+      {
+        "start": 349,
+        "end": 370,
+        "text": "authentication tokens",
+        "type": "Credential"
+      },
+      {
+        "start": 450,
+        "end": 464,
+        "text": "CVE-2023-37580",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 491,
+        "end": 520,
+        "text": "scripting (XSS) vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 523,
+        "end": 525,
+        "text": "SS",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 535,
+        "end": 560,
+        "text": "application vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 573,
+        "end": 596,
+        "text": "malicious scripts to be",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 606,
+        "end": 610,
+        "text": "into",
+        "type": "Malware Characteristic"
+      },
+      {
+        "start": 654,
+        "end": 667,
+        "text": "vulnerability",
+        "type": "Vulnerability"
+      },
+      {
+        "start": 671,
+        "end": 674,
+        "text": "Zim",
+        "type": "Infrastructure"
+      },
+      {
+        "start": 674,
+        "end": 677,
+        "text": "bra",
+        "type": "Vulnerability"
+      }
+    ],
+    "relations": [
+      {
+        "subject": 0,
+        "object": 5,
+        "relation": "REPORTS",
+        "confidence": 0.883023
+      },
+      {
+        "subject": 1,
+        "object": 5,
+        "relation": "REPORTS",
+        "confidence": 0.938639
+      },
+      {
+        "subject": 1,
+        "object": 9,
+        "relation": "REPORTS",
+        "confidence": 0.63008
+      },
+      {
+        "subject": 2,
+        "object": 3,
+        "relation": "IS_A",
+        "confidence": 0.664639
+      },
+      {
+        "subject": 3,
+        "object": 2,
+        "relation": "LOCATED_IN",
+        "confidence": 0.379541
+      },
+      {
+        "subject": 9,
+        "object": 10,
+        "relation": "IS_A",
+        "confidence": 0.877601
+      },
+      {
+        "subject": 9,
+        "object": 12,
+        "relation": "IS_A",
+        "confidence": 0.737926
+      },
+      {
+        "subject": 9,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.475167
+      },
+      {
+        "subject": 10,
+        "object": 9,
+        "relation": "EXPLOITS",
+        "confidence": 0.721705
+      },
+      {
+        "subject": 10,
+        "object": 12,
+        "relation": "IS_A",
+        "confidence": 0.66503
+      },
+      {
+        "subject": 10,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.553475
+      },
+      {
+        "subject": 11,
+        "object": 12,
+        "relation": "IS_A",
+        "confidence": 0.94254
+      },
+      {
+        "subject": 11,
+        "object": 13,
+        "relation": "ENABLES",
+        "confidence": 0.594798
+      },
+      {
+        "subject": 11,
+        "object": 14,
+        "relation": "ENABLES",
+        "confidence": 0.828763
+      },
+      {
+        "subject": 12,
+        "object": 13,
+        "relation": "ENABLES",
+        "confidence": 0.623321
+      },
+      {
+        "subject": 15,
+        "object": 16,
+        "relation": "AFFECTS",
+        "confidence": 0.437719
+      }
+    ]
+  }
+]

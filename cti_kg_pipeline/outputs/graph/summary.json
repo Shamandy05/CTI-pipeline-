@@ -1,0 +1,539 @@
+{
+  "model": "securebert",
+  "threshold": 0.7,
+  "counts": {
+    "claimed by the model": 1884,
+    "below the confidence threshold": 2568,
+    "repeats in the same report": 616,
+    "same fact in another report": 7
+  },
+  "rejected": {
+    "broken name (cut inside a word, or no letters)": 135,
+    "both ends are the same entity": 7
+  },
+  "nodes": 1093,
+  "edges": 1119,
+  "connected_parts": 125,
+  "largest_part": 654,
+  "nodes_by_type": {
+    "Organization": 221,
+    "Attacker": 177,
+    "Malware": 164,
+    "Vulnerability": 155,
+    "Malware Characteristic": 117,
+    "Infrastructure": 71,
+    "Time": 61,
+    "Tool": 40,
+    "Indicator": 30,
+    "Information": 18,
+    "Event": 17,
+    "Location": 12,
+    "Credential": 10
+  },
+  "edges_by_relation": {
+    "TARGETS": 244,
+    "USES": 171,
+    "REPORTS": 123,
+    "ALIAS_OF": 116,
+    "OCCURRED_AT": 98,
+    "DELIVERS": 73,
+    "EXPLOITS": 68,
+    "IS_A": 67,
+    "ENABLES": 56,
+    "AFFECTS": 34,
+    "PATCHES": 32,
+    "STEALS": 18,
+    "HAS_PART": 13,
+    "ASSOCIATED_WITH": 3,
+    "LOCATED_IN": 3
+  },
+  "edges_by_split": {
+    "validation": 119,
+    "train": 865,
+    "test": 132,
+    "train+validation": 3
+  },
+  "entities_in_several_reports": 93,
+  "edges_flagged_for_review": 729,
+  "review_list": {
+    "same name also has another type (not merged)": 30,
+    "merged after dropping a describing word": 13,
+    "low confidence": 719,
+    "low confidence; type combination never seen in training annotations": 10
+  },
+  "merging_vs_annotations": {
+    "training reports (rules written here)": {
+      "precision": 0.9090909090909091,
+      "recall": 0.2222222222222222,
+      "f1": 0.3571428571428571,
+      "correct": 20,
+      "predicted": 22,
+      "gold": 90,
+      "wrong_merges": [
+        [
+          "budworm-tool-update-telecoms-govt",
+          "SysUpdate backdoor",
+          "SysUpdate"
+        ],
+        [
+          "ransomware-spotlight-trigona",
+          "Trigona ransomware",
+          "Trigona"
+        ]
+      ],
+      "missed_merges": [
+        [
+          "active-north-korean-campaign-targeting-security-researchers",
+          "a new campaign",
+          "campaign"
+        ],
+        [
+          "amd-apple-qualcomm-gpus-leak-ai-data-in-leftoverlocals-attacks",
+          "local memory",
+          "uninitialized local memory"
+        ],
+        [
+          "an-in-depth-look-at-cuba-ransomware",
+          "Cuba ransomware actors",
+          "Industrial Spy ransomware actors"
+        ],
+        [
+          "an-in-depth-look-at-cuba-ransomware",
+          "Industrial Spy ransomware actors",
+          "Cuba ransomware operators"
+        ],
+        [
+          "apt-lazarus-macos-malware",
+          "signed Mac executable",
+          "a signed Mac executable disguised as a job description"
+        ],
+        [
+          "citrix-warns-of-new-netscaler-zero-days-exploited-in-attacks",
+          "two zero-days (CVE-2023-6548 and CVE-2023-6549)",
+          "two zero-day vulnerabilities (CVE-2023-6548 and CVE-2023-6549)"
+        ],
+        [
+          "cl0p-group-distributes-ransomware-data-with-torrents",
+          "Unit 42 consultants",
+          "Unit 42"
+        ],
+        [
+          "critical-risk-in-google-workspace-delegation-feature",
+          "G Suite",
+          "Google Workspace"
+        ],
+        [
+          "crypto-clipper-targets-portuguese-speakers",
+          "CryptoClippy",
+          "cryptocurrency clipper"
+        ],
+        [
+          "cybercriminals-are-selling-access-to-chinese-surveillance-cameras",
+          "command injection flaw",
+          "command injection vulnerability"
+        ],
+        [
+          "defending-new-vectors-threat-actors-attempt-sql-server-to-cloud-lateral-movement",
+          "a cloud environment",
+          "additional cloud resources"
+        ],
+        [
+          "defending-new-vectors-threat-actors-attempt-sql-server-to-cloud-lateral-movement",
+          "Microsoft SQL Server instance",
+          "SQL Server"
+        ],
+        [
+          "defending-new-vectors-threat-actors-attempt-sql-server-to-cloud-lateral-movement",
+          "Cloud identities",
+          "server's cloud identity"
+        ],
+        [
+          "evasive-jupyter-infostealer-campaign-dangerous-variant",
+          "PowerShell scripts and commands",
+          "PowerShell command modifications"
+        ],
+        [
+          "everything-you-need-to-know-about-apt-fancy-bear",
+          "Fancy Bear",
+          "Fancy Bears"
+        ],
+        [
+          "exploit-released-for-fortra-goanywhere-mft-auth-bypass-bug",
+          "authentication bypass vulnerability in Fortra's GoAnywhere MFT",
+          "a critical authentication bypass vulnerability in Fortra's GoAnywhere MFT"
+        ],
+        [
+          "exploit-released-for-fortra-goanywhere-mft-auth-bypass-bug",
+          "new admin users",
+          "new administrator account"
+        ],
+        [
+          "fargo-ransomware-attacking-microsoft-sql-servers",
+          "Microsoft SQL servers",
+          "Database servers"
+        ],
+        [
+          "fargo-ransomware-attacking-microsoft-sql-servers",
+          "Microsoft SQL servers",
+          "vulnerable Microsoft SQL servers"
+        ],
+        [
+          "fargo-ransomware-attacking-microsoft-sql-servers",
+          "Database servers",
+          "vulnerable Microsoft SQL servers"
+        ],
+        [
+          "fargo-ransomware-attacking-microsoft-sql-servers",
+          "processes",
+          "processes and services"
+        ],
+        [
+          "flea-backdoor-microsoft-graph-apt15",
+          "Microsoft Graph API and OneDrive",
+          "OneDrive via the Microsoft Graph API"
+        ],
+        [
+          "follina-exploited-by-state-sponsored-hackers",
+          "U.S. and E.U. government",
+          "U.S. and E.U. government workers"
+        ],
+        [
+          "google-fixes-first-actively-exploited-chrome-zero-day-of-2024",
+          "Chrome zero-day vulnerability (CVE-2024-0519)",
+          "the first Chrome zero-day vulnerability exploited in the wild since the start of the year"
+        ],
+        [
+          "grayfly-china-sidewalk-malware",
+          "APT41",
+          "the espionage arm of APT41"
+        ],
+        [
+          "h0lygh0st-ransomware-north-korea",
+          "an emerging ransomware threat",
+          "namesake ransomware"
+        ],
+        [
+          "h0lygh0st-ransomware-north-korea",
+          "an emerging ransomware threat",
+          "ransomware"
+        ],
+        [
+          "h0lygh0st-ransomware-north-korea",
+          "namesake ransomware",
+          "ransomware"
+        ],
+        [
+          "hackers-exploiting-old-ms-excel",
+          "Excel file",
+          "Excel documents"
+        ],
+        [
+          "hackers-exploiting-old-ms-excel",
+          "malicious JPG file",
+          "malicious attachment"
+        ],
+        [
+          "hackers-exploiting-old-ms-excel",
+          "Malicious JPG file",
+          "malicious attachment"
+        ],
+        [
+          "hackers-exploiting-old-ms-excel",
+          "phishing campaign",
+          "Phishing campaigns"
+        ],
+        [
+          "hackers-start-exploiting-critical-atlassian-confluence-rce-flaw",
+          "code on vulnerable Confluence Server endpoints",
+          "code on vulnerable Confluence Data Center endpoints"
+        ],
+        [
+          "in-depth-look-at-iranian-apt-muddywater",
+          "MuddyWater",
+          "Iranian government-sponsored APT MuddyWater"
+        ],
+        [
+          "kasseika-ransomware-uses-antivirus-driver-to-kill-other-antiviruses",
+          "Martini.exe",
+          "Martini.sys driver"
+        ],
+        [
+          "malicious-actors-target-comm-apps-such-as-zoom-slack-discord",
+          "AgentTesla",
+          "AgentTesla malware infection"
+        ],
+        [
+          "malicious-operations-of-exposed-iam-keys-cryptojacking",
+          "AWS Elastic Compute (EC2) instances",
+          "multiple AWS Elastic Compute (EC2) instances"
+        ],
+        [
+          "malware-upload-attack-hits-pypi-repository",
+          "sensitive information",
+          "sensitive data from browsers"
+        ],
+        [
+          "mastodon-vulnerability-allows-attackers-to-take-over-accounts",
+          "CVE-2023-36460",
+          "critical vulnerability"
+        ],
+        [
+          "mastodon-vulnerability-allows-attackers-to-take-over-accounts",
+          "CVE-2023-36460",
+          "a critical vulnerability"
+        ],
+        [
+          "mastodon-vulnerability-allows-attackers-to-take-over-accounts",
+          "critical vulnerability",
+          "critical bug CVE-2023-36460"
+        ],
+        [
+          "mastodon-vulnerability-allows-attackers-to-take-over-accounts",
+          "critical bug CVE-2023-36460",
+          "a critical vulnerability"
+        ],
+        [
+          "midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams",
+          "lures that attempt to steal credentials",
+          "credential theft phishing lures"
+        ],
+        [
+          "mispadu-banking-trojan-resurfaces",
+          "URSA/Mispadu banking trojan",
+          "Mispadu malware"
+        ],
+        [
+          "moveit-vulnerabilities-exploits",
+          "a zero-day vulnerability (CVE-2023-0669)",
+          "zero-day vulnerabilities"
+        ],
+        [
+          "new-ransomware-strains-cryptnet-mallox-and-xollam",
+          "worldwide organizations",
+          "hundreds of organizations worldwide"
+        ],
+        [
+          "over-100-organizations-targeted-in-recent-strelastealer-attacks",
+          "JScript file",
+          "ZIP attachment containing a JScript file"
+        ],
+        [
+          "peer-to-peer-worm-p2pinfect",
+          "Unit 42 researchers",
+          "Unit 42 cloud researchers"
+        ],
+        [
+          "peer-to-peer-worm-p2pinfect",
+          "934 Redis systems",
+          "307,000 unique Redis systems"
+        ],
+        [
+          "peer-to-peer-worm-p2pinfect",
+          "Redis servers running on Linux operating systems",
+          "Redis servers running on Windows operating systems"
+        ],
+        [
+          "public-exploits-atlassian-confluence-flaw",
+          "Atlassian Confluence Server and Data Center software",
+          "a publicly accessible web directory on Confluence software"
+        ],
+        [
+          "public-exploits-atlassian-confluence-flaw",
+          "Researchers from Volexity",
+          "Volexity researchers"
+        ],
+        [
+          "public-exploits-atlassian-confluence-flaw",
+          "the flaw to Atlassian",
+          "the flaw in Atlassian Confluence Server and Data Center software"
+        ],
+        [
+          "purplefox-malware-infects-thousands-of-computers-in-ukraine",
+          "PurpleFox",
+          "PurpleFox malware infections"
+        ],
+        [
+          "ransomware-spotlight-blackcat",
+          "ALPHV",
+          "AlphaV"
+        ],
+        [
+          "ransomware-spotlight-ransomexx",
+          "RansomExx",
+          "ransomware"
+        ],
+        [
+          "researchers-release-details-on-two-patched-outlook-zero-click-flaws",
+          "two security vulnerabilities in Microsoft Outlook",
+          "a critical privilege escalation vulnerability in Outlook"
+        ],
+        [
+          "reservation-links-prey-on-travelers",
+          "TA558",
+          "TA558 cybercriminals"
+        ],
+        [
+          "ryuk-2020-distributing-ransomware-via-trickbot-and-bazarloader",
+          "BazarLoader",
+          "BazarBackdoor"
+        ],
+        [
+          "spectralblur-new-macos-backdoor-threat",
+          "KANDYKORN",
+          "KANDYKORN activity"
+        ],
+        [
+          "spectralblur-new-macos-backdoor-threat",
+          "RustBucket",
+          "RustBucket droppers"
+        ],
+        [
+          "threat-group-using-rare-data-transfer-tactic-in-new-remcosrat-campaign",
+          "organizations in Ukraine",
+          "Ukrainian government entities"
+        ],
+        [
+          "threat-recap-darkside-crysis-negasteal-coinminer",
+          "Toolbox",
+          "a hacking toolkit named Toolbox"
+        ],
+        [
+          "two-campaigns-by-north-korea-bad-actors-target-job-hunters",
+          "state-sponsored threat actors",
+          "threat actors"
+        ],
+        [
+          "two-campaigns-by-north-korea-bad-actors-target-job-hunters",
+          "state-sponsored threat actors",
+          "North Korea state-sponsored threat"
+        ],
+        [
+          "two-campaigns-by-north-korea-bad-actors-target-job-hunters",
+          "state-sponsored threat actors",
+          "North Korea state-sponsored threat actor"
+        ],
+        [
+          "two-campaigns-by-north-korea-bad-actors-target-job-hunters",
+          "threat actors",
+          "North Korea state-sponsored threat"
+        ],
+        [
+          "two-campaigns-by-north-korea-bad-actors-target-job-hunters",
+          "threat actors",
+          "North Korea state-sponsored threat actor"
+        ],
+        [
+          "two-microsoft-zero-day-vulnerabilities-exploited-by-attackers",
+          "Microsoft Office documents",
+          "craft Microsoft Office documents"
+        ],
+        [
+          "urgent-new-chrome-zero-day",
+          "WebRTC",
+          "WebRTC framework"
+        ]
+      ]
+    },
+    "validation and test reports": {
+      "precision": 1.0,
+      "recall": 0.21739130434782608,
+      "f1": 0.3571428571428571,
+      "correct": 5,
+      "predicted": 5,
+      "gold": 23,
+      "wrong_merges": [],
+      "missed_merges": [
+        [
+          "chinese-hackers-exploited-new-zero-day",
+          "Microsoft Excel email attachment",
+          "Microsoft Excel email attachments"
+        ],
+        [
+          "financially-motivated-threat-actors-misusing-app-installer",
+          "ms-appinstaller URI scheme",
+          "ms-appinstaller protocol handler"
+        ],
+        [
+          "magnet-goblin-delivers-linux-malware-using-one-day-vulnerabilities",
+          "Magento",
+          "Magento servers"
+        ],
+        [
+          "magnet-goblin-delivers-linux-malware-using-one-day-vulnerabilities",
+          "Magento",
+          "Magento instances"
+        ],
+        [
+          "magnet-goblin-delivers-linux-malware-using-one-day-vulnerabilities",
+          "Magento servers",
+          "Magento instances"
+        ],
+        [
+          "magnet-goblin-delivers-linux-malware-using-one-day-vulnerabilities",
+          "NerbianRAT",
+          "Nerbian custom malware family"
+        ],
+        [
+          "ransomware-spotlight-lockbit",
+          "StealBit",
+          "malware StealBit"
+        ],
+        [
+          "russia-star-blizzard-apt-upgrades-stealth-unmasked",
+          "cyberespionage campaigns",
+          "cyber influence campaigns"
+        ],
+        [
+          "an-in-depth-look-at-quantum-ransomware",
+          "Conti",
+          "Conti Team Two"
+        ],
+        [
+          "cloaked-ursa-phishing",
+          "foreign missions located in Kyiv",
+          "diplomatic missions within Ukraine"
+        ],
+        [
+          "diamond-sleet-supply-chain-compromise-distributes-a-modified-cyberlink-installer",
+          "malicious file",
+          "a malicious variant of an application"
+        ],
+        [
+          "government-backed-actors-exploiting-winrar-vulnerability",
+          "WinRAR",
+          "an updated version of WinRAR"
+        ],
+        [
+          "internet-explorer-0-day-exploited-by-north-korean-actor-apt37",
+          "South Korean users",
+          "users in South Korea"
+        ],
+        [
+          "plugx-variants-in-usbs",
+          "USB device",
+          "removable USB media devices"
+        ],
+        [
+          "plugx-variants-in-usbs",
+          "USB device",
+          "USB devices"
+        ],
+        [
+          "plugx-variants-in-usbs",
+          "removable USB media devices",
+          "USB devices"
+        ],
+        [
+          "zimbra-0-day-used-to-target-international-government-organizations",
+          "an in-the-wild 0-day exploit",
+          "0-day"
+        ],
+        [
+          "zimbra-0-day-used-to-target-international-government-organizations",
+          "in-the-wild 0-day exploit",
+          "0-day"
+        ]
+      ]
+    }
+  }
+}
